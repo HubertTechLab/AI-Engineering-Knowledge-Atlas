@@ -1,144 +1,115 @@
 # AI Engineering Knowledge Atlas
 
-面向 AI 技术产业的长期知识地图：以 Markdown + YAML 为唯一权威源，通过可复现的校验与构建流程生成单文件、可离线阅读的 Standalone HTML。
+> **面向 AI 工程产业的结构化知识地图：7 大技术赛道、118 个核心知识模块、3 个专题深化，提供单文件离线版 Standalone HTML，开箱检索阅读。**
 
-## 项目定位与范围
+---
 
-AI Engineering Knowledge Atlas 旨在用稳定、可追溯、可验证的结构组织 AI 工程知识，覆盖从基础理论到应用系统、模型算法、训练推理基础设施、具身智能与工业 AI 的完整技术地图。
+## 🧭 这个仓库解决什么问题？
 
-- **分类规模：** 1 个 Domain、7 个 Track、118 个 Module、3 个 Topic，共 129 个 Knowledge Node。
-- **已发布内容：** 121/121 篇内容文档为 `Published`（118 个 Module + 3 个 Topic），`Draft = 0`、`Missing = 0`；内容版本分布为 `1.0.0` 18 篇（18 个 Module）与 `1.0.1` 103 篇（100 个 Module + 3 个 Topic；含表格表头分隔行修复与将字符画流程图转为语义等价 Mermaid 后追加的修订）。
-- **结构化数据：** `registry_version: 1.19.0`；69 条 Resources、424 条 Resource Links、26 条 Relationships。
-- **定位：** 长期维护的知识索引与工程参考，不替代课程学习路径、厂商产品手册或岗位认证体系。
+AI 工程领域的知识更新极快，传统学习资料往往停留在两个极端：要么是线性死板的“教材目录”，要么是缺乏边界与前置关系的零散文章清单。
 
-## 知识地图：7 个 Track
+**AI Engineering Knowledge Atlas** 用一套稳定、可追溯的知识图谱来组织 AI 工程核心认知——它**不是**强制按顺序打卡的课程大纲，而是一张供学习者与工程师随时定位盲区、梳理前置依赖、对照技术边界的**长期知识地图**：
 
-| Track | 覆盖范围 |
-|---|---|
-| 跨领域共同技术底座（Cross-domain Foundations） | 数学、编程、系统、数据、软件工程与研究方法等共同基础 |
-| AI 应用与 Agent 系统工程（AI Applications & Agent Systems Engineering） | 模型调用、Agent 构建、编排、评测与产品交付链路 |
-| 多模态与生成式模型（Multimodal AI & Generative Models） | 文本、图像、视频、音频与 3D 的理解、生成与部署 |
-| 大模型算法与后训练（LLM Algorithms & Post-training） | 模型架构、预训练、后训练、推理能力、评测与机制分析 |
-| AI 训练与推理系统 / Infra（AI Training & Inference Infrastructure） | 硬件、编程模型、并行分布式系统、推理服务与平台工程 |
-| 具身智能、机器人与自动驾驶（Embodied AI, Robotics & Autonomous Driving） | 感知、定位、规划、控制、学习、系统集成与自动驾驶技术栈 |
-| 工业 AI 应用（Industrial AI Applications） | 工业视觉、时序分析、异常检测、预测性维护与边缘部署 |
+- **🗺️ 7 个 Track × 118 个 Module × 3 个 Topic**：覆盖从共同工程底座到应用与 Agent、多模态、大模型算法与后训练、训练推理 Infra、具身智能及工业 AI 的完整版图。
+- **🔗 重关系，不硬塞概念**：节点间显式区分“先修依赖、组成包含、技术演进”，工具、框架与论文作为精选外部资源挂载在知识节点上，不让流行框架替代底层原理。
+- **📦 自包含离线阅读**：除了在 GitHub 直接浏览 Markdown，仓库内置了构建好的 **Standalone HTML**，内置全文搜索与 Mermaid 流程图，下载即可在浏览器离线查阅。
 
-每个 Track 的导航与 Module 正文位于 `tracks/`，3 篇 Topic 正文位于 `topics/`。内容状态、版本与审查信息记录在 Markdown YAML Frontmatter 中；节点身份、层级与分类属性以 `registry/nodes.yaml` 为唯一权威源。
+---
 
-## Standalone HTML 阅读产物
+## 📖 两种阅读方式
 
-- **阅读入口：** `dist/AI-Engineering-Knowledge-Atlas.html`，单文件、自包含、可离线打开，包含 121 篇已发布正文、41 幅 Mermaid 流程图（构建期渲染为内联 SVG）与 128 条搜索条目（7 Track + 118 Module + 3 Topic）。
-- **完整性校验：** `dist/AI-Engineering-Knowledge-Atlas.html.sha256` 与 `dist/manifest.json` 记录并校验同一 HTML；当前规范产物为 3,127,846 bytes，SHA-256 为 `b9d62c0664992b65823c527e936f8e021ea56c9f45356c9ba0f8beaab9630334`。
-- **Mermaid 渲染：** Markdown 源中的 `mermaid` 代码围栏保持不变，GitHub 原生渲染；Standalone HTML 由 `build/scripts/mermaid.py` 在构建期解析为静态内联 SVG，不加载 CDN 或第三方运行时。当前支持 `flowchart` / `graph` 的 `LR`、`TD`、`TB` 方向，六类节点形状与 `-->` / `-.->` / `==>` 边（含 `|label|`）；超出子集会在 V5 阻断构建。已发布内容中的字符画/制表符流程图均已转换为 Mermaid，并由回归测试阻止退回纯文本代码块（目录树与架构示意等非流程图文本块保留代码块）。
-- **权威关系：** Markdown/YAML 仍是权威源，HTML 是派生阅读产物；不要手工修改 HTML。
-- **可复现性：** 使用固定 `--build-date` 重建可得到字节一致的 HTML。维护与替换流程见 [docs/html-artifact-policy.md](docs/html-artifact-policy.md)。
+### 方式一：下载离线单文件版（推荐阅读体验）
 
-## 仓库结构
+直接获取仓库中的 [`dist/AI-Engineering-Knowledge-Atlas.html`](dist/AI-Engineering-Knowledge-Atlas.html)（约 3 MB 单文件 HTML，不依赖外部网络或 CDN），双击用浏览器打开即可使用：
+- 完整收录 **121 篇**已发布内容（118 个 Module + 3 个 Topic）
+- 内置全局即时搜索与 7 大赛道树状导航
+- 内嵌渲染全部流程与架构图
+
+### 方式二：在 GitHub 按 Track 直接浏览
+
+| Track | 赛道名称 | 模块数 | 覆盖范围 |
+| :---: | :--- | :---: | :--- |
+| **`00`** | [跨领域共同技术底座](tracks/00-cross-domain-foundations/README.md) | 15 | 数学基础、编程、系统与网络、数据工程、软件工程、可观测性与研究方法 |
+| **`01.1`** | [AI 应用与 Agent 系统工程](tracks/01-1-ai-applications-agent-systems/README.md) | 19 | Prompt、RAG、上下文工程、Agent 架构与编排、工具协议、沙箱安全、评测与产品交付 |
+| **`01.2`** | [多模态与生成式模型](tracks/01-2-multimodal-generative-models/README.md) | 16 | 视觉、音频、视频、跨模态理解、扩散与生成式模型及多模态部署 |
+| **`02.1`** | [大模型算法与后训练](tracks/02-1-llm-algorithms-post-training/README.md) | 16 | 模型架构、预训练、SFT/RLHF/DPO/RLVR 后训练、长思维链推理、对齐与评测 |
+| **`02.2`** | [AI 训练与推理系统 / Infra](tracks/02-2-ai-training-inference-infrastructure/README.md) | 19 | GPU 与 CUDA、算子优化、并行与分布式训练、推理引擎、KV 调度、Serving 与集群平台 |
+| **`03.1`** | [具身智能、机器人与自动驾驶](tracks/03-1-embodied-ai-robotics-autonomous-driving/README.md) | 21 | 感知、定位建图、规划控制、VLA 与世界模型、Sim2Real 及自动驾驶系统栈 |
+| **`03.2`** | [工业 AI 应用](tracks/03-2-industrial-ai-applications/README.md) | 12 | 工业视觉质检、时序分析、异常检测、预测性维护与边缘端侧部署 |
+
+**已独立成篇的 3 个深入专题（Topics）**：
+- [Agent 循环与终止条件](topics/KA-N-000026/KA-N-000127.md)（归属 `01.1.03 Agent 架构`）
+- [文档切分与索引策略](topics/KA-N-000030/KA-N-000128.md)（归属 `01.1.07 RAG 与知识系统`）
+- [CUDA 执行模型与内存层次](topics/KA-N-000076/KA-N-000129.md)（归属 `02.2 GPU 编程`）
+
+> 💡 **为什么文件名是 `KA-N-xxxxxx.md`？**  
+> 本地图为每个知识节点分配了永久唯一的 **Canonical ID**（例如 `KA-N-000030`）。这样即便未来显示编号或目录微调，外部项目、面试题库与个人笔记对节点的引用也永远不会失效。详细约定见 [docs/taxonomy-and-canonical-id.md](docs/taxonomy-and-canonical-id.md)。
+
+---
+
+## 🗂️ 仓库目录一览
 
 ```text
 ai-engineering-knowledge-atlas/
-├── config/            项目与构建配置、术语表
-├── registry/          节点、资源、关系、Resource Link、分类事件等 YAML Registry
-├── schemas/           JSON Schema Draft 2020-12 数据契约
-├── tracks/            7 个 Track 的导航 README 与 118 篇 Module 正文
-├── topics/            3 篇 Topic 正文，按父 Module Canonical ID 分目录
-├── resources/         内部资源目录说明（外部资源元数据在 registry/）
-├── indexes/           跨领域与技术演进索引设计说明
-├── governance/        生命周期、质量门槛、证据、审查、发布规则、变更验证协议与 D-13 至 D-30 决策
-├── templates/         Module / Topic / Resource / Relationship 模板
-├── build/             校验器、构建脚本、模板、静态资源与测试
-├── docs/              维护者与贡献者文档
-├── reports/           审查、审计、构建验证与阶段交接报告；reports/verification/ 为验证台账与变更记录
-├── releases/          只追加发布归档（当前仅历史 candidate）
-├── dist/              规范 Production HTML、其 SHA-256 与 manifest
-├── requirements.txt   精确锁定的 Python 依赖
-├── CHANGELOG.md       仓库级变更记录
-└── .github/           GitHub Actions CI 与 Issue / PR 模板
+├── dist/              开箱即用的离线版 Standalone HTML 及其校验清单
+├── tracks/            7 个 Track 的导航索引与 118 篇 Module 正文
+├── topics/            3 篇专题深化文档（按父 Module ID 分目录）
+├── registry/          图谱唯一的权威 YAML 数据（节点、关系、资源、变更事件）
+├── schemas/           JSON Schema 数据契约
+├── build/             五层校验器（V1–V6）、离线 HTML 构建脚本与测试套件
+├── governance/        内容生命周期、质量门槛与变更验证协议
+├── docs/              架构说明、仓库导览、搭建与维护指南
+└── templates/         新增 Module / Topic / Resource 模板
 ```
 
-更细的目录职责与修改入口见 [docs/repository-guide.md](docs/repository-guide.md)；系统架构、数据流与校验边界见 [docs/architecture-overview.md](docs/architecture-overview.md)。
+更细的目录职责与系统数据流可参阅 [docs/repository-guide.md](docs/repository-guide.md) 与 [docs/architecture-overview.md](docs/architecture-overview.md)。
 
-## 环境与依赖
+---
 
-要求 **Python 3.11+**；当前本地验证环境为 Python 3.13.16。依赖版本在 `requirements.txt` 中精确锁定：
+## 🛠️ 本地校验与重新构建（面向贡献者）
+
+如果你希望修改 Markdown/YAML 源内容并重新生成 `dist/` 中的 Standalone HTML，要求 **Python 3.11+**，依赖锁定在 [`requirements.txt`](requirements.txt) 中：
 
 ```powershell
+# 1. 创建环境并安装依赖
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-```
 
-Linux / macOS 使用 `.venv/bin/python`。依赖包括 PyYAML、jsonschema、pytest、markdown-it-py 与 Jinja2；项目未在仓库中复制（vendor）第三方依赖代码，Mermaid 流程图由 `build/scripts/mermaid.py` 在构建期自研解析为静态 SVG。
-
-## 构建与验证
-
-```powershell
-# V1–V6 三模式校验
-.\.venv\Scripts\python.exe build\scripts\validate.py --mode development
-.\.venv\Scripts\python.exe build\scripts\validate.py --mode validation
+# 2. 运行校验与全量测试（支持 development / validation / production 三种模式）
 .\.venv\Scripts\python.exe build\scripts\validate.py --mode production
-
-# 全量测试
 .\.venv\Scripts\python.exe -m pytest build/tests -q
-
-# 仓库卫生与隐私检查（含未跟踪文件）
 .\.venv\Scripts\python.exe build\scripts\check_repo_hygiene.py --include-untracked
 
-# 验证台账结构校验（Repository Change Verification Protocol）
-.\.venv\Scripts\python.exe build\scripts\check_verification_ledger.py
-
-# 以固定时间构建可复现的 Production HTML
+# 3. 本地重建可复现的 Standalone HTML（固定构建时间保证产物一致）
 .\.venv\Scripts\python.exe build\scripts\build.py --mode production `
     --build-date 2026-12-17T00:00:00Z `
     --out dist\repro\AI-Engineering-Knowledge-Atlas.html
 ```
 
-- **Development：** 用于本地写作与调试，包含开发范围内容。
-- **Validation：** 用于提交前的内容与结构校验。
-- **Production：** 发布范围；仅包含已批准公开的内容，产出规范 Standalone HTML。
-- **固定日期构建：** 使用 `--build-date 2026-12-17T00:00:00Z` 可复现当前规范 HTML，重建结果应与 `.sha256` 一致。
+Linux / macOS 请将 `.\.venv\Scripts\python.exe` 替换为 `.venv/bin/python`。更多环境排障、构建策略与变更记录，请参阅 [docs/setup-and-build.md](docs/setup-and-build.md)、[docs/html-artifact-policy.md](docs/html-artifact-policy.md) 与 [CHANGELOG.md](CHANGELOG.md)。
 
-完整安装、故障排查与 clean clone 验证见 [docs/setup-and-build.md](docs/setup-and-build.md)。
+---
 
-## 测试与 CI 状态
+## 📜 授权与使用边界（Split Licensing）
 
-- **本地验证基线：** 全量 pytest 通过（0 failed，保留合理 skipped）；development / validation / production 三模式均为 `0 ERROR / 0 CRITICAL / 0 WARNING`；卫生检查与规范 HTML 哈希通过。
-- **CI：** `.github/workflows/ci.yml` 在 push 与 pull request 上对 Python 3.11、3.12、3.13 matrix 执行卫生检查、验证台账结构检查、三模式校验、全量 pytest、固定日期 Production 构建复现检查与自包含检查。
-- **变更验证协议：** 每次修改按 [governance/repository-change-verification-protocol.md](governance/repository-change-verification-protocol.md) 执行与影响范围匹配的验证（L1 每次修改、L2 每个工作包、L3 公开前），结果记录在 [reports/verification/verification-ledger.yaml](reports/verification/verification-ledger.yaml)；旧 Commit 的验证结果不得视为当前 HEAD 的结果。AI Agent 入口见 [AGENTS.md](AGENTS.md)。
-- **验证范围说明：** 本地环境仅实测 Python 3.13；Python 3.11 / 3.12 由 GitHub Actions 首次远端运行验证。规范 HTML 哈希比较在 3.13 matrix 任务中执行。
+本仓库采用 **Split Licensing（代码与内容分离授权）**，并非全仓库统一开源协议：
 
-## License 与使用限制
-
-本仓库采用 **Split Licensing**，不是全仓库统一开源许可：
-
-| 资产 | 授权 |
-|---|---|
-| `CODE-LICENSE-MAP.md` 精确列出的 36 个工程文件 | Apache License 2.0 |
-| 知识内容（118 Module + 3 Topic）、Taxonomy、Registry、Relationships、资源编排 | All Rights Reserved |
-| Governance、Decision Records、Review Records、Reports、Docs、Templates | All Rights Reserved |
-| Standalone HTML | 项目原创内容 All Rights Reserved；可识别的工程代码仅按对应源文件清单适用 Apache-2.0 |
-| 第三方材料 | 原始权利人及其原始许可 |
+| 资产范围 | 授权方式 | 说明文档 |
+| :--- | :--- | :--- |
+| **工程工具链代码**（构建脚本、校验器、测试与 CI 配置，共 36 个精确列出文件） | **Apache License 2.0** | [CODE-LICENSE-MAP.md](CODE-LICENSE-MAP.md) · [LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt) |
+| **知识地图正文、分类体系、Registry 数据与治理文档** | **All Rights Reserved** | [CONTENT-RIGHTS.md](CONTENT-RIGHTS.md) |
+| **Standalone HTML** | **混合授权** | 原创知识内容保留权利（All Rights Reserved）；对应工程脚本部分按文件清单适用 Apache-2.0 |
+| **第三方引用材料与依赖** | 原权利人及原许可 | [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) |
 
 `Copyright (c) 2026 AI Engineering Knowledge Atlas. All rights reserved.`
 
-- [LICENSE](LICENSE)：Split Licensing 总说明与使用限制。
-- [CODE-LICENSE-MAP.md](CODE-LICENSE-MAP.md)：Apache-2.0 的精确文件级范围；目录名不构成授权。
-- [CONTENT-RIGHTS.md](CONTENT-RIGHTS.md)：知识内容与其他项目资料的 All Rights Reserved 声明。
-- [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)：第三方资源、依赖与归属边界。
-- [LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt)：官方 Apache License 2.0 完整文本。
+> 完整授权条款见 [LICENSE](LICENSE)，授权决策背景见 [docs/license-decision.md](docs/license-decision.md)。你可以自由阅读学习本知识地图，但未经许可请勿批量搬运、再分发或用于商业汇编。
 
-内容状态 `Published` 仅表示通过项目内部质量门槛并可进入 Production HTML，不构成向公众授予再分发或商业使用许可。第三方论文、官方文档、标准、图片与依赖仍受其原始权利与许可约束。
+---
 
-## 贡献与维护
+## 🤝 参与贡献与反馈
 
-- 参与贡献前请阅读 [CONTRIBUTING.md](CONTRIBUTING.md) 与 [docs/maintenance-and-contribution.md](docs/maintenance-and-contribution.md)。
-- AI Agent 与自动化工具在修改仓库前必须阅读 [AGENTS.md](AGENTS.md)，并遵循 [governance/repository-change-verification-protocol.md](governance/repository-change-verification-protocol.md)。
-- 社区行为规范见 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)。
-- 安全问题请按 [SECURITY.md](SECURITY.md) 私下报告，不要在公开 Issue 中披露利用细节或敏感信息。
-- 治理边界：不修改已批准的 Taxonomy Baseline、Canonical ID 或 D-13 至 D-30 决策语义；不通过降低质量门槛或弱化 V1–V6 校验来让测试通过；变更需附带验证证据。
-
-## 当前状态与后续维护
-
-- **Atlas Version：** `0.1.0`（`preview`）；未创建正式 Release Record 或 Git Tag。
-- **内容：** 121 篇已发布内容与规范 Production HTML 保持同步；后续维护遵循内容生命周期与质量门槛，详见 [docs/content-lifecycle-and-review.md](docs/content-lifecycle-and-review.md)。
-- **发布：** 仓库已按 Public Repository 要求整理；GitHub Remote 配置与首次推送由维护者执行。版本级变化记录于 [CHANGELOG.md](CHANGELOG.md)。
-- **授权决策记录：** [docs/license-decision.md](docs/license-decision.md)。
+- **发现内容勘误或提出补充建议**：欢迎通过 Issue 反馈，贡献前请先阅读 [CONTRIBUTING.md](CONTRIBUTING.md) 与 [docs/maintenance-and-contribution.md](docs/maintenance-and-contribution.md)。
+- **内容生命周期与审校规则**：见 [docs/content-lifecycle-and-review.md](docs/content-lifecycle-and-review.md)。
+- **社区行为规范与安全披露**：社区准则见 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)；若发现安全漏洞，请按 [SECURITY.md](SECURITY.md) 私下联系维护者，勿在公开 Issue 披露细节。
+- **AI Agent 协作规范**：使用自动化工具修改本仓库前，请遵循 [AGENTS.md](AGENTS.md) 及变更验证协议 [governance/repository-change-verification-protocol.md](governance/repository-change-verification-protocol.md)。
