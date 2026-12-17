@@ -1,6 +1,8 @@
 # AI Engineering Knowledge Atlas
 
-> **面向 AI 工程产业的结构化知识地图：7 大技术赛道、118 个核心知识模块、3 个专题深化，提供单文件离线版 Standalone HTML，开箱检索阅读。**
+> **面向 AI 工程产业的结构化知识地图：7 大技术赛道、118 个核心知识模块、3 个专题深化，提供在线交互检索版与离线单文件 Standalone HTML，开箱即读。**
+
+👉 **[🌐 在线阅读交互版 Knowledge Atlas（GitHub Pages）](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/)** · **[📦 离线单文件版下载](dist/AI-Engineering-Knowledge-Atlas.html)**
 
 ---
 
@@ -16,16 +18,19 @@ AI 工程领域的知识更新极快，传统学习资料往往停留在两个�
 
 ---
 
-## 📖 两种阅读方式
+## 📖 三种阅读方式
 
-### 方式一：下载离线单文件版（推荐阅读体验）
+### 方式一：直接在线阅读交互版（最推荐）
 
-直接获取仓库中的 [`dist/AI-Engineering-Knowledge-Atlas.html`](dist/AI-Engineering-Knowledge-Atlas.html)（约 3 MB 单文件 HTML，不依赖外部网络或 CDN），双击用浏览器打开即可使用：
+点击打开 **[🌐 AI Engineering Knowledge Atlas 在线交互版](https://huberttechlab.github.io/AI-Engineering-Knowledge-Atlas/)**（由 [`.github/workflows/pages.yml`](.github/workflows/pages.yml) 自动将 `dist/` 单文件版本发布至 GitHub Pages）：
 - 完整收录 **121 篇**已发布内容（118 个 Module + 3 个 Topic）
-- 内置全局即时搜索与 7 大赛道树状导航
-- 内嵌渲染全部流程与架构图
+- 自带左侧赛道知识树、全局即时搜索与内嵌 SVG 架构图，无需翻找文件编号
 
-### 方式二：在 GitHub 按 Track 直接浏览
+### 方式二：下载离线单文件版
+
+直接获取仓库中的 [`dist/AI-Engineering-Knowledge-Atlas.html`](dist/AI-Engineering-Knowledge-Atlas.html)（约 3 MB 单文件 **Standalone HTML**，不依赖外部网络或 CDN），双击用浏览器即可离线使用。
+
+### 方式三：在 GitHub 按 Track 直接浏览
 
 | Track | 赛道名称 | 模块数 | 覆盖范围 |
 | :---: | :--- | :---: | :--- |
