@@ -1,0 +1,56 @@
+# AI Engineering Knowledge Atlas - Atlas Configuration
+# Authority: project-level metadata used by build and release tooling.
+# Not a taxonomy source: node identity lives in registry/nodes.yaml.
+
+atlas:
+  atlas_id: "ai-engineering-knowledge-atlas"
+  name_zh: "AI 工程知识地图"
+  name_en: "AI Engineering Knowledge Atlas"
+  primary_language: "zh-CN"
+  secondary_language: "en"
+  root_node_id: "KA-N-000001"
+  default_track: "KA-N-000002"
+  description: "面向 AI 技术产业的长期知识地图：覆盖 AI 应用与 Agent 工程、多模态与生成式模型、大模型算法、训练与推理 Infra、具身智能与工业 AI。"
+
+# Version identifiers are managed independently (D-20). None of them is derived
+# from another; see governance/registry-version-semantics.md for the mapping.
+versions:
+  atlas_version: "0.1.0"              # only public release version
+  roadmap_version: "1.1"              # roadmap structure baseline
+  node_specification_version: "1.1"   # Node Specification document version
+  registry_schema_version: "1.0"      # JSON Schema contract for registry data
+  registry_version: "1.19.0"           # version of the whole registry dataset (D-28: MINOR, Batches 11-19 links)
+  content_template_version: "1.0"     # module/topic document template
+
+# D-20: 0.x.y = preview. A stable release additionally requires the Stable
+# Release Eligibility Gate and an approved coverage target.
+release:
+  release_type: "preview"
+
+paths:
+  registry: "registry"
+  schemas: "schemas"
+  tracks: "tracks"
+  topics: "topics"
+  indexes: "indexes"
+  resources: "resources"
+  governance: "governance"
+  templates: "templates"
+  build: "build"
+  dist: "dist"
+
+conventions:
+  module_document_name: "{canonical_id}.md"
+  topic_directory: "{module_canonical_id}"
+  encoding: "utf-8"
+  newline: "lf"
+  registry_sort: "canonical_id_asc"
+
+distribution:
+  artifact_name: "AI-Engineering-Knowledge-Atlas.html"
+  standalone: true
+  # D-16 / D-24: encryption and password distribution remain deferred.
+  # build/config/production.yaml is the operative flag and also sets false.
+  encrypt_archive: false
+  encrypted_archive_status: "deferred"
+  channel: "知识星球"

@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/ai-engineering-knowledge-atlas/schemas/relationship.schema.json",
+  "title": "Node-to-Node Relationship",
+  "description": "Semantic relationship between two Knowledge Nodes. Parent-Child hierarchy is not stored here, and Covers is a Resource Link type, not a relationship type.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "relationship_id",
+    "source_node_id",
+    "target_node_id",
+    "relationship_type",
+    "description",
+    "direction",
+    "status",
+    "created_at",
+    "updated_at"
+  ],
+  "properties": {
+    "relationship_id": {
+      "type": "string",
+      "pattern": "^KA-REL-[0-9]{6}$"
+    },
+    "source_node_id": {
+      "type": "string",
+      "pattern": "^KA-N-[0-9]{6}$"
+    },
+    "target_node_id": {
+      "type": "string",
+      "pattern": "^KA-N-[0-9]{6}$"
+    },
+    "relationship_type": {
+      "type": "string",
+      "enum": [
+        "Related-To",
+        "Depends-On",
+        "Applied-In",
+        "Implements",
+        "Extends",
+        "Replaces"
+      ]
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "direction": {
+      "type": "string",
+      "enum": ["Directed", "Undirected"]
+    },
+    "status": {
+      "type": "string",
+      "enum": ["Active", "Deprecated"]
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "required": ["relationship_type"],
+        "properties": { "relationship_type": { "const": "Related-To" } }
+      },
+      "then": {
+        "properties": { "direction": { "const": "Undirected" } }
+      },
+      "else": {
+        "properties": { "direction": { "const": "Directed" } }
+      }
+    }
+  ]
+}

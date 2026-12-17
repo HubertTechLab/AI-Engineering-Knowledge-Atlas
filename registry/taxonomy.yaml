@@ -1,0 +1,13 @@
+# AI Engineering Knowledge Atlas - Taxonomy Metadata Registry
+# Authority: global metadata of the taxonomy itself. This is the only taxonomy metadata record.
+# There is deliberately no duplicate copy under config/: one source of truth.
+# Node identity and hierarchy live in registry/nodes.yaml and are not repeated here.
+
+schema_version: "1.0"
+items:
+  - taxonomy_version: "1.1"
+    taxonomy_name: "AI Engineering Knowledge Atlas Taxonomy"
+    taxonomy_language: "zh-CN"
+    effective_date: "2026-12-15"
+    description: "以中文为主的 AI 工程知识分类体系，包含 1 个根领域、7 个 Track 与 118 个 Module（Module 基线），并在其中 3 个 Module 下各挂 1 个 Topic（合计 129 个 Knowledge Node），采用单一主归属与跨领域关系引用。"
+    status: "Active"

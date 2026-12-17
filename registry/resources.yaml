@@ -1,0 +1,1582 @@
+schema_version: '1.0'
+items:
+- resource_id: KA-R-000001
+  title: Attention Is All You Need
+  resource_type: Research Paper
+  summary: 提出 Transformer 架构的原始论文，是理解自注意力、多头机制与序列建模范式的基础来源。
+  url: https://arxiv.org/abs/1706.03762
+  authors:
+  - Ashish Vaswani
+  - Noam Shazeer
+  - Niki Parmar
+  - Jakob Uszkoreit
+  - Llion Jones
+  - Aidan N. Gomez
+  - Łukasz Kaiser
+  - Illia Polosukhin
+  publisher: arXiv
+  published_at: '2017-06-12'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_record_at: '2026-12-15T00:00:00Z'
+  last_verified_at: '2026-12-15T00:00:00Z'
+- resource_id: KA-R-000002
+  title: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks
+  resource_type: Research Paper
+  summary: RAG 的代表性论文，说明如何把参数化生成模型与非参数化检索结合以提升知识密集型任务表现。
+  url: https://arxiv.org/abs/2005.11401
+  authors:
+  - Patrick Lewis
+  - Ethan Perez
+  - Aleksandra Piktus
+  - Fabio Petroni
+  - Vladimir Karpukhin
+  - Naman Goyal
+  - Heinrich Küttler
+  - Mike Lewis
+  - Wen-tau Yih
+  - Tim Rocktäschel
+  - Sebastian Riedel
+  - Douwe Kiela
+  publisher: arXiv
+  published_at: '2020-05-22'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_record_at: '2026-12-15T00:00:00Z'
+  last_verified_at: '2026-12-15T00:00:00Z'
+- resource_id: KA-R-000003
+  title: Proximal Policy Optimization Algorithms
+  resource_type: Research Paper
+  summary: PPO 原始论文，给出策略优化的近端约束目标，是理解 LLM 强化学习训练算法的起点。
+  url: https://arxiv.org/abs/1707.06347
+  authors:
+  - John Schulman
+  - Filip Wolski
+  - Prafulla Dhariwal
+  - Alec Radford
+  - Oleg Klimov
+  publisher: arXiv
+  published_at: '2017-07-20'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_record_at: '2026-12-15T00:00:00Z'
+  last_verified_at: '2026-12-15T00:00:00Z'
+- resource_id: KA-R-000004
+  title: 'Direct Preference Optimization: Your Language Model is Secretly a Reward Model'
+  resource_type: Research Paper
+  summary: DPO 原始论文，说明如何绕过显式奖励模型，直接用偏好数据优化语言模型策略。
+  url: https://arxiv.org/abs/2305.18290
+  authors:
+  - Rafael Rafailov
+  - Archit Sharma
+  - Eric Mitchell
+  - Stefano Ermon
+  - Christopher D. Manning
+  - Chelsea Finn
+  publisher: arXiv
+  published_at: '2023-05-29'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_record_at: '2026-12-15T00:00:00Z'
+  last_verified_at: '2026-12-15T00:00:00Z'
+- resource_id: KA-R-000005
+  title: CUDA C++ Programming Guide
+  resource_type: Documentation
+  summary: NVIDIA 官方 CUDA 编程指南，覆盖执行模型、内存层次、同步与性能相关接口，是 GPU 编程的主要权威文档。
+  url: https://docs.nvidia.com/cuda/cuda-c-programming-guide/
+  authors: []
+  publisher: NVIDIA
+  published_at: null
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_record_at: '2026-12-15T00:00:00Z'
+  last_verified_at: '2026-12-15T00:00:00Z'
+- resource_id: KA-R-000006
+  title: Model Context Protocol Specification
+  resource_type: Documentation
+  summary: MCP 官方规范，定义模型与外部工具、数据源之间的协议结构和交互方式。质量等级待编辑评估。
+  url: https://modelcontextprotocol.io/specification
+  authors: []
+  publisher: Anthropic
+  published_at: null
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: null
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_record_at: '2026-12-15T00:00:00Z'
+  last_verified_at: '2026-12-15T00:00:00Z'
+- resource_id: KA-R-000007
+  title: 'CS229: Machine Learning'
+  resource_type: Course
+  summary: Stanford 机器学习课程，系统覆盖监督学习、无监督学习与学习理论，可作为机器学习基础的体系化学习材料。
+  url: https://cs229.stanford.edu/
+  authors: []
+  publisher: Stanford University
+  published_at: null
+  updated_at: null
+  language:
+  - en
+  evidence_level: E2
+  quality_level: B
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_record_at: '2026-12-15T00:00:00Z'
+  last_verified_at: '2026-12-15T00:00:00Z'
+- resource_id: KA-R-000008
+  title: Learning Transferable Visual Models From Natural Language Supervision
+  resource_type: Research Paper
+  summary: CLIP 原始论文，用大规模图文对比学习获得可迁移的视觉表示，是理解视觉-语言对齐路线的起点。
+  url: https://arxiv.org/abs/2103.00020
+  authors:
+  - Alec Radford
+  - Jong Wook Kim
+  - Chris Hallacy
+  - Aditya Ramesh
+  - Gabriel Goh
+  - Sandhini Agarwal
+  - Girish Sastry
+  - Amanda Askell
+  - Pamela Mishkin
+  - Jack Clark
+  - Gretchen Krueger
+  - Ilya Sutskever
+  publisher: arXiv
+  published_at: null
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_record_at: '2026-12-15T00:00:00Z'
+  last_verified_at: '2026-12-15T00:00:00Z'
+- resource_id: KA-R-000009
+  title: 'DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models'
+  resource_type: Research Paper
+  summary: 给出组相对策略优化（GRPO）的训练方法，用组内奖励归一化替代价值网络，是大模型强化学习中降低显存与调参成本的代表性工作。
+  url: https://arxiv.org/abs/2402.03300
+  authors:
+  - Zhihong Shao
+  - Peiyi Wang
+  - Qihao Zhu
+  - Runxin Xu
+  - Junxiao Song
+  - Xiao Bi
+  - Haowei Zhang
+  - Mingchuan Zhang
+  - Y. K. Li
+  - Y. Wu
+  - Daya Guo
+  publisher: arXiv
+  published_at: null
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_record_at: '2026-12-15T00:00:00Z'
+  last_verified_at: '2026-12-15T00:00:00Z'
+- resource_id: KA-R-000010
+  title: 'RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control'
+  resource_type: Research Paper
+  summary: 把机器人动作表示为文本 token，使视觉语言模型能够直接输出动作，是 VLA 端到端路线的代表性工作。
+  url: https://arxiv.org/abs/2307.15818
+  authors:
+  - Brianna Zitkovich
+  - Tianhe Yu
+  - Sichun Xu
+  - Peng Xu
+  - Ted Xiao
+  - Fei Xia
+  - Jialin Wu
+  - Paul Wohlhart
+  - Stefan Welker
+  - Ayzaan Wahid
+  - Quan Vuong
+  - Vincent Vanhoucke
+  publisher: arXiv
+  published_at: null
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_record_at: '2026-12-15T00:00:00Z'
+  last_verified_at: '2026-12-15T00:00:00Z'
+- resource_id: KA-R-000011
+  title: 'OpenVLA: An Open-Source Vision-Language-Action Model'
+  resource_type: Research Paper
+  summary: 开源 VLA 模型与训练流程，便于复现与在自有数据上微调，是 VLA 工程实践的主要参考实现之一。
+  url: https://arxiv.org/abs/2406.09246
+  authors:
+  - Moo Jin Kim
+  - Karl Pertsch
+  - Siddharth Karamcheti
+  - Ted Xiao
+  - Ashwin Balakrishna
+  - Suraj Nair
+  - Rafael Rafailov
+  - Ethan Foster
+  - Grace Lam
+  - Pannag Sanketi
+  - Quan Vuong
+  - Thomas Kollar
+  - Benjamin Burchfiel
+  - Russ Tedrake
+  - Dorsa Sadigh
+  - Sergey Levine
+  - Percy Liang
+  - Chelsea Finn
+  publisher: arXiv
+  published_at: null
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_record_at: '2026-12-15T00:00:00Z'
+  last_verified_at: '2026-12-15T00:00:00Z'
+- resource_id: KA-R-000012
+  title: 'MVTec AD: Anomaly Detection Dataset'
+  resource_type: Dataset
+  summary: 工业异常检测的公开基准数据集，包含多类工业品的正常样本与缺陷样本，常用于评测无监督缺陷检测方法。
+  url: https://www.mvtec.com/company/research/datasets/mvtec-ad
+  authors:
+  - Paul Bergmann
+  publisher: MVTec Software GmbH
+  published_at: null
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_record_at: '2026-12-15T00:00:00Z'
+  last_verified_at: '2026-12-15T00:00:00Z'
+- resource_id: KA-R-000013
+  title: 'ReAct: Synergizing Reasoning and Acting in Language Models'
+  resource_type: Research Paper
+  summary: 提出把推理轨迹与工具动作交错生成的 ReAct 范式，是 Agent 循环结构（观察-思考-行动）的代表性来源。
+  url: https://arxiv.org/abs/2210.03629
+  authors:
+  - Shunyu Yao
+  - Jeffrey Zhao
+  - Dian Yu
+  - Nan Du
+  - Izhak Shafran
+  - Karthik Narasimhan
+  - Yuan Cao
+  publisher: arXiv
+  published_at: null
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_record_at: '2026-12-15T00:00:00Z'
+  last_verified_at: '2026-12-15T00:00:00Z'
+- resource_id: KA-R-000014
+  title: Visual Instruction Tuning
+  resource_type: Research Paper
+  summary: LLaVA 的原始论文，给出「先做视觉-语言对齐预训练、再做视觉指令微调」的两阶段开源配方与线性投影层的具体实现，是 §4.2 投影结构与 §4.3 训练阶段的主要依据。
+  url: https://arxiv.org/abs/2304.08485
+  authors:
+  - Haotian Liu
+  - Chunyuan Li
+  - Qingyang Wu
+  - Yong Jae Lee
+  publisher: arXiv
+  published_at: '2023-04-17'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_record_at: '2026-12-15T00:00:00Z'
+  last_verified_at: '2026-12-15T00:00:00Z'
+- resource_id: KA-R-000015
+  title: 'BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models'
+  resource_type: Research Paper
+  summary: 提出 Q-Former 桥接结构与「冻结图像编码器与大模型、只训练桥接模块」的两阶段训练方式，是 §4.2 重采样式投影与 §4.3 阶段一做法的主要依据。
+  url: https://arxiv.org/abs/2301.12597
+  authors:
+  - Junnan Li
+  - Dongxu Li
+  - Silvio Savarese
+  - Steven Hoi
+  publisher: arXiv
+  published_at: '2023-01-30'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_record_at: '2026-12-15T00:00:00Z'
+  last_verified_at: '2026-12-15T00:00:00Z'
+- resource_id: KA-R-000016
+  title: Language Models are Few-Shot Learners
+  resource_type: Research Paper
+  summary: GPT-3 原始论文，系统展示大规模自回归语言模型的上下文学习（in-context learning）与少样本提示能力，是理解 LLM 接口、上下文和规模效应的基础来源。
+  url: https://arxiv.org/abs/2005.14165
+  authors:
+  - Tom B. Brown
+  - Benjamin Mann
+  - Nick Ryder
+  - Melanie Subbiah
+  - Jared Kaplan
+  - Prafulla Dhariwal
+  - Arvind Neelakantan
+  - Pranav Shyam
+  - Girish Sastry
+  - Amanda Askell
+  - Sandhini Agarwal
+  - Ariel Herbert-Voss
+  - Gretchen Krueger
+  - Tom Henighan
+  - Rewon Child
+  - Aditya Ramesh
+  - Daniel M. Ziegler
+  - Jeffrey Wu
+  - Clemens Winter
+  - Christopher Hesse
+  - Mark Chen
+  - Eric Sigler
+  - Mateusz Litwin
+  - Scott Gray
+  - Benjamin Chess
+  - Jack Clark
+  - Christopher Berner
+  - Sam McCandlish
+  - Alec Radford
+  - Ilya Sutskever
+  - Dario Amodei
+  publisher: arXiv
+  published_at: '2020-05-28'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000017
+  title: Training Language Models to Follow Instructions with Human Feedback
+  resource_type: Research Paper
+  summary: InstructGPT 论文，给出指令微调与基于人类反馈的强化学习（RLHF）的端到端训练流程，并讨论对齐、有用性与真实性评测。
+  url: https://arxiv.org/abs/2203.02155
+  authors:
+  - Long Ouyang
+  - Jeff Wu
+  - Xu Jiang
+  - Diogo Almeida
+  - Carroll L. Wainwright
+  - Pamela Mishkin
+  - Chong Zhang
+  - Sandhini Agarwal
+  - Katarina Slama
+  - Alex Ray
+  - John Schulman
+  - Jacob Hilton
+  - Fraser Kelton
+  - Luke Miller
+  - Maddie Simens
+  - Amanda Askell
+  - Peter Welinder
+  - Paul Christiano
+  - Jan Leike
+  - Ryan Lowe
+  publisher: arXiv
+  published_at: '2022-03-04'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000018
+  title: The Illustrated Transformer
+  resource_type: Tutorial
+  summary: 以图解方式逐步解释 Transformer 的输入表示、自注意力、多头注意力、位置编码与编码器—解码器结构，适合作为入门后的结构性阅读材料。
+  url: https://jalammar.github.io/illustrated-transformer/
+  authors:
+  - Jay Alammar
+  publisher: jalammar.github.io
+  published_at: '2018-06-27'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E3
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000019
+  title: tiktoken
+  resource_type: Repository
+  summary: OpenAI 开源的分词器实现，提供 BPE 词表加载与 token 计数接口，是验证上下文长度、token 成本与分词行为的工程工具。
+  url: https://github.com/openai/tiktoken
+  authors:
+  - OpenAI
+  publisher: GitHub
+  published_at: null
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000020
+  title: 'Toolformer: Language Models Can Teach Themselves to Use Tools'
+  resource_type: Research Paper
+  summary: 研究让语言模型通过自监督方式学习何时调用外部 API 以及如何把工具返回结果并入后续生成，是工具使用与函数调用研究的代表性工作。
+  url: https://arxiv.org/abs/2302.04761
+  authors:
+  - Timo Schick
+  - Jane Dwivedi-Yu
+  - Roberto Dessì
+  - Roberta Raileanu
+  - Maria Lomeli
+  - Luke Zettlemoyer
+  - Nicola Cancedda
+  - Thomas Scialom
+  publisher: arXiv
+  published_at: '2023-02-09'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000021
+  title: 'Gorilla: Large Language Model Connected with Massive APIs'
+  resource_type: Research Paper
+  summary: 提出面向真实 API 文档的检索增强微调方法，并系统评估模型生成 API 调用的正确性、幻觉与参数适配问题。
+  url: https://arxiv.org/abs/2305.15334
+  authors:
+  - Shishir G. Patil
+  - Tianjun Zhang
+  - Xin Wang
+  - Joseph E. Gonzalez
+  publisher: arXiv
+  published_at: '2023-05-24'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000022
+  title: Function Calling
+  resource_type: Documentation
+  summary: OpenAI 官方函数调用指南，说明 JSON Schema 工具定义、模型返回工具调用参数、应用程序执行与结果回传的接口约定。
+  url: https://platform.openai.com/docs/guides/function-calling
+  authors:
+  - OpenAI
+  publisher: OpenAI
+  published_at: null
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000023
+  title: Tool use with Claude
+  resource_type: Documentation
+  summary: Anthropic 官方工具使用文档，覆盖工具定义、tool_use / tool_result 消息块、并行调用与错误处理等服务端接口语义。
+  url: https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview
+  authors:
+  - Anthropic
+  publisher: Anthropic
+  published_at: null
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000024
+  title: 'Lost in the Middle: How Language Models Use Long Contexts'
+  resource_type: Research Paper
+  summary: 系统评估长上下文模型对位于提示开头、中间和结尾信息的利用差异，揭示“中间信息丢失”现象，是上下文组织与上下文压缩研究的核心证据。
+  url: https://arxiv.org/abs/2307.03172
+  authors:
+  - Nelson F. Liu
+  - Kevin Lin
+  - John Hewitt
+  - Ashwin Paranjape
+  - Michele Bevilacqua
+  - Fabio Petroni
+  - Percy Liang
+  publisher: arXiv
+  published_at: '2023-07-06'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000025
+  title: 'LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding'
+  resource_type: Research Paper
+  summary: 提出覆盖多种任务与语言的长上下文理解基准，给出长上下文检索、摘要、问答与代码理解能力的评测框架。
+  url: https://arxiv.org/abs/2308.14508
+  authors:
+  - Yushi Bai
+  - Xin Lv
+  - Jiajie Zhang
+  - Hongchang Lyu
+  - Jiankai Tang
+  - Zhidian Huang
+  - Zhengxiao Du
+  - Xiao Liu
+  - Aohan Zeng
+  - Lei Hou
+  - Yuxiao Dong
+  - Jie Tang
+  - Juanzi Li
+  publisher: arXiv
+  published_at: '2023-08-28'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000026
+  title: 'LLMLingua: Compressing Prompts for Accelerated Inference of Large Language Models'
+  resource_type: Research Paper
+  summary: 提出基于粗粒度到细粒度压缩的提示压缩方法，用小型语言模型估计 token 重要性并压缩上下文，是上下文压缩范式的代表性工作。
+  url: https://arxiv.org/abs/2310.05736
+  authors:
+  - Huiqiang Jiang
+  - Qianhui Wu
+  - Chin-Yew Lin
+  - Yuqing Yang
+  - Lili Qiu
+  publisher: arXiv
+  published_at: '2023-10-09'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000027
+  title: Prompt caching
+  resource_type: Documentation
+  summary: Anthropic 官方提示缓存文档，说明缓存断点、缓存命中计费、TTL 与上下文复用边界，是上下文工程中缓存与成本设计的一手资料。
+  url: https://docs.anthropic.com/en/docs/build-with-claude/prompt-caching
+  authors:
+  - Anthropic
+  publisher: Anthropic
+  published_at: null
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000028
+  title: Effective context engineering for AI agents
+  resource_type: Article
+  summary: Anthropic 工程团队关于上下文工程的文章，讨论系统提示、工具定义、消息历史与上下文压缩在 Agent 场景中的组织原则，属工程实践来源。
+  url: https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents
+  authors:
+  - Anthropic
+  publisher: Anthropic
+  published_at: '2025-09-29'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E3
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000029
+  title: 'BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding'
+  resource_type: Research Paper
+  summary: 提出双向 Transformer 编码器与掩码语言模型、下一句预测预训练目标，奠定预训练—微调范式。
+  url: https://arxiv.org/abs/1810.04805
+  authors:
+  - Jacob Devlin
+  - Ming-Wei Chang
+  - Kenton Lee
+  - Kristina Toutanova
+  publisher: arXiv
+  published_at: '2018-10-11'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000030
+  title: 'An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale'
+  resource_type: Research Paper
+  summary: ViT 原始论文，展示纯 Transformer 在图像块序列上的大规模预训练效果，并给出归纳偏置与数据规模之间的关键工程 trade-off。
+  url: https://arxiv.org/abs/2010.11929
+  authors:
+  - Alexey Dosovitskiy
+  - Lucas Beyer
+  - Alexander Kolesnikov
+  - Dirk Weissenborn
+  - Xiaohua Zhai
+  - Thomas Unterthiner
+  - Mostafa Dehghani
+  - Matthias Minderer
+  - Georg Heigold
+  - Sylvain Gelly
+  - Jakob Uszkoreit
+  - Neil Houlsby
+  publisher: arXiv
+  published_at: '2020-10-22'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000031
+  title: Scaling Laws for Neural Language Models
+  resource_type: Research Paper
+  summary: 系统拟合语言模型损失与参数量、数据量、计算量之间的幂律关系，是模型规模规划与算力分配的基础文献。
+  url: https://arxiv.org/abs/2001.08361
+  authors:
+  - Jared Kaplan
+  - Sam McCandlish
+  - Tom Henighan
+  - Tom B. Brown
+  - Benjamin Chess
+  - Rewon Child
+  - Scott Gray
+  - Alec Radford
+  - Jeffrey Wu
+  - Dario Amodei
+  publisher: arXiv
+  published_at: '2020-01-23'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000032
+  title: 'RoFormer: Enhanced Transformer with Rotary Position Embedding'
+  resource_type: Research Paper
+  summary: 提出旋转位置编码（RoPE），把相对位置信息编码进查询与键的复数旋转，被现代 LLM 广泛采用。
+  url: https://arxiv.org/abs/2104.09864
+  authors:
+  - Jianlin Su
+  - Yu Lu
+  - Shengfeng Pan
+  - Ahmed Murtadha
+  - Bo Wen
+  - Yunfeng Liu
+  publisher: arXiv
+  published_at: '2021-04-20'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000033
+  title: 'FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness'
+  resource_type: Research Paper
+  summary: 提出 IO 感知的精确注意力算法，通过分块计算与重计算减少显存读写，是 Transformer 训练与推理系统优化的关键基础。
+  url: https://arxiv.org/abs/2205.14135
+  authors:
+  - Tri Dao
+  - Daniel Y. Fu
+  - Stefano Ermon
+  - Atri Rudra
+  - Christopher Ré
+  publisher: arXiv
+  published_at: '2022-05-27'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000034
+  title: The Annotated Transformer
+  resource_type: Tutorial
+  summary: 以逐行代码与注释重写 Transformer 论文的经典教学材料，把数学公式、张量维度与 PyTorch 实现对应起来。
+  url: https://nlp.seas.harvard.edu/annotated-transformer/
+  authors:
+  - Alexander M. Rush
+  publisher: Harvard NLP
+  published_at: null
+  updated_at: null
+  language:
+  - en
+  evidence_level: E2
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000035
+  title: Finetuned Language Models Are Zero-Shot Learners
+  resource_type: Research Paper
+  summary: FLAN 论文，展示多任务指令微调如何显著提升语言模型在未见任务上的零样本泛化能力。
+  url: https://arxiv.org/abs/2109.01652
+  authors:
+  - Jason Wei
+  - Maarten Bosma
+  - Vincent Y. Zhao
+  - Kelvin Guu
+  - Adams Wei Yu
+  - Brian Lester
+  - Nan Du
+  - Andrew M. Dai
+  - Quoc V. Le
+  publisher: arXiv
+  published_at: '2021-09-03'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000036
+  title: Scaling Instruction-Finetuned Language Models
+  resource_type: Research Paper
+  summary: 系统研究指令微调任务数量、模型规模与指令数据对性能的影响，并给出 Flan-T5/Flan-PaLM 系列实验结论。
+  url: https://arxiv.org/abs/2210.11416
+  authors:
+  - Hyung Won Chung
+  - Le Hou
+  - Shayne Longpre
+  - Barret Zoph
+  - Yi Tay
+  - Denny Zhou
+  - Jason Wei
+  - Quoc V. Le
+  publisher: arXiv
+  published_at: '2022-10-20'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000037
+  title: 'LIMA: Less Is More for Alignment'
+  resource_type: Research Paper
+  summary: 仅用少量高质量指令数据微调大模型即获得强对齐效果的实验与分析，是数据质量优先于数量的代表性证据。
+  url: https://arxiv.org/abs/2305.11206
+  authors:
+  - Chunting Zhou
+  - Pengfei Liu
+  - Puxin Xu
+  - Srinivasan Iyer
+  - Jiao Sun
+  - Yuning Mao
+  - Xuezhe Ma
+  - Avia Efrat
+  - Ping Yu
+  - Lili Yu
+  - Susan Zhang
+  - Gargi Ghosh
+  - Mike Lewis
+  - Luke Zettlemoyer
+  - Omer Levy
+  publisher: arXiv
+  published_at: '2023-05-18'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000038
+  title: 'LoRA: Low-Rank Adaptation of Large Language Models'
+  resource_type: Research Paper
+  summary: 提出冻结预训练权重、在注意力层注入低秩更新矩阵的参数高效微调方法，显著降低训练显存与存储成本。
+  url: https://arxiv.org/abs/2106.09685
+  authors:
+  - Edward J. Hu
+  - Yelong Shen
+  - Phillip Wallis
+  - Zeyuan Allen-Zhu
+  - Yuanzhi Li
+  - Shean Wang
+  - Lu Wang
+  - Weizhu Chen
+  publisher: arXiv
+  published_at: '2021-06-17'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000039
+  title: 'QLoRA: Efficient Finetuning of Quantized LLMs'
+  resource_type: Research Paper
+  summary: 结合 4-bit 量化、双重量化与分页优化器实现单卡微调大模型，并分析量化对微调质量的影响。
+  url: https://arxiv.org/abs/2305.14314
+  authors:
+  - Tim Dettmers
+  - Artidoro Pagnoni
+  - Ari Holtzman
+  - Luke Zettlemoyer
+  publisher: arXiv
+  published_at: '2023-05-23'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000040
+  title: SFTTrainer
+  resource_type: Documentation
+  summary: Hugging Face TRL 官方监督微调训练器文档，说明数据集格式、PEFT 集成、序列打包与训练参数配置。
+  url: https://huggingface.co/docs/trl/sft_trainer
+  authors:
+  - Hugging Face
+  publisher: Hugging Face
+  published_at: null
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000041
+  title: Efficiently Scaling Transformer Inference
+  resource_type: Research Paper
+  summary: 系统分析 Transformer 推理中 prefill 与 decode 两阶段的计算特性、算术强度与 KV cache 内存瓶颈，并给出分区并行策略与工程结论。
+  url: https://arxiv.org/abs/2211.05102
+  authors:
+  - Reiner Pope
+  - Sholto Douglas
+  - Aakanksha Chowdhery
+  - Jacob Devlin
+  - James Bradbury
+  - Jonathan Heek
+  - Kefan Xiao
+  - Shivani Agrawal
+  - Jeff Dean
+  publisher: arXiv
+  published_at: '2022-11-08'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000042
+  title: 'Orca: A Distributed Serving System for Transformer-Based Generative Models'
+  resource_type: Research Paper
+  summary: OSDI 2022 论文，提出迭代级调度（continuous batching）与面向生成式模型的分布式服务架构。
+  url: https://www.usenix.org/conference/osdi22/presentation/yu
+  authors:
+  - Gyeong-In Yu
+  - Joo Seong Jeong
+  - Geon-Woo Kim
+  - Soojeong Kim
+  - Byung-Gon Chun
+  publisher: USENIX OSDI
+  published_at: '2022-07-11'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000043
+  title: Efficient Memory Management for Large Language Model Serving with PagedAttention
+  resource_type: Research Paper
+  summary: 提出 PagedAttention 与 KV cache 分页管理，显著降低推理服务中的显存浪费并提升吞吐。
+  url: https://arxiv.org/abs/2309.06180
+  authors:
+  - Woosuk Kwon
+  - Zhuohan Li
+  - Siyuan Zhuang
+  - Ying Sheng
+  - Lianmin Zheng
+  - Cody Hao Yu
+  - Joseph E. Gonzalez
+  - Hao Zhang
+  - Ion Stoica
+  publisher: arXiv
+  published_at: '2023-09-12'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000044
+  title: 'Fast Transformer Decoding: One Write-Head is All You Need'
+  resource_type: Research Paper
+  summary: 提出 Multi-Query Attention（MQA），通过多个查询共享单组键值头减少 decode 阶段 KV cache 带宽瓶颈。
+  url: https://arxiv.org/abs/1911.02150
+  authors:
+  - Noam Shazeer
+  publisher: arXiv
+  published_at: '2019-11-06'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000045
+  title: 'GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints'
+  resource_type: Research Paper
+  summary: 提出 Grouped-Query Attention（GQA），在多头注意力的质量与多查询注意力的推理效率之间取得折中。
+  url: https://arxiv.org/abs/2305.13245
+  authors:
+  - Joshua Ainslie
+  - James Lee-Thorp
+  - Michiel de Jong
+  - Yury Zemlyanskiy
+  - Federico Lebrón
+  - Sumit Sanghai
+  publisher: arXiv
+  published_at: '2023-05-22'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000046
+  title: 'Splitwise: Efficient Generative LLM Inference Using Phase Splitting'
+  resource_type: Research Paper
+  summary: 提出将 prefill 与 decode 拆分到不同资源池的推理架构，并量化其对吞吐、延迟与成本的影响。
+  url: https://arxiv.org/abs/2311.18677
+  authors:
+  - Pratyush Patel
+  - Esha Choukse
+  - Chaojie Zhang
+  - Aashaka Shah
+  - Íñigo Goiri
+  - Saeed Maleki
+  - Ricardo Bianchini
+  publisher: arXiv
+  published_at: '2023-11-30'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000047
+  title: vLLM Documentation
+  resource_type: Documentation
+  summary: vLLM 官方文档，覆盖离线推理、OpenAI 兼容服务、PagedAttention、连续批处理与部署配置等工程接口。
+  url: https://docs.vllm.ai/en/latest/
+  authors:
+  - vLLM Project
+  publisher: vLLM Project
+  published_at: null
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000048
+  title: Generative Adversarial Nets
+  resource_type: Research Paper
+  summary: 提出生成对抗网络（GAN）的原始论文，通过生成器与判别器的极小极大博弈学习数据分布，是生成式建模的基础来源之一。
+  url: https://arxiv.org/abs/1406.2661
+  authors:
+  - Ian J. Goodfellow
+  - Jean Pouget-Abadie
+  - Mehdi Mirza
+  - Bing Xu
+  - David Warde-Farley
+  - Sherjil Ozair
+  - Aaron Courville
+  - Yoshua Bengio
+  publisher: arXiv
+  published_at: '2014-06-10'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000049
+  title: Auto-Encoding Variational Bayes
+  resource_type: Research Paper
+  summary: 提出变分自编码器（VAE）与重参数化技巧，为带隐变量的生成模型提供可扩展的变分推断目标。
+  url: https://arxiv.org/abs/1312.6114
+  authors:
+  - Diederik P. Kingma
+  - Max Welling
+  publisher: arXiv
+  published_at: '2013-12-20'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000050
+  title: Denoising Diffusion Probabilistic Models
+  resource_type: Research Paper
+  summary: 提出 DDPM，将生成建模表述为前向加噪与反向去噪的扩散过程，是现代扩散模型的基础论文。
+  url: https://arxiv.org/abs/2006.11239
+  authors:
+  - Jonathan Ho
+  - Ajay Jain
+  - Pieter Abbeel
+  publisher: arXiv
+  published_at: '2020-06-19'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000051
+  title: The Curious Case of Neural Text Degeneration
+  resource_type: Research Paper
+  summary: 分析最大化概率解码导致的重复与退化问题，提出 Nucleus Sampling（top-p）并系统比较常见解码策略。
+  url: https://arxiv.org/abs/1904.09751
+  authors:
+  - Ari Holtzman
+  - Jan Buys
+  - Li Du
+  - Maxwell Forbes
+  - Yejin Choi
+  publisher: arXiv
+  published_at: '2019-04-25'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000052
+  title: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models
+  resource_type: Research Paper
+  summary: 提出 Chain-of-Thought Prompting，展示通过中间推理步骤的示例提示可显著提升大模型复杂推理表现。
+  url: https://arxiv.org/abs/2201.11903
+  authors:
+  - Jason Wei
+  - Xuezhi Wang
+  - Dale Schuurmans
+  - Maarten Bosma
+  - Brian Ichter
+  - Fei Xia
+  - Ed Chi
+  - Quoc Le
+  - Denny Zhou
+  publisher: arXiv
+  published_at: '2022-01-28'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000053
+  title: Self-Consistency Improves Chain of Thought Reasoning in Language Models
+  resource_type: Research Paper
+  summary: 提出 Self-Consistency：对多条推理路径采样并做答案投票，替代贪心解码以提升推理稳定性。
+  url: https://arxiv.org/abs/2203.11171
+  authors:
+  - Xuezhi Wang
+  - Jason Wei
+  - Dale Schuurmans
+  - Quoc Le
+  - Ed Chi
+  - Sharan Narang
+  - Aakanksha Chowdhery
+  - Denny Zhou
+  publisher: arXiv
+  published_at: '2022-03-21'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000054
+  title: Holistic Evaluation of Language Models
+  resource_type: Research Paper
+  summary: 提出 HELM 综合评测框架，从准确性、鲁棒性、公平性、效率等多维度统一评估语言模型。
+  url: https://arxiv.org/abs/2211.09110
+  authors:
+  - Percy Liang
+  - Rishi Bommasani
+  - Tony Lee
+  - Dimitris Tsipras
+  - Dilara Soylu
+  - Michihiro Yasunaga
+  - et al.
+  publisher: arXiv
+  published_at: '2022-11-16'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000055
+  title: Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena
+  resource_type: Research Paper
+  summary: 系统研究使用强 LLM 作为评审者的方法、一致性及其偏差（位置偏差、冗长偏差、自我偏好），并提出 MT-Bench 与 Chatbot Arena。
+  url: https://arxiv.org/abs/2306.05685
+  authors:
+  - Lianmin Zheng
+  - Wei-Lin Chiang
+  - Ying Sheng
+  - Siyuan Zhuang
+  - Zhanghao Wu
+  - Yonghao Zhuang
+  - Zi Lin
+  - Zhuohan Li
+  - Dacheng Li
+  - Eric P. Xing
+  - Hao Zhang
+  - Joseph E. Gonzalez
+  - Ion Stoica
+  publisher: arXiv
+  published_at: '2023-06-09'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000056
+  title: OWASP Top 10 for LLM Applications
+  resource_type: Documentation
+  summary: OWASP 面向 LLM 应用的十大安全风险清单与缓解建议，覆盖 Prompt Injection、敏感信息泄露、供应链与模型投毒等。
+  url: https://genai.owasp.org/llm-top-10/
+  authors:
+  - OWASP GenAI Security Project
+  publisher: OWASP
+  published_at: null
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000057
+  title: NIST AI Risk Management Framework (AI RMF 1.0)
+  resource_type: Technical Report
+  summary: NIST 发布的 AI 风险管理框架，以 Govern、Map、Measure、Manage 四项职能组织可信 AI 的风险治理。
+  url: https://www.nist.gov/itl/ai-risk-management-framework
+  authors:
+  - National Institute of Standards and Technology
+  publisher: NIST
+  published_at: '2023-01-26'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000058
+  title: Universal and Transferable Adversarial Attacks on Aligned Language Models
+  resource_type: Research Paper
+  summary: 提出 GCG 对抗后缀优化方法，展示对齐语言模型可被可迁移的对抗后缀绕过安全策略，是 Red Teaming 的代表性研究。
+  url: https://arxiv.org/abs/2307.15043
+  authors:
+  - Andy Zou
+  - Zifan Wang
+  - Nicholas Carlini
+  - Milad Nasr
+  - J. Zico Kolter
+  - Matt Fredrikson
+  publisher: arXiv
+  published_at: '2023-07-27'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000059
+  title: 'DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines'
+  resource_type: Research Paper
+  summary: 提出 DSPy，将 LLM 调用与提示策略抽象为可组合模块，并通过自动优化把声明式流水线编译为高质量提示与权重。
+  url: https://arxiv.org/abs/2310.03714
+  authors:
+  - Omar Khattab
+  - Arnav Singhvi
+  - Paridhi Maheshwari
+  - Zhiyuan Zhang
+  - Keshav Santhanam
+  - Sri Vardhamanan
+  - Saify Haque
+  - Ashutosh Thomas
+  - Timo Schick
+  - Hanna Hajishirzi
+  - Lisa Li
+  - Christopher Potts
+  - Matei Zaharia
+  publisher: arXiv
+  published_at: '2023-10-05'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000060
+  title: 'RAGAS: Automated Evaluation of Retrieval Augmented Generation'
+  resource_type: Research Paper
+  summary: 提出 RAGAS 自动化评估指标，用 faithfulness、answer relevance、context relevance 等维度评估 RAG 流水线的检索与生成质量。
+  url: https://arxiv.org/abs/2309.15217
+  authors:
+  - Shahul Es
+  - Jithin James
+  - Luis Espinosa-Anke
+  - Steven Schockaert
+  publisher: arXiv
+  published_at: '2023-09-26'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000061
+  title: 'Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models'
+  resource_type: Research Paper
+  summary: 提出 BIG-bench 多任务基准，覆盖数百项任务以评估语言模型能力边界、规模趋势与社会偏见。
+  url: https://arxiv.org/abs/2206.04615
+  authors:
+  - Aarohi Srivastava
+  - et al.
+  publisher: arXiv
+  published_at: '2022-06-09'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000062
+  title: OpenTelemetry Documentation
+  resource_type: Documentation
+  summary: OpenTelemetry 官方文档，介绍 traces、metrics、logs 与 SDK 接入。
+  url: https://opentelemetry.io/docs/
+  authors:
+  - OpenTelemetry Authors
+  publisher: OpenTelemetry
+  published_at: null
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000063
+  title: OpenTelemetry Semantic Conventions for Generative AI
+  resource_type: Documentation
+  summary: OpenTelemetry 生成式 AI 语义约定，定义模型调用、Token 与工具相关观测属性。
+  url: https://opentelemetry.io/docs/specs/semconv/gen-ai/
+  authors:
+  - OpenTelemetry Authors
+  publisher: OpenTelemetry
+  published_at: null
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000064
+  title: 'MemGPT: Towards LLMs as Operating Systems'
+  resource_type: Research Paper
+  summary: 提出将 LLM 上下文视为分层内存、通过函数调用在主上下文与外部存储间换入换出的记忆架构。
+  url: https://arxiv.org/abs/2310.08560
+  authors:
+  - Charles Packer
+  - Sarah Wooders
+  publisher: arXiv
+  published_at: '2023-10-12'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000065
+  title: 'Generative Agents: Interactive Simulacra of Human Behavior'
+  resource_type: Research Paper
+  summary: 提出带记忆流、反思与计划机制的生成式 Agent 架构，检索综合最近性、重要度与相关性。
+  url: https://arxiv.org/abs/2304.03442
+  authors:
+  - Joon Sung Park
+  - Joseph C. O'Brien
+  publisher: arXiv
+  published_at: '2023-04-07'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000066
+  title: 'AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation'
+  resource_type: Research Paper
+  summary: 提出以可对话 Agent 之间的消息交换构建多 Agent 应用的框架。
+  url: https://arxiv.org/abs/2308.08155
+  authors:
+  - Qingyun Wu
+  - Gagan Bansal
+  publisher: arXiv
+  published_at: '2023-08-16'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000067
+  title: Temporal Documentation
+  resource_type: Documentation
+  summary: Temporal 官方文档，说明持久化工作流执行、Activity 重试与恢复语义。
+  url: https://docs.temporal.io/
+  authors:
+  - Temporal Technologies
+  publisher: Temporal
+  published_at: '2019-10-01'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000068
+  title: FastAPI Documentation
+  resource_type: Documentation
+  summary: FastAPI 官方文档，涵盖请求校验、依赖注入、异步接口与流式响应。
+  url: https://fastapi.tiangolo.com/
+  authors:
+  - Sebastián Ramírez
+  publisher: FastAPI
+  published_at: null
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'
+- resource_id: KA-R-000069
+  title: Agent2Agent (A2A) Protocol Specification
+  resource_type: Documentation
+  summary: A2A 协议规范，定义独立 Agent 间能力发现、任务协作与消息交换。
+  url: https://a2a-protocol.org/latest/specification/
+  authors: []
+  publisher: A2A Project
+  published_at: '2025-04-09'
+  updated_at: null
+  language:
+  - en
+  evidence_level: E1
+  quality_level: A
+  status: Active
+  created_at: '2026-12-16T00:00:00Z'
+  updated_record_at: '2026-12-16T00:00:00Z'
+  last_verified_at: '2026-12-16T00:00:00Z'

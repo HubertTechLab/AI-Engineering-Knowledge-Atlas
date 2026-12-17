@@ -1,0 +1,23 @@
+# Relationship 记录模板
+# 复制到 registry/relationships.yaml 的 items 列表末尾，替换占位值。
+# 禁止在此记录父子层级（用 nodes.yaml 的 parent_id）与资源覆盖（用 resource_links.yaml 的 Covers）。
+
+- relationship_id: "KA-REL-XXXXXX"
+  source_node_id: "KA-N-XXXXXX"
+  target_node_id: "KA-N-XXXXXX"
+  relationship_type: "Depends-On"  # Related-To | Depends-On | Applied-In | Implements | Extends | Replaces
+  description: ""                  # 说明关系语义，不能为空
+  direction: "Directed"             # Related-To 必须为 Undirected，其余为 Directed
+  status: "Active"                  # Active | Deprecated
+  created_at: "YYYY-MM-DDT00:00:00Z"
+  updated_at: "YYYY-MM-DDT00:00:00Z"
+
+# Resource Link 记录模板（写入 registry/resource_links.yaml）
+# - link_id: "KA-RL-XXXXXX"
+#   resource_id: "KA-R-XXXXXX"
+#   node_id: "KA-N-XXXXXX"
+#   link_type: "Covers"              # Covers | Explains | Implements | Demonstrates | Evaluates | Compares | Introduces
+#   coverage: "Full"                 # Full | Partial | Introductory
+#   featured: false
+#   relevance: 0.8                   # 0–1 数值
+#   created_at: "YYYY-MM-DDT00:00:00Z"

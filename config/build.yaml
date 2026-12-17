@@ -1,0 +1,123 @@
+# AI Engineering Knowledge Atlas - Build Configuration
+# Authority: shared build paths, baselines and validation boundaries.
+# Mode-specific content filters live in build/config/{development,production}.yaml.
+
+paths:
+  registry_dir: "registry"
+  schema_dir: "schemas"
+  tracks_dir: "tracks"
+  topics_dir: "topics"
+  indexes_dir: "indexes"
+  templates_dir: "templates"
+  build_dir: "build"
+  dist_dir: "dist"
+  output_html: "dist/AI-Engineering-Knowledge-Atlas.html"
+
+required_files:
+  - "README.md"
+  - "CHANGELOG.md"
+  - "registry/nodes.yaml"
+  - "registry/resources.yaml"
+  - "registry/relationships.yaml"
+  - "registry/resource_links.yaml"
+  - "registry/taxonomy.yaml"
+  - "registry/taxonomy_events.yaml"
+  - "registry/title_collision_allowlist.yaml"
+  - "schemas/node.schema.json"
+  - "schemas/resource.schema.json"
+  - "schemas/relationship.schema.json"
+  - "schemas/resource_link.schema.json"
+  - "schemas/taxonomy.schema.json"
+  - "schemas/taxonomy_event.schema.json"
+  - "schemas/title_collision.schema.json"
+
+registry_files:
+  nodes: "registry/nodes.yaml"
+  resources: "registry/resources.yaml"
+  relationships: "registry/relationships.yaml"
+  resource_links: "registry/resource_links.yaml"
+  taxonomy: "registry/taxonomy.yaml"
+  taxonomy_events: "registry/taxonomy_events.yaml"
+  title_collisions: "registry/title_collision_allowlist.yaml"
+
+schema_files:
+  nodes: "schemas/node.schema.json"
+  resources: "schemas/resource.schema.json"
+  relationships: "schemas/relationship.schema.json"
+  resource_links: "schemas/resource_link.schema.json"
+  taxonomy: "schemas/taxonomy.schema.json"
+  taxonomy_events: "schemas/taxonomy_event.schema.json"
+  title_collisions: "schemas/title_collision.schema.json"
+
+# Physical location of each Track. Keyed by Canonical ID so that renaming a
+# directory never changes identity, and changing a Track display code never
+# requires touching program code.
+track_directories:
+  KA-N-000002: "tracks/00-cross-domain-foundations"
+  KA-N-000003: "tracks/01-1-ai-applications-agent-systems"
+  KA-N-000004: "tracks/01-2-multimodal-generative-models"
+  KA-N-000005: "tracks/02-1-llm-algorithms-post-training"
+  KA-N-000006: "tracks/02-2-ai-training-inference-infrastructure"
+  KA-N-000007: "tracks/03-1-embodied-ai-robotics-autonomous-driving"
+  KA-N-000008: "tracks/03-2-industrial-ai-applications"
+
+# Accepted baseline counts. A deviation is a structural change and must go
+# through Taxonomy Governance instead of being silently absorbed by the build.
+expected_counts:
+  Domain: 1
+  Track: 7
+  Module: 118
+  # Step 3.5.5 Phase A introduces the first Topic-level nodes. The baseline is
+  # widened here explicitly instead of being absorbed silently by the build.
+  Topic: 3
+
+content:
+  module_document_pattern: "{canonical_id}.md"
+  topic_directory_pattern: "topics/{module_canonical_id}"
+  frontmatter_delimiter: "---"
+  allowed_content_statuses:
+    - "Draft"
+    - "In Review"
+    - "Accepted"
+    - "Published"
+    - "Needs Review"
+    - "Superseded"
+  publishable_statuses:
+    - "Accepted"
+    - "Published"
+  review_required_statuses:
+    - "Accepted"
+    - "Published"
+  required_module_sections:
+    - "Module Overview"
+    - "Scope & Boundaries"
+    - "Core Knowledge"
+    - "Related Knowledge"
+    - "Maintenance Notes"
+  placeholders:
+    - "TODO"
+    - "TBD"
+    - "FIXME"
+    - "XXXXXX"
+    - "待补充"
+    - "占位"
+
+validation:
+  duplicate_policy: "error"
+  require_scope: true
+  require_definition: true
+  require_track_readme: true
+  check_external_urls: false
+
+pilot:
+  # Nodes expected to have a Module document.
+  # Historical Pilot baseline (7 representative Modules); all 118 Modules now
+  # have documents. Kept as a regression check that these 7 never disappear.
+  module_documents:
+    - "KA-N-000026"
+    - "KA-N-000030"
+    - "KA-N-000050"
+    - "KA-N-000066"
+    - "KA-N-000076"
+    - "KA-N-000103"
+    - "KA-N-000117"

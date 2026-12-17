@@ -1,0 +1,53 @@
+# AI Engineering Knowledge Atlas - Taxonomy Event Registry
+# Authority: append-only history of taxonomy structure and node identity changes.
+# Routine content edits, link updates and wording fixes do NOT create events here.
+# The initial freeze of 126 nodes is recorded by Registry V1.0 plus the repository CHANGELOG,
+# so this registry starts empty: the first post-freeze structural change produces KA-EVT-000001.
+
+schema_version: "1.0"
+items:
+  - event_id: KA-EVT-000001
+    event_type: Created
+    affected_node_ids:
+      - KA-N-000127
+    previous_values: null
+    new_values:
+      canonical_id: KA-N-000127
+      display_code: 01.1.03.01
+      node_type: Topic
+      name_zh: Agent 循环与终止条件
+      parent_id: KA-N-000026
+    reason: Step 3.5.5 Phase A 建立首个 Topic 层节点，用于承载 Agent 循环结构与终止条件这一具有独立学习价值的主题，避免父 Module 正文过度膨胀。
+    effective_at: '2026-12-15T00:00:00Z'
+    version: 1.0.0
+    notes: 首个 post-freeze 结构变更；同时把 config/build.yaml 的 expected_counts 扩展为 Topic 3，需经用户批准。
+  - event_id: KA-EVT-000002
+    event_type: Created
+    affected_node_ids:
+      - KA-N-000128
+    previous_values: null
+    new_values:
+      canonical_id: KA-N-000128
+      display_code: 01.1.07.01
+      node_type: Topic
+      name_zh: 文档切分与索引策略
+      parent_id: KA-N-000030
+    reason: Step 3.5.5 Phase A 将 RAG 模块中“切分与索引”这一可独立维护、可独立评测的主题下沉为 Topic。
+    effective_at: '2026-12-15T00:00:00Z'
+    version: 1.0.0
+    notes: 与 KA-EVT-000001 同批提交。
+  - event_id: KA-EVT-000003
+    event_type: Created
+    affected_node_ids:
+      - KA-N-000129
+    previous_values: null
+    new_values:
+      canonical_id: KA-N-000129
+      display_code: 02.2.02.01
+      node_type: Topic
+      name_zh: CUDA 执行模型与内存层次
+      parent_id: KA-N-000076
+    reason: Step 3.5.5 Phase A 将 GPU 编程中“执行模型与内存层次”这一基础且稳定的知识块下沉为 Topic，供后续算子与编译器模块交叉引用。
+    effective_at: '2026-12-15T00:00:00Z'
+    version: 1.0.0
+    notes: 与 KA-EVT-000001 同批提交。

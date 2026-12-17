@@ -1,0 +1,255 @@
+# Verification Ledger — 验证状态台账
+#
+# 规则：governance/repository-change-verification-protocol.md
+# 结构校验：python build/scripts/check_verification_ledger.py
+#
+# 每条 entry 只对其 baseline 所记录的 Git 状态有效。HEAD 改变或受影响文件变化后，
+# 对应条目必须标记为 Stale，直到重新执行并记录新的基线。禁止把旧 Commit 的结果当作当前 HEAD 的结果。
+# 本文件不得写入本机绝对路径、个人邮箱、账户名或凭证。
+
+schema_version: 1
+protocol: governance/repository-change-verification-protocol.md
+updated_at: "2026-12-18T00:10:00+08:00"
+
+baselines:
+  baseline-2026-12-17-a:
+    commit: a81ab3fcc1df5f21c2c672ed2b09b8e423bd05aa
+    branch: main
+    worktree: dirty
+    dirty_tracked_files: 109
+    recorded_at: "2026-12-17T22:36:00+08:00"
+    note: >-
+      已归档的初始基线（引入验证协议时的脏工作树）。其中的失败项已由后续修复工作包解决；
+      本基线的条目结果不再作为当前状态引用，当前状态见 baseline-2026-12-17-d。
+
+  baseline-2026-12-17-b:
+    commit: 2537f1f79b4a9f3918e3a1755acfcbd90ee7cd3f
+    branch: main
+    worktree: clean
+    recorded_at: "2026-12-17T23:30:00+08:00"
+    note: >-
+      已归档的 HTML 导航与表格渲染修复基线（main）。其内容、哈希与测试结果由后续工作包取代；
+      当前状态见 baseline-2026-12-17-d。
+
+  baseline-2026-12-17-c:
+    commit: 2a047c98e990128af8cd74ae1346cd1348feba31
+    branch: main
+    worktree: clean
+    recorded_at: "2026-12-17T23:40:00+08:00"
+    note: >-
+      已归档的 Standalone HTML Mermaid 渲染修复基线（18 幅图、3,070,733 bytes、366 passed / 3 skipped）。
+      其内容、哈希与测试结果由 Step 3.6.11 字符画转 Mermaid 工作包取代；
+      当前状态见 baseline-2026-12-17-d。
+
+  baseline-2026-12-17-d:
+    commit: a8a52780a9be9af8b8b60012583e05713e8b3fcc
+    branch: main
+    worktree: clean
+    recorded_at: "2026-12-18T00:10:00+08:00"
+    note: >-
+      已发布内容字符画/制表符流程图转 Mermaid 后的干净 Source 基线（main 提交 a8a5278，
+      其父提交 e794f370dc2377351868d1f0c0661bdc95ebee3e 为内容、测试、文档、报告修复提交；
+      a8a5278 在干净克隆中按固定日期 2026-12-17T00:00:00Z 重建并提交规范 HTML 三件套）。
+      该基线上执行了全量 pytest（368 passed, 3 skipped）、三模式 validate、hygiene 与
+      build-reproducibility。Public Export 一致性快照为单根提交
+      24ed5af5e78cfd1c53ab201e8af4e05caa371e48（464 个跟踪路径、通用提交身份、manifest provenance
+      为公开约定 null/null）；随后追加本台账与变更记录后最终为 465 个跟踪路径，HEAD 相应前移。
+      按协议保守规则，台账与变更记录自身提交仅改 reports/verification 区域，但 HEAD 已前移，
+      这些条目在下一工作包需重跑或标记 Stale；本次在基线 a8a5278 上全部实测，并在最终导出快照上复核。
+
+entries:
+  - id: diff-review
+    level: L1
+    title: 变更范围复核
+    command: git status --short && git diff --stat && git diff --check
+    scope: ["**"]
+    baseline: baseline-2026-12-17-d
+    status: Valid
+    result: >-
+      Source 基线 a8a5278 工作树 clean；本轮包含 22 篇已发布内容（23 个字符画流程图块转 Mermaid 与
+      KA-N-000076 表格化、content_version 1.0.1）、测试与断言同步、文档与浏览器证据更新、
+      Step 3.6.11 报告、重建的 dist 三件套（41 幅 Mermaid 图）；git diff --check 通过；无意外删除或覆盖。
+    verified_at: "2026-12-18T00:10:00+08:00"
+    report: reports/verification/change-records/2026-12-17-ascii-art-diagrams-to-mermaid.md
+
+  - id: hygiene
+    level: L2
+    title: 仓库卫生、隐私与凭证扫描
+    command: python build/scripts/check_repo_hygiene.py --include-untracked
+    scope: ["**"]
+    baseline: baseline-2026-12-17-d
+    status: Valid
+    result: >-
+      PASS；基线 a8a5278 上 files considered=464 scanned=460 skipped=4；隐私命中 0；
+      规范 HTML sha256=b9d62c0664992b65823c527e936f8e021ea56c9f45356c9ba0f8beaab9630334 bytes=3127846，
+      与 .sha256、manifest.json 一致；Source、Public Export 与 clean clone 均通过。
+    verified_at: "2026-12-18T00:10:00+08:00"
+    report: reports/verification/change-records/2026-12-17-ascii-art-diagrams-to-mermaid.md
+
+  - id: ledger
+    level: L1
+    title: 验证台账结构校验
+    command: python build/scripts/check_verification_ledger.py
+    scope: ["reports/verification/**", "governance/repository-change-verification-protocol.md"]
+    baseline: baseline-2026-12-17-d
+    status: Valid
+    result: "PASS；16 个标准检查项，4 个基线（1 个当前 + 3 个历史归档）"
+    verified_at: "2026-12-18T00:10:00+08:00"
+
+  - id: validate-development
+    level: L2
+    title: V1–V5 校验（development）
+    command: python build/scripts/validate.py --mode development
+    scope: ["**"]
+    baseline: baseline-2026-12-17-d
+    status: Valid
+    result: "PASSED；ERROR 0 / CRITICAL 0 / WARNING 0 / INFO 1（Source a8a5278、Public Export、clean clone 一致）"
+    verified_at: "2026-12-18T00:10:00+08:00"
+
+  - id: validate-validation
+    level: L2
+    title: V1–V5 校验（validation）
+    command: python build/scripts/validate.py --mode validation
+    scope: ["**"]
+    baseline: baseline-2026-12-17-d
+    status: Valid
+    result: "PASSED；ERROR 0 / CRITICAL 0 / WARNING 0 / INFO 1（Source a8a5278、Public Export、clean clone 一致）"
+    verified_at: "2026-12-18T00:10:00+08:00"
+
+  - id: validate-production
+    level: L2
+    title: V1–V5 校验（production）
+    command: python build/scripts/validate.py --mode production
+    scope: ["**"]
+    baseline: baseline-2026-12-17-d
+    status: Valid
+    result: "PASSED；ERROR 0 / CRITICAL 0 / WARNING 0 / INFO 1（Source a8a5278、Public Export、clean clone 一致）"
+    verified_at: "2026-12-18T00:10:00+08:00"
+
+  - id: pytest
+    level: L2
+    title: 全量 pytest
+    command: python -m pytest build/tests -q
+    scope: ["**"]
+    baseline: baseline-2026-12-17-d
+    status: Valid
+    result: >-
+      368 passed, 3 skipped。Source a8a5278、Public Export 与 Public clean clone 均通过；
+      新增覆盖已发布内容无残留非 Mermaid 字符画/制表符流程图代码块、22 篇转换文件 Mermaid 与 1.0.1 修订摘要、
+      41 个 Mermaid 围栏全部渲染、规范结构 41 figures / 319 tables 与新版本分布 1.0.0: 18 / 1.0.1: 103，
+      并保留表格、锚点唯一性、TOC 目标、release 复现与授权清单测试。
+    verified_at: "2026-12-18T00:10:00+08:00"
+    report: reports/verification/change-records/2026-12-17-ascii-art-diagrams-to-mermaid.md
+
+  - id: build-reproducibility
+    level: L2
+    title: 固定日期 Production 构建与规范 HTML 哈希一致
+    command: >-
+      python build/scripts/build.py --mode production --build-date 2026-12-17T00:00:00Z
+      --out <repo-external-output>/AI-Engineering-Knowledge-Atlas.html
+    scope: ["**"]
+    baseline: baseline-2026-12-17-d
+    status: Valid
+    result: >-
+      Source 干净克隆（e794f37）与 Public clean clone 固定日期 Production 构建均得到
+      sha256=b9d62c0664992b65823c527e936f8e021ea56c9f45356c9ba0f8beaab9630334、3,127,846 bytes，
+      与 dist/AI-Engineering-Knowledge-Atlas.html 规范产物逐字节一致；V6 ERROR 0 / CRITICAL 0 / WARNING 0 / INFO 1；
+      产物含 41 个 figure.mermaid-diagram 与 41 个内联 SVG，原始 language-mermaid 0，非 Mermaid 字符画代码块 0。
+    verified_at: "2026-12-18T00:10:00+08:00"
+
+  - id: docs-links
+    level: L2
+    title: 文档链接与交叉引用
+    command: python -m pytest build/tests/test_repository_finalization.py -q
+    scope: ["**/*.md"]
+    baseline: baseline-2026-12-17-d
+    status: Valid
+    result: "passed（含 README、docs、reports 相对链接、CI 配置守卫、授权路径与 RCVP 引用检查；规范结构断言 41 figures）"
+    verified_at: "2026-12-18T00:10:00+08:00"
+
+  - id: license-scope
+    level: L2
+    title: 代码授权清单一致性
+    command: python -m pytest build/tests/test_repository_finalization.py -q -k license
+    scope: ["CODE-LICENSE-MAP.md", "build/**", ".github/workflows/**"]
+    baseline: baseline-2026-12-17-d
+    status: Valid
+    result: "3 passed；CODE-LICENSE-MAP.md 列出 36 个路径（含 build/scripts/mermaid.py），全部存在、无重复"
+    verified_at: "2026-12-18T00:10:00+08:00"
+
+  - id: clean-clone-build
+    level: L3
+    title: 干净 Clone 独立安装与构建
+    command: 见 docs/setup-and-build.md
+    scope: ["requirements.txt", "build/**", ".github/workflows/**"]
+    baseline: baseline-2026-12-17-d
+    status: Valid
+    result: >-
+      Public Export clean clone：独立 .venv 执行 pip install -r requirements.txt 退出码 0；
+      三模式校验 PASSED；pytest 368 passed, 3 skipped；hygiene PASS；ledger PASS；
+      固定日期 Production 构建哈希 b9d62c0664992b65823c527e936f8e021ea56c9f45356c9ba0f8beaab9630334 与规范产物一致。
+    verified_at: "2026-12-18T00:10:00+08:00"
+
+  - id: ci
+    level: L3
+    title: 远端完整 CI
+    command: .github/workflows/ci.yml
+    scope: ["**"]
+    baseline: baseline-2026-12-17-d
+    status: Blocked
+    result: "未创建 Remote、未 Push，GitHub Actions 尚无远端运行记录；本地已执行 CI 全部等价检查。"
+    note: "待维护者提供 Public GitHub 远端并 Push 后观察首次 Actions 运行。"
+
+  - id: history-privacy
+    level: L3
+    title: 完整 Git 历史隐私扫描
+    command: git log -p 审计并按 check_repo_hygiene.py 规则扫描全部提交对象
+    scope: ["**"]
+    baseline: baseline-2026-12-17-d
+    status: Valid
+    result: >-
+      Public Export 单根提交（一致性快照 24ed5af，最终记录同步提交仍为单根提交、465 个跟踪路径）：
+      全部 blob 内容规则命中 0；仅提交元数据中的通用 noreply 占位地址被通用邮箱正则提示 2 条
+      （非个人邮箱，无个人姓名）；git fsck --full --strict 通过；无 Remote、无 Tag、无 Stash；
+      Source 跟踪文本扫描无个人邮箱/私有账户名；无本机绝对路径、凭证或私网地址。
+    verified_at: "2026-12-18T00:10:00+08:00"
+
+  - id: license-boundary
+    level: L3
+    title: License 与第三方材料边界
+    command: 人工核验 LICENSE、CODE-LICENSE-MAP.md、THIRD-PARTY-NOTICES.md
+    scope: ["LICENSE", "LICENSES/**", "CODE-LICENSE-MAP.md", "CONTENT-RIGHTS.md", "THIRD-PARTY-NOTICES.md"]
+    baseline: baseline-2026-12-17-d
+    status: Valid
+    result: >-
+      LICENSE（Apache-2.0）、LICENSES/Apache-2.0.txt（SHA-256 cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30，
+      与 Apache 官方文本一致）、CODE-LICENSE-MAP.md（36 个工程文件）、CONTENT-RIGHTS.md、
+      THIRD-PARTY-NOTICES.md 齐全且测试通过；Mermaid 第三方包未被 vendor 或内嵌，静态 SVG 由项目自有
+      build/scripts/mermaid.py 生成；Public Export 无私有历史、无个人身份、无额外 Public-only 文件；
+      第三方内容未做逐篇法律审计，边界已披露。
+    verified_at: "2026-12-18T00:10:00+08:00"
+
+  - id: standalone-offline
+    level: L3
+    title: Standalone HTML 离线运行验证
+    command: 浏览器验证并记录到 reports/browser-verification.json
+    scope: ["build/**", "dist/**"]
+    baseline: baseline-2026-12-17-d
+    status: Valid
+    result: >-
+      规范 HTML（sha256=b9d62c06…0334、3,127,846 bytes）经 Windows Chromium file:// 验证：
+      41 个 figure.mermaid-diagram 均含 mermaid-svg、原始 language-mermaid 0、13 个宽图可横向滚动并带提示；
+      控制台 0 消息、仅 1 条 file:// 200 文档请求；重复 id 0、未渲染表格段落 0、表格 319、<pre> 121；
+      几何自检 41 图 problems=0，Canvas 标签宽度检查 0 溢出；无头 Chrome 截图抽查 5 篇 6 图显示正常；
+      Edge/Firefox/Safari 明确标记 not_evaluated。
+    verified_at: "2026-12-18T00:10:00+08:00"
+    report: reports/browser-verification.json
+
+  - id: release-gate
+    level: L3
+    title: 正式发布资格门槛（D-21）
+    command: python build/scripts/release_gate.py --version <version>
+    scope: ["releases/**", "dist/**"]
+    baseline: baseline-2026-12-17-d
+    status: Not Run
+    note: "本次为已发布内容字符画转 Mermaid 与公开导出同步，不是正式 Release；未创建 Tag/Release，未执行 D-21 门槛。"

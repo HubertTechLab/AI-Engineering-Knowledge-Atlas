@@ -1,0 +1,122 @@
+# License
+
+**Project:** AI Engineering Knowledge Atlas
+
+**Copyright (c) 2026 AI Engineering Knowledge Atlas. All rights reserved.**
+
+This repository uses **Split Licensing**. Different categories of material in this
+repository are governed by different terms. File-level scope is controlled by
+`CODE-LICENSE-MAP.md` and must not be inferred from directory names alone.
+
+## 1. Project Licensing Overview
+
+- **Engineering code** authored by the project is licensed under the **Apache License,
+  Version 2.0**, but only for the files explicitly identified in `CODE-LICENSE-MAP.md`.
+  The complete, unmodified license text is provided in `LICENSES/Apache-2.0.txt`.
+- **Knowledge content and other project materials** — including all Module and Topic
+  content, the Taxonomy, the Knowledge Registry, relationships, resource metadata,
+  governance and decision records, review records, reports, project documentation,
+  templates, and project-authored content in the Standalone HTML — are **All Rights
+  Reserved**. See `CONTENT-RIGHTS.md`.
+- **Third-party materials** — including referenced papers, official documentation,
+  standards, courses, web pages, third-party code, images, and dependencies — remain
+  the property of their respective rights holders and are **not** licensed by this
+  project. See `THIRD-PARTY-NOTICES.md`.
+
+Apache License 2.0 does **not** apply to the repository as a whole. The repository
+must not be described or redistributed as an Apache-2.0 project.
+
+## 2. Engineering Code
+
+Subject to the exact file list in `CODE-LICENSE-MAP.md`:
+
+- The project-authored Python build pipeline, validators, tests, repository hygiene
+  and auxiliary scripts, build templates and static frontend assets, and the GitHub
+  Actions CI workflow that are **explicitly listed** in `CODE-LICENSE-MAP.md` are
+  licensed under the Apache License, Version 2.0 (`LICENSES/Apache-2.0.txt`).
+- Only the files explicitly listed in `CODE-LICENSE-MAP.md` are covered. Any file
+  that is not explicitly listed — including future files — is **not** licensed under
+  Apache-2.0 and must not be presumed to be covered. Future engineering code becomes
+  covered only after it is explicitly registered in `CODE-LICENSE-MAP.md`.
+- No copyright or license header changes to existing files are required by this
+  notice.
+
+## 3. Knowledge Content and Project Materials
+
+All project knowledge content and other project materials are **All Rights Reserved**
+to the extent of the rights owned or controlled by AI Engineering Knowledge Atlas.
+
+This includes, without limitation: the 118 Module documents, the 3 Topic documents,
+the Taxonomy, the Knowledge Registry, Knowledge Relationships, the Resource Registry
+and Resource Links, Governance, Decision Records, Review Records, architecture and
+design specifications, templates, reports, repository documentation, and the
+project-original knowledge content and materials in the Standalone HTML artifact.
+
+No license is granted by this repository to copy, reproduce, republish, mirror,
+repackage, adapt, redistribute, or commercially use the project-original knowledge
+content or other project materials, in whole or in substantive part, without the
+prior written permission of the rights holder. See `CONTENT-RIGHTS.md`.
+
+### Standalone HTML artifact
+
+`dist/AI-Engineering-Knowledge-Atlas.html` is a composite artifact built from
+engineering code, knowledge content, taxonomy and resource data, and frontend
+implementation. It is **not** licensed under Apache-2.0 as a whole:
+
+- Project-original knowledge content and materials in the HTML remain **All Rights
+  Reserved**.
+- Identifiable project engineering code in the HTML is licensed under Apache-2.0 only
+  to the extent the corresponding source file is explicitly listed in
+  `CODE-LICENSE-MAP.md`.
+- Third-party materials remain subject to their original rights and licenses.
+- Embedded engineering code does not grant any license to the knowledge content, and
+  the HTML must not be labeled as Apache-2.0 in its entirety.
+
+## 4. Third-Party Materials
+
+Third-party papers, official documentation, standards, courses, web pages, datasets,
+repositories, code, images, screenshots, quotations, and other materials referenced
+or cited by the project remain the property of their respective rights holders and
+are governed by their own terms. They are not covered by Apache-2.0 or by any other
+license granted by this project.
+
+Metadata, links, bibliographic citations, and resource registry entries do not grant,
+and must not be read as granting, any right to reproduce or redistribute the
+referenced third-party material. See `THIRD-PARTY-NOTICES.md`.
+
+## 5. No Implied License
+
+- The presence of this repository on a public hosting platform, including public
+  visibility on GitHub, does **not** by itself grant any license to copy, modify,
+  distribute, republish, commercially use, or create derivative works from the
+  repository or any part of it.
+- No license is granted for any file, content, or material by implication, estoppel,
+  exhaustion, or otherwise, except as expressly stated in this file,
+  `LICENSES/Apache-2.0.txt`, and `CODE-LICENSE-MAP.md`.
+- Any use not expressly permitted by the applicable license terms requires prior
+  written permission from the rights holder.
+
+## 6. Requests for Additional Permission
+
+For licensing inquiries, commercial use, republication, translation, redistribution,
+or any other use beyond the terms stated here, please contact the rights holder for
+**AI Engineering Knowledge Atlas** through the repository owner's contact channel on
+the hosting platform where this repository is published, or through any other
+official contact channel designated by the rights holder. No permission is granted
+until the rights holder provides it in writing.
+
+## 7. Copyright Notice
+
+Copyright (c) 2026 AI Engineering Knowledge Atlas. All rights reserved.
+
+This copyright notice applies only to material that AI Engineering Knowledge Atlas
+owns or is entitled to license. It does not assert any right in, or claim ownership
+of, third-party papers, documentation, images, code, or other third-party materials,
+which remain with their respective rights holders.
+
+See also:
+
+- `LICENSES/Apache-2.0.txt` — complete official Apache License, Version 2.0 text.
+- `CODE-LICENSE-MAP.md` — exact file-level scope of the Apache-2.0 engineering code license.
+- `CONTENT-RIGHTS.md` — rights statement for knowledge content and project materials.
+- `THIRD-PARTY-NOTICES.md` — third-party materials and dependency boundary notice.

@@ -1,0 +1,22 @@
+# Development build profile
+# Includes unfinished content so the author can preview drafts locally.
+# Never distributes this artifact.
+
+profile: "development"
+description: "本地开发预览，包含未完成内容。"
+
+content:
+  include_statuses:
+    - "Draft"
+    - "In Review"
+    - "Accepted"
+    - "Published"
+    - "Needs Review"
+  exclude_statuses:
+    - "Superseded"
+  require_accepted_for_publish: false
+
+output:
+  html: "dist/dev/AI-Engineering-Knowledge-Atlas.dev.html"
+  embed_search_index: true
+  minify: false

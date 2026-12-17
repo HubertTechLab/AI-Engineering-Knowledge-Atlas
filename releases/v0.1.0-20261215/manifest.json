@@ -1,0 +1,81 @@
+{
+  "manifest_version": "2.0",
+  "release": {
+    "atlas_version": "0.1.0",
+    "release_type": "preview",
+    "roadmap_version": "1.1",
+    "node_specification_version": "1.1",
+    "registry_version": "1.0.0",
+    "registry_schema_version": "1.0",
+    "taxonomy_version": "1.1",
+    "content_template_version": "1.0",
+    "mode": "production",
+    "build_date": "2026-12-15T13:59:00Z",
+    "build_id": "production-0.1.0-20261215T135900Z"
+  },
+  "content": {
+    "published_documents": 10,
+    "published_modules": 7,
+    "published_topics": 3,
+    "unpublished_modules": 111,
+    "content_versions": {
+      "1.0.0": 10
+    }
+  },
+  "provenance": {
+    "git_commit": "f38dda25115dc0f8c1f9f7bf51813bf3762383c7",
+    "git_dirty": true
+  },
+  "build": {
+    "tool": "build.py",
+    "tool_versions": {
+      "python": "3.13.16",
+      "PyYAML": "6.0.2",
+      "jsonschema": "4.23.0",
+      "markdown-it-py": "3.0.0",
+      "Jinja2": "3.1.4"
+    },
+    "source_validation": {
+      "ERROR": 0,
+      "CRITICAL": 0,
+      "WARNING": 0,
+      "INFO": 2
+    }
+  },
+  "coverage": {
+    "tracks": 7,
+    "modules_total": 118,
+    "modules_with_content": 7,
+    "search_entries": 128,
+    "included_node_ids": [
+      "KA-N-000026",
+      "KA-N-000030",
+      "KA-N-000050",
+      "KA-N-000066",
+      "KA-N-000076",
+      "KA-N-000103",
+      "KA-N-000117",
+      "KA-N-000127",
+      "KA-N-000128",
+      "KA-N-000129"
+    ],
+    "excluded_node_ids": []
+  },
+  "artifact": {
+    "filename": "AI-Engineering-Knowledge-Atlas.html",
+    "bytes": 349251,
+    "sha256": "16fe1849db487999bab69684a304d57be2888811d328a6ac95348a74b8953c78",
+    "encoding": "utf-8",
+    "standalone": true,
+    "embedding": [
+      "css",
+      "javascript",
+      "search-index"
+    ]
+  },
+  "validation": {
+    "source_v1_v5": "passed",
+    "artifact_v6": "passed"
+  },
+  "notes": []
+}

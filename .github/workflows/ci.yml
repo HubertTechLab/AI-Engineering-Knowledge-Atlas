@@ -1,0 +1,93 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-test-build:
+    name: Validate, test and reproduce HTML (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+
+      - name: Repository hygiene and tracked artifact policy
+        run: python build/scripts/check_repo_hygiene.py
+
+      - name: Verification ledger structure (Repository Change Verification Protocol)
+        run: python build/scripts/check_verification_ledger.py
+
+      - name: Validate source (development mode)
+        run: python build/scripts/validate.py --mode development
+
+      - name: Validate source (validation mode)
+        run: python build/scripts/validate.py --mode validation
+
+      - name: Validate source (production mode)
+        run: python build/scripts/validate.py --mode production
+
+      - name: Run full pytest suite
+        run: python -m pytest build/tests -q
+
+      - name: Rebuild production HTML with a fixed build date
+        run: |
+          python build/scripts/build.py \
+            --mode production \
+            --build-date 2026-12-17T00:00:00Z \
+            --out dist/ci-verify/AI-Engineering-Knowledge-Atlas.html
+
+      - name: Verify fixed-date reproducibility against canonical HTML
+        if: matrix.python-version == '3.13'
+        run: |
+          set -euo pipefail
+          canonical="$(awk '{print $1}' dist/AI-Engineering-Knowledge-Atlas.html.sha256)"
+          rebuilt="$(sha256sum dist/ci-verify/AI-Engineering-Knowledge-Atlas.html | awk '{print $1}')"
+          echo "canonical: $canonical"
+          echo "rebuilt:   $rebuilt"
+          test "$canonical" = "$rebuilt"
+          manifest_sha="$(python -c "import json; print(json.load(open('dist/ci-verify/manifest.json', encoding='utf-8'))['artifact']['sha256'])")"
+          test "$canonical" = "$manifest_sha"
+
+      - name: Verify production HTML is self-contained (no remote script/style)
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          html = Path("dist/ci-verify/AI-Engineering-Knowledge-Atlas.html").read_text(encoding="utf-8")
+          assert '<article' in html
+          assert 'id="atlas-search-index"' in html
+          remote = re.findall(r'<(?:script|link)[^>]+(?:src|href)=["\']https?://', html, flags=re.I)
+          assert not remote, f"remote assets found: {remote[:3]}"
+          assert len(re.findall(r'<article\b', html)) == 121
+          print("standalone HTML checks passed")
+          PY

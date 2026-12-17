@@ -1,0 +1,179 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-engineering-knowledge-atlas/schemas/manifest.schema.json",
+  "title": "Build / Release Manifest v2",
+  "description": "Manifest emitted by build/scripts/build.py. Every version identifier is declared exactly once (D-20 / D-22); no field is derived from another version.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "manifest_version",
+    "release",
+    "content",
+    "provenance",
+    "build",
+    "coverage",
+    "artifact",
+    "validation",
+    "notes"
+  ],
+  "properties": {
+    "manifest_version": {
+      "description": "Manifest contract version. v2 replaces the ambiguous 'schema_version' field.",
+      "const": "2.0"
+    },
+    "release": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "atlas_version",
+        "release_type",
+        "roadmap_version",
+        "node_specification_version",
+        "registry_version",
+        "registry_schema_version",
+        "taxonomy_version",
+        "content_template_version",
+        "mode",
+        "build_date",
+        "build_id"
+      ],
+      "properties": {
+        "atlas_version": { "$ref": "#/$defs/version" },
+        "release_type": { "enum": ["preview", "stable", "hotfix"] },
+        "roadmap_version": { "$ref": "#/$defs/version" },
+        "node_specification_version": { "$ref": "#/$defs/version" },
+        "registry_version": { "$ref": "#/$defs/version" },
+        "registry_schema_version": { "$ref": "#/$defs/version" },
+        "taxonomy_version": { "$ref": "#/$defs/version" },
+        "content_template_version": { "$ref": "#/$defs/version" },
+        "mode": { "enum": ["development", "validation", "production"] },
+        "build_date": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+        },
+        "build_id": { "type": "string", "minLength": 1 }
+      }
+    },
+    "content": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "published_documents",
+        "published_modules",
+        "published_topics",
+        "unpublished_modules",
+        "content_versions"
+      ],
+      "properties": {
+        "published_documents": { "type": "integer", "minimum": 0 },
+        "published_modules": { "type": "integer", "minimum": 0 },
+        "published_topics": { "type": "integer", "minimum": 0 },
+        "unpublished_modules": { "type": "integer", "minimum": 0 },
+        "content_versions": {
+          "type": "object",
+          "minProperties": 0,
+          "propertyNames": { "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+          "additionalProperties": { "type": "integer", "minimum": 1 }
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["git_commit", "git_dirty"],
+      "properties": {
+        "git_commit": {
+          "oneOf": [
+            { "type": "string", "pattern": "^[0-9a-f]{7,40}$" },
+            { "type": "null" }
+          ]
+        },
+        "git_dirty": { "type": ["boolean", "null"] }
+      }
+    },
+    "build": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tool", "tool_versions", "source_validation"],
+      "properties": {
+        "tool": { "type": "string" },
+        "tool_versions": {
+          "type": "object",
+          "additionalProperties": { "type": "string" }
+        },
+        "source_validation": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["ERROR", "CRITICAL", "WARNING", "INFO"],
+          "properties": {
+            "ERROR": { "type": "integer", "minimum": 0 },
+            "CRITICAL": { "type": "integer", "minimum": 0 },
+            "WARNING": { "type": "integer", "minimum": 0 },
+            "INFO": { "type": "integer", "minimum": 0 }
+          }
+        }
+      }
+    },
+    "coverage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tracks",
+        "modules_total",
+        "modules_with_content",
+        "search_entries",
+        "included_node_ids",
+        "excluded_node_ids"
+      ],
+      "properties": {
+        "tracks": { "type": "integer", "minimum": 0 },
+        "modules_total": { "type": "integer", "minimum": 0 },
+        "modules_with_content": { "type": "integer", "minimum": 0 },
+        "search_entries": { "type": "integer", "minimum": 0 },
+        "included_node_ids": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^KA-N-[0-9]{6}$" }
+        },
+        "excluded_node_ids": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^KA-N-[0-9]{6}$" }
+        }
+      }
+    },
+    "artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["filename", "bytes", "sha256", "encoding", "standalone", "embedding"],
+      "properties": {
+        "filename": { "type": "string", "minLength": 1 },
+        "bytes": { "type": "integer", "minimum": 1 },
+        "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "encoding": { "const": "utf-8" },
+        "standalone": { "type": "boolean" },
+        "embedding": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "validation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_v1_v5", "artifact_v6"],
+      "properties": {
+        "source_v1_v5": { "enum": ["passed", "failed"] },
+        "artifact_v6": { "enum": ["passed", "failed", "not_run"] }
+      }
+    },
+    "notes": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "$defs": {
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+(\\.[0-9]+)?$"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+# 构建产物默认不进入版本控制。
+# Step 3.6.4 起，仅把规范 Production HTML 及其校验文件、manifest 作为受控阅读产物入库；
+# 其余 development / validation / 固定日期复现 / 历史 step-* 构建、证据、报告、ZIP 等均忽略。
+# 详细政策见 docs/html-artifact-policy.md。
+dist/*
+!dist/.gitkeep
+!dist/AI-Engineering-Knowledge-Atlas.html
+!dist/AI-Engineering-Knowledge-Atlas.html.sha256
+!dist/manifest.json
+build/reports/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 临时与密钥
+*.tmp
+*.bak
+.env
+*.key
+*.pem

@@ -1,0 +1,33 @@
+{
+  "index_version": "1.0",
+  "entries": [
+    {
+      "version": "v0.1.0-20261215",
+      "atlas_version": "0.1.0",
+      "release_type": "preview",
+      "status": "candidate",
+      "identity": "Step 3.5.5 Phase B production pilot build; not a published release",
+      "archived_at": "2026-12-15T14:29:44Z",
+      "build_id": "production-0.1.0-20261215T135900Z",
+      "git_commit": "f38dda25115dc0f8c1f9f7bf51813bf3762383c7",
+      "artifact_sha256": "16fe1849db487999bab69684a304d57be2888811d328a6ac95348a74b8953c78",
+      "artifact_bytes": 349251,
+      "manifest_sha256": "4a25ca4518074dafcc8f54f7b9bc2bee21df90b4aa5b2538d78b56316dc7bd57",
+      "origin": "built"
+    },
+    {
+      "version": "v0.1.0-20261216",
+      "atlas_version": "0.1.0",
+      "release_type": "preview",
+      "status": "candidate",
+      "identity": "P7-B clean candidate build after D-28 (registry_version 1.1.0); not a published release",
+      "archived_at": "2026-12-16T07:16:10Z",
+      "build_id": "production-0.1.0-20261216T071000Z",
+      "git_commit": "0f43f0d926da215b7a032ecb6ef8e32599b9367c",
+      "artifact_sha256": "160d7b04d4a9bef3580c5ef2221491b5fecfcce428a1fa3a0a16521ba121b33c",
+      "artifact_bytes": 349251,
+      "manifest_sha256": "e4e549c88326d0683bf136384b275e09a67ffc8edca0bdf5fb9a39cc8be39046",
+      "origin": "built"
+    }
+  ]
+}

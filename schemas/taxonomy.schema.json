@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/ai-engineering-knowledge-atlas/schemas/taxonomy.schema.json",
+  "title": "Taxonomy Metadata",
+  "description": "Global metadata describing the taxonomy as a whole. One authoritative record, stored in registry/taxonomy.yaml only.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "taxonomy_version",
+    "taxonomy_name",
+    "taxonomy_language",
+    "effective_date",
+    "description",
+    "status"
+  ],
+  "properties": {
+    "taxonomy_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+(\\.[0-9]+)?$"
+    },
+    "taxonomy_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "taxonomy_language": {
+      "type": "string",
+      "minLength": 2
+    },
+    "effective_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "type": "string",
+      "enum": ["Draft", "Active", "Superseded"]
+    }
+  }
+}

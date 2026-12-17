@@ -1,0 +1,2854 @@
+schema: step-3.6.1-content-production-backlog
+generated_at: '2026-12-16'
+scope:
+  modules_total: 118
+  published_modules: 118
+  draft_modules: 0
+  missing_modules: 0
+  published_topics: 3
+  note: Topic 节点不在 118 Module Backlog 内。
+  accepted_modules: 0
+ordering_methodology:
+- 已 Published：不重复建设，顺序 0。
+- 已进入 Draft 的 Module：保留其原始 Production Priority，范围为 1 至当前 Draft 总数。
+- 其余 Missing：沿用 Step 3.6.1 综合排序，当前从 112 至 111；节点原 priority 仅作参考，不作为唯一顺序。
+- 最近更新：Step 3.6.3 Batch 19 将 4 篇内容状态推进为 Published。
+status_counts:
+  Published: 118
+  Accepted: 0
+  Draft: 0
+  Missing: 0
+items:
+- canonical_id: KA-N-000026
+  display_code: 01.1.03
+  track: 01.1 AI 应用与 Agent 系统工程
+  module_name_zh: Agent 架构
+  module_name_en: Agent Architecture
+  content_status: Published
+  existing_resources:
+  - KA-R-000013
+  priority: P0
+  depth_level: Core
+  dependencies:
+  - KA-N-000024
+  content_gap: 已完成 Published 正文（1.0.0），不重复建设；进入维护与交叉引用。
+  production_priority: 0
+  rationale: 已发布内容，不重复建设；作为依赖、交叉引用与证据复用锚点。
+  content_path: tracks/01-1-ai-applications-agent-systems/modules/KA-N-000026.md
+- canonical_id: KA-N-000030
+  display_code: 01.1.07
+  track: 01.1 AI 应用与 Agent 系统工程
+  module_name_zh: RAG 与知识系统
+  module_name_en: RAG & Knowledge Systems
+  content_status: Published
+  existing_resources:
+  - KA-R-000002
+  priority: P0
+  depth_level: Core
+  dependencies:
+  - KA-N-000020
+  content_gap: 已完成 Published 正文（1.0.0），不重复建设；进入维护与交叉引用。
+  production_priority: 0
+  rationale: 已发布内容，不重复建设；作为依赖、交叉引用与证据复用锚点。
+  content_path: tracks/01-1-ai-applications-agent-systems/modules/KA-N-000030.md
+- canonical_id: KA-N-000050
+  display_code: 01.2.08
+  track: 01.2 多模态与生成式模型
+  module_name_zh: 视觉语言模型
+  module_name_en: Vision-Language Models
+  content_status: Published
+  existing_resources:
+  - KA-R-000008
+  - KA-R-000014
+  - KA-R-000015
+  priority: P1
+  depth_level: Core
+  dependencies:
+  - KA-N-000044
+  - KA-N-000051
+  content_gap: 已完成 Published 正文（1.0.0），不重复建设；进入维护与交叉引用。
+  production_priority: 0
+  rationale: 已发布内容，不重复建设；作为依赖、交叉引用与证据复用锚点。
+  content_path: tracks/01-2-multimodal-generative-models/modules/KA-N-000050.md
+- canonical_id: KA-N-000066
+  display_code: 02.1.08
+  track: 02.1 大模型算法与后训练
+  module_name_zh: 大模型强化学习
+  module_name_en: Reinforcement Learning for LLMs
+  content_status: Published
+  existing_resources:
+  - KA-R-000003
+  - KA-R-000009
+  priority: P1
+  depth_level: Specialized
+  dependencies:
+  - KA-N-000010
+  - KA-N-000064
+  content_gap: 已完成 Published 正文（1.0.0），不重复建设；进入维护与交叉引用。
+  production_priority: 0
+  rationale: 已发布内容，不重复建设；作为依赖、交叉引用与证据复用锚点。
+  content_path: tracks/02-1-llm-algorithms-post-training/modules/KA-N-000066.md
+- canonical_id: KA-N-000076
+  display_code: 02.2.02
+  track: 02.2 AI 训练与推理系统 / Infra
+  module_name_zh: GPU 编程
+  module_name_en: GPU Programming
+  content_status: Published
+  existing_resources:
+  - KA-R-000005
+  priority: P2
+  depth_level: Specialized
+  dependencies:
+  - KA-N-000016
+  content_gap: 已完成 Published 正文（1.0.0），不重复建设；进入维护与交叉引用。
+  production_priority: 0
+  rationale: 已发布内容，不重复建设；作为依赖、交叉引用与证据复用锚点。
+  content_path: tracks/02-2-ai-training-inference-infrastructure/modules/KA-N-000076.md
+- canonical_id: KA-N-000103
+  display_code: 03.1.10
+  track: 03.1 具身智能、机器人与自动驾驶
+  module_name_zh: 视觉语言动作模型
+  module_name_en: Vision-Language-Action Models
+  content_status: Published
+  existing_resources:
+  - KA-R-000010
+  - KA-R-000011
+  priority: P1
+  depth_level: Specialized
+  dependencies:
+  - KA-N-000050
+  - KA-N-000105
+  content_gap: 已完成 Published 正文（1.0.0），不重复建设；进入维护与交叉引用。
+  production_priority: 0
+  rationale: 已发布内容，不重复建设；作为依赖、交叉引用与证据复用锚点。
+  content_path: tracks/03-1-embodied-ai-robotics-autonomous-driving/modules/KA-N-000103.md
+- canonical_id: KA-N-000117
+  display_code: 03.2.03
+  track: 03.2 工业 AI 应用
+  module_name_zh: 工业计算机视觉
+  module_name_en: Industrial Computer Vision
+  content_status: Published
+  existing_resources:
+  - KA-R-000012
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000013
+  content_gap: 已完成 Published 正文（1.0.0），不重复建设；进入维护与交叉引用。
+  production_priority: 0
+  rationale: 已发布内容，不重复建设；作为依赖、交叉引用与证据复用锚点。
+  content_path: tracks/03-2-industrial-ai-applications/modules/KA-N-000117.md
+- canonical_id: KA-N-000024
+  display_code: 01.1.01
+  track: 01.1 AI 应用与 Agent 系统工程
+  module_name_zh: LLM 基础与应用
+  module_name_en: LLM Fundamentals & Application
+  content_status: Published
+  existing_resources:
+  - KA-R-000001
+  - KA-R-000016
+  - KA-R-000017
+  - KA-R-000018
+  - KA-R-000019
+  - KA-R-000022
+  - KA-R-000024
+  - KA-R-000025
+  - KA-R-000026
+  priority: P0
+  depth_level: Applied
+  dependencies:
+  - 同 Track 前置阅读
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 首批 1/6；P0 应用核心；直接承接已建 024/026/027/031，工程落地与招聘相关性强。
+  content_path: tracks/01-1-ai-applications-agent-systems/modules/KA-N-000024.md
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000027
+  display_code: 01.1.04
+  track: 01.1 AI 应用与 Agent 系统工程
+  module_name_zh: 工具使用与函数调用
+  module_name_en: Tool Use & Function Calling
+  content_status: Published
+  existing_resources:
+  - KA-R-000006
+  - KA-R-000013
+  - KA-R-000020
+  - KA-R-000021
+  - KA-R-000022
+  - KA-R-000023
+  priority: P0
+  depth_level: Applied
+  dependencies:
+  - KA-N-000025
+  - KA-N-000026
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 首批 2/6；P0 应用核心；直接承接已建 024/026/027/031，工程落地与招聘相关性强。
+  content_path: tracks/01-1-ai-applications-agent-systems/modules/KA-N-000027.md
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000031
+  display_code: 01.1.08
+  track: 01.1 AI 应用与 Agent 系统工程
+  module_name_zh: 上下文工程
+  module_name_en: Context Engineering
+  content_status: Published
+  existing_resources:
+  - KA-R-000002
+  - KA-R-000024
+  - KA-R-000025
+  - KA-R-000026
+  - KA-R-000027
+  - KA-R-000028
+  priority: P0
+  depth_level: Core
+  dependencies:
+  - KA-N-000029
+  - KA-N-000030
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 首批 3/6；P0 应用核心；直接承接已建 024/026/027/031，工程落地与招聘相关性强。
+  content_path: tracks/01-1-ai-applications-agent-systems/modules/KA-N-000031.md
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000044
+  display_code: 01.2.02
+  track: 01.2 多模态与生成式模型
+  module_name_zh: Transformer 与基础模型
+  module_name_en: Transformer & Foundation Models
+  content_status: Published
+  existing_resources:
+  - KA-R-000001
+  - KA-R-000016
+  - KA-R-000017
+  - KA-R-000018
+  - KA-R-000029
+  - KA-R-000030
+  - KA-R-000031
+  - KA-R-000032
+  - KA-R-000033
+  - KA-R-000034
+  - KA-R-000045
+  priority: P0
+  depth_level: Core
+  dependencies:
+  - KA-N-000043
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 首批 4/6；多模态生成与理解主线；承接已发布 050 与 Batch 1 044，目标岗位需求明确。
+  content_path: tracks/01-2-multimodal-generative-models/modules/KA-N-000044.md
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000064
+  display_code: 02.1.06
+  track: 02.1 大模型算法与后训练
+  module_name_zh: 监督微调
+  module_name_en: Supervised Fine-tuning
+  content_status: Published
+  existing_resources:
+  - KA-R-000017
+  - KA-R-000035
+  - KA-R-000036
+  - KA-R-000037
+  - KA-R-000038
+  - KA-R-000039
+  - KA-R-000040
+  priority: P0
+  depth_level: Core
+  dependencies:
+  - KA-N-000062
+  - KA-N-000063
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 首批 5/6；大模型算法核心；承接已建 044/064 与已发布 066，后训练与评测需求高。
+  content_path: tracks/02-1-llm-algorithms-post-training/modules/KA-N-000064.md
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000086
+  display_code: 02.2.12
+  track: 02.2 AI 训练与推理系统 / Infra
+  module_name_zh: 推理架构
+  module_name_en: Inference Architecture
+  content_status: Published
+  existing_resources:
+  - KA-R-000033
+  - KA-R-000041
+  - KA-R-000042
+  - KA-R-000043
+  - KA-R-000044
+  - KA-R-000045
+  - KA-R-000046
+  - KA-R-000047
+  priority: P1
+  depth_level: Core
+  dependencies:
+  - KA-N-000084
+  - KA-N-000085
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 首批 6/6；Infra 核心/工程主线；承接已发布 076 与 Batch 1 086，推理与训练系统复用价值高。
+  content_path: tracks/02-2-ai-training-inference-infrastructure/modules/KA-N-000086.md
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000043
+  display_code: 01.2.01
+  track: 01.2 多模态与生成式模型
+  module_name_zh: 生成式 AI 基础
+  module_name_en: Generative AI Fundamentals
+  content_status: Published
+  existing_resources:
+  - KA-R-000001
+  - KA-R-000016
+  - KA-R-000048
+  - KA-R-000049
+  - KA-R-000050
+  priority: P0
+  depth_level: Core
+  dependencies:
+  - KA-N-000044
+  - KA-N-000045
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 生成式基础与文本生成是应用与模型之间的桥梁，承接已建 044 并解锁 025、046、047、050 等后续内容。
+  content_path: tracks/01-2-multimodal-generative-models/modules/KA-N-000043.md
+  completed_in_batch: Step 3.6.2 Batch 2
+  completed_at: '2026-12-16'
+  quality_score_total: 84
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000045
+  display_code: 01.2.03
+  track: 01.2 多模态与生成式模型
+  module_name_zh: 文本生成
+  module_name_en: Text Generation
+  content_status: Published
+  existing_resources:
+  - KA-R-000001
+  - KA-R-000016
+  - KA-R-000022
+  - KA-R-000023
+  - KA-R-000033
+  - KA-R-000044
+  - KA-R-000045
+  - KA-R-000047
+  - KA-R-000051
+  priority: P0
+  depth_level: Core
+  dependencies:
+  - KA-N-000044
+  - KA-N-000024
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 生成式基础与文本生成是应用与模型之间的桥梁，承接已建 044 并解锁 025、046、047、050 等后续内容。
+  content_path: tracks/01-2-multimodal-generative-models/modules/KA-N-000045.md
+  completed_in_batch: Step 3.6.2 Batch 2
+  completed_at: '2026-12-16'
+  quality_score_total: 83
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000025
+  display_code: 01.1.02
+  track: 01.1 AI 应用与 Agent 系统工程
+  module_name_zh: 提示工程
+  module_name_en: Prompt Engineering
+  content_status: Published
+  existing_resources:
+  - KA-R-000016
+  - KA-R-000017
+  - KA-R-000024
+  - KA-R-000027
+  - KA-R-000035
+  - KA-R-000036
+  - KA-R-000037
+  - KA-R-000052
+  - KA-R-000053
+  priority: P0
+  depth_level: Applied
+  dependencies:
+  - KA-N-000024
+  - KA-N-000037
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: P0 应用核心；直接承接已建 024/026/027/031，工程落地与招聘相关性强。
+  content_path: tracks/01-1-ai-applications-agent-systems/modules/KA-N-000025.md
+  completed_in_batch: Step 3.6.2 Batch 2
+  completed_at: '2026-12-16'
+  quality_score_total: 85
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000037
+  display_code: 01.1.14
+  track: 01.1 AI 应用与 Agent 系统工程
+  module_name_zh: AI 应用评测
+  module_name_en: AI Application Evaluation
+  content_status: Published
+  existing_resources:
+  - KA-R-000025
+  - KA-R-000054
+  - KA-R-000055
+  - KA-R-000060
+  - KA-R-000061
+  priority: P0
+  depth_level: Core
+  dependencies:
+  - KA-N-000024
+  - KA-N-000026
+  - KA-N-000031
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: P0 应用核心；直接承接已建 024/026/027/031，工程落地与招聘相关性强。
+  content_path: tracks/01-1-ai-applications-agent-systems/modules/KA-N-000037.md
+  completed_in_batch: Step 3.6.2 Batch 2
+  completed_at: '2026-12-16'
+  quality_score_total: 83
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000039
+  display_code: 01.1.16
+  track: 01.1 AI 应用与 Agent 系统工程
+  module_name_zh: AI 安全与防护
+  module_name_en: AI Safety & Security
+  content_status: Published
+  existing_resources:
+  - KA-R-000006
+  - KA-R-000022
+  - KA-R-000023
+  - KA-R-000056
+  - KA-R-000057
+  - KA-R-000058
+  priority: P0
+  depth_level: Core
+  dependencies:
+  - KA-N-000024
+  - KA-N-000026
+  - KA-N-000027
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: P0 应用核心；直接承接已建 024/026/027/031，工程落地与招聘相关性强。
+  content_path: tracks/01-1-ai-applications-agent-systems/modules/KA-N-000039.md
+  completed_in_batch: Step 3.6.2 Batch 2
+  completed_at: '2026-12-16'
+  quality_score_total: 84
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000028
+  display_code: 01.1.05
+  track: 01.1 AI 应用与 Agent 系统工程
+  module_name_zh: Agent 工作流与编排
+  module_name_en: Agent Workflow & Orchestration
+  content_status: Published
+  existing_resources:
+  - KA-R-000013
+  - KA-R-000022
+  - KA-R-000023
+  - KA-R-000027
+  - KA-R-000028
+  - KA-R-000059
+  priority: P0
+  depth_level: Applied
+  dependencies:
+  - KA-N-000026
+  - KA-N-000027
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: P0 应用核心；直接承接已建 024/026/027/031，工程落地与招聘相关性强。
+  content_path: tracks/01-1-ai-applications-agent-systems/modules/KA-N-000028.md
+  completed_in_batch: Step 3.6.2 Batch 2
+  completed_at: '2026-12-16'
+  quality_score_total: 82
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000038
+  display_code: 01.1.15
+  track: 01.1 AI 应用与 Agent 系统工程
+  module_name_zh: Agent 可观测性与可靠性
+  module_name_en: Agent Observability & Reliability
+  content_status: Published
+  existing_resources:
+  - KA-R-000056
+  - KA-R-000057
+  - KA-R-000062
+  - KA-R-000063
+  priority: P0
+  depth_level: Applied
+  dependencies:
+  - KA-N-000026
+  - KA-N-000037
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: P0 应用核心；直接承接已建 024/026/027/031，工程落地与招聘相关性强。
+  content_path: tracks/01-1-ai-applications-agent-systems/modules/KA-N-000038.md
+  completed_in_batch: Step 3.6.2 Batch 3
+  completed_at: '2026-12-16'
+  quality_score_total: 84
+  content_summary: 建立 Agent 的追踪、失败分类、超时重试、熔断降级、SLI/SLO 与成本治理框架。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000032
+  display_code: 01.1.09
+  track: 01.1 AI 应用与 Agent 系统工程
+  module_name_zh: Agent 记忆系统
+  module_name_en: Agent Memory Systems
+  content_status: Published
+  existing_resources:
+  - KA-R-000024
+  - KA-R-000028
+  - KA-R-000064
+  - KA-R-000065
+  priority: P1
+  depth_level: Applied
+  dependencies:
+  - KA-N-000026
+  - KA-N-000030
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 应用工程扩展；复用 Agent、评测与安全基础，补齐端到端运行与治理能力。
+  content_path: tracks/01-1-ai-applications-agent-systems/modules/KA-N-000032.md
+  completed_in_batch: Step 3.6.2 Batch 3
+  completed_at: '2026-12-16'
+  quality_score_total: 84
+  content_summary: 覆盖记忆分层、写入决策、检索更新、隐私遗忘与跨会话评测。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000033
+  display_code: 01.1.10
+  track: 01.1 AI 应用与 Agent 系统工程
+  module_name_zh: Agent 运行时与执行
+  module_name_en: Agent Runtime & Execution
+  content_status: Published
+  existing_resources:
+  - KA-R-000006
+  - KA-R-000013
+  - KA-R-000022
+  - KA-R-000023
+  - KA-R-000067
+  priority: P1
+  depth_level: Applied
+  dependencies:
+  - KA-N-000026
+  - KA-N-000039
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 应用工程扩展；复用 Agent、评测与安全基础，补齐端到端运行与治理能力。
+  content_path: tracks/01-1-ai-applications-agent-systems/modules/KA-N-000033.md
+  completed_in_batch: Step 3.6.2 Batch 3
+  completed_at: '2026-12-16'
+  quality_score_total: 85
+  content_summary: 覆盖 Agent 主循环、状态与检查点、工具调度、流式取消、审批和预算控制。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000029
+  display_code: 01.1.06
+  track: 01.1 AI 应用与 Agent 系统工程
+  module_name_zh: 多 Agent 系统
+  module_name_en: Multi-Agent Systems
+  content_status: Published
+  existing_resources:
+  - KA-R-000013
+  - KA-R-000023
+  - KA-R-000059
+  - KA-R-000066
+  priority: P1
+  depth_level: Applied
+  dependencies:
+  - KA-N-000026
+  - KA-N-000028
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 应用工程扩展；复用 Agent、评测与安全基础，补齐端到端运行与治理能力。
+  content_path: tracks/01-1-ai-applications-agent-systems/modules/KA-N-000029.md
+  completed_in_batch: Step 3.6.2 Batch 3
+  completed_at: '2026-12-16'
+  quality_score_total: 83
+  content_summary: 覆盖多 Agent 拓扑、角色隔离、协调冲突、终止条件、成本与质量基线。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000040
+  display_code: 01.1.17
+  track: 01.1 AI 应用与 Agent 系统工程
+  module_name_zh: AI 应用后端
+  module_name_en: AI Application Backend
+  content_status: Published
+  existing_resources:
+  - KA-R-000022
+  - KA-R-000023
+  - KA-R-000027
+  - KA-R-000047
+  - KA-R-000056
+  - KA-R-000068
+  priority: P1
+  depth_level: Applied
+  dependencies:
+  - KA-N-000024
+  - KA-N-000020
+  - KA-N-000021
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 应用工程扩展；复用 Agent、评测与安全基础，补齐端到端运行与治理能力。
+  content_path: tracks/01-1-ai-applications-agent-systems/modules/KA-N-000040.md
+  completed_in_batch: Step 3.6.2 Batch 3
+  completed_at: '2026-12-16'
+  quality_score_total: 85
+  content_summary: 覆盖 API 层、模型网关、流式与异步、缓存限流、租户隔离和部署运维。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000034
+  display_code: 01.1.11
+  track: 01.1 AI 应用与 Agent 系统工程
+  module_name_zh: Agent 协议与互操作
+  module_name_en: Agent Protocols & Interoperability
+  content_status: Published
+  existing_resources:
+  - KA-R-000006
+  - KA-R-000022
+  - KA-R-000023
+  - KA-R-000069
+  priority: P1
+  depth_level: Awareness
+  dependencies:
+  - KA-N-000027
+  - KA-N-000028
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 应用工程扩展；复用 Agent、评测与安全基础，补齐端到端运行与治理能力。
+  content_path: tracks/01-1-ai-applications-agent-systems/modules/KA-N-000034.md
+  completed_in_batch: Step 3.6.2 Batch 3
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 解释 Agent 互操作需求、MCP 与 A2A 的角色差异、安全治理与选型判断。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000035
+  display_code: 01.1.12
+  track: 01.1 AI 应用与 Agent 系统工程
+  module_name_zh: 长时运行与有状态 Agent
+  module_name_en: Long-running & Stateful Agents
+  content_status: Published
+  existing_resources:
+  - KA-R-000013
+  - KA-R-000028
+  - KA-R-000067
+  priority: P1
+  depth_level: Applied
+  dependencies:
+  - KA-N-000026
+  - KA-N-000032
+  - KA-N-000033
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 应用工程扩展；复用 Agent、评测与安全基础，补齐端到端运行与治理能力。
+  content_path: tracks/01-1-ai-applications-agent-systems/modules/KA-N-000035.md
+  completed_in_batch: Step 3.6.2 Batch 4
+  completed_at: '2026-12-16'
+  quality_score_total: 83
+  content_summary: 覆盖长任务状态机、检查点恢复、事件唤醒、租约与状态压缩。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000036
+  display_code: 01.1.13
+  track: 01.1 AI 应用与 Agent 系统工程
+  module_name_zh: 人机交互与协同
+  module_name_en: Human-Agent Interaction
+  content_status: Published
+  existing_resources:
+  - KA-R-000028
+  - KA-R-000050
+  - KA-R-000056
+  - KA-R-000057
+  priority: P1
+  depth_level: Applied
+  dependencies:
+  - KA-N-000026
+  - KA-N-000039
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 应用工程扩展；复用 Agent、评测与安全基础，补齐端到端运行与治理能力。
+  content_path: tracks/01-1-ai-applications-agent-systems/modules/KA-N-000036.md
+  completed_in_batch: Step 3.6.2 Batch 4
+  completed_at: '2026-12-16'
+  quality_score_total: 82
+  content_summary: 覆盖介入时机、澄清确认、可解释可控、自动化偏差与工程实现。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000041
+  display_code: 01.1.18
+  track: 01.1 AI 应用与 Agent 系统工程
+  module_name_zh: AI 应用部署
+  module_name_en: AI Application Deployment
+  content_status: Published
+  existing_resources:
+  - KA-R-000027
+  - KA-R-000047
+  - KA-R-000056
+  - KA-R-000068
+  priority: P1
+  depth_level: Applied
+  dependencies:
+  - KA-N-000040
+  - KA-N-000021
+  - KA-N-000086
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 应用工程扩展；复用 Agent、评测与安全基础，补齐端到端运行与治理能力。
+  content_path: tracks/01-1-ai-applications-agent-systems/modules/KA-N-000041.md
+  completed_in_batch: Step 3.6.2 Batch 4
+  completed_at: '2026-12-16'
+  quality_score_total: 84
+  content_summary: 覆盖部署拓扑、模型服务容量、灰度回滚、密钥与可靠运维。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000042
+  display_code: 01.1.19
+  track: 01.1 AI 应用与 Agent 系统工程
+  module_name_zh: AI 产品工程
+  module_name_en: AI Product Engineering
+  content_status: Published
+  existing_resources:
+  - KA-R-000027
+  - KA-R-000028
+  - KA-R-000055
+  - KA-R-000056
+  priority: P1
+  depth_level: Applied
+  dependencies:
+  - KA-N-000037
+  - KA-N-000036
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 应用工程扩展；复用 Agent、评测与安全基础，补齐端到端运行与治理能力。
+  content_path: tracks/01-1-ai-applications-agent-systems/modules/KA-N-000042.md
+  completed_in_batch: Step 3.6.2 Batch 4
+  completed_at: '2026-12-16'
+  quality_score_total: 82
+  content_summary: 覆盖任务选择、评测驱动、反馈闭环、成本体验与人机分工。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000061
+  display_code: 02.1.03
+  track: 02.1 大模型算法与后训练
+  module_name_zh: 预训练
+  module_name_en: Pre-training
+  content_status: Published
+  existing_resources:
+  - KA-R-000017
+  - KA-R-000031
+  - KA-R-000037
+  - KA-R-000041
+  priority: P1
+  depth_level: Specialized
+  dependencies:
+  - KA-N-000044
+  - KA-N-000062
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 大模型算法核心；承接已建 044/064 与已发布 066，后训练与评测需求高。
+  content_path: tracks/02-1-llm-algorithms-post-training/modules/KA-N-000061.md
+  completed_in_batch: Step 3.6.2 Batch 4
+  completed_at: '2026-12-16'
+  quality_score_total: 84
+  content_summary: 覆盖自监督目标、缩放规律、数据稳定性、并行与评估。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000062
+  display_code: 02.1.04
+  track: 02.1 大模型算法与后训练
+  module_name_zh: 训练数据工程
+  module_name_en: Training Data Engineering
+  content_status: Published
+  existing_resources:
+  - KA-R-000017
+  - KA-R-000031
+  - KA-R-000037
+  - KA-R-000040
+  priority: P1
+  depth_level: Core
+  dependencies:
+  - KA-N-000014
+  - KA-N-000024
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 大模型算法核心；承接已建 044/064 与已发布 066，后训练与评测需求高。
+  content_path: tracks/02-1-llm-algorithms-post-training/modules/KA-N-000062.md
+  completed_in_batch: Step 3.6.2 Batch 4
+  completed_at: '2026-12-16'
+  quality_score_total: 84
+  content_summary: 覆盖数据处理管线、去重污染、标注质量、配比与版本血缘。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000065
+  display_code: 02.1.07
+  track: 02.1 大模型算法与后训练
+  module_name_zh: 偏好优化
+  module_name_en: Preference Optimization
+  content_status: Published
+  existing_resources:
+  - KA-R-000003
+  - KA-R-000004
+  - KA-R-000017
+  priority: P1
+  depth_level: Core
+  dependencies:
+  - KA-N-000064
+  - KA-N-000066
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 大模型算法核心；承接已建 044/064 与已发布 066，后训练与评测需求高。
+  content_path: tracks/02-1-llm-algorithms-post-training/modules/KA-N-000065.md
+  completed_in_batch: Step 3.6.2 Batch 5
+  completed_at: '2026-12-16'
+  quality_score_total: 84
+  content_summary: 覆盖偏好数据、奖励模型、PPO/DPO、失效模式与回归评测。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000067
+  display_code: 02.1.09
+  track: 02.1 大模型算法与后训练
+  module_name_zh: 推理与测试时扩展
+  module_name_en: Reasoning & Test-time Scaling
+  content_status: Published
+  existing_resources:
+  - KA-R-000031
+  - KA-R-000052
+  - KA-R-000053
+  priority: P1
+  depth_level: Specialized
+  dependencies:
+  - KA-N-000044
+  - KA-N-000066
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 大模型算法核心；承接已建 044/064 与已发布 066，后训练与评测需求高。
+  content_path: tracks/02-1-llm-algorithms-post-training/modules/KA-N-000067.md
+  completed_in_batch: Step 3.6.2 Batch 5
+  completed_at: '2026-12-16'
+  quality_score_total: 82
+  content_summary: 覆盖 CoT、自洽性、搜索验证器与推理预算分配。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000068
+  display_code: 02.1.10
+  track: 02.1 大模型算法与后训练
+  module_name_zh: 对齐与安全训练
+  module_name_en: Alignment & Safety Training
+  content_status: Published
+  existing_resources:
+  - KA-R-000003
+  - KA-R-000017
+  - KA-R-000056
+  - KA-R-000057
+  priority: P1
+  depth_level: Core
+  dependencies:
+  - KA-N-000064
+  - KA-N-000065
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 大模型算法核心；承接已建 044/064 与已发布 066，后训练与评测需求高。
+  content_path: tracks/02-1-llm-algorithms-post-training/modules/KA-N-000068.md
+  completed_in_batch: Step 3.6.2 Batch 5
+  completed_at: '2026-12-16'
+  quality_score_total: 84
+  content_summary: 覆盖有用性与无害性权衡、安全训练、红队与风险治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000069
+  display_code: 02.1.11
+  track: 02.1 大模型算法与后训练
+  module_name_zh: 模型适配与压缩
+  module_name_en: Model Adaptation & Compression
+  content_status: Published
+  existing_resources:
+  - KA-R-000038
+  - KA-R-000039
+  - KA-R-000041
+  - KA-R-000047
+  priority: P1
+  depth_level: Applied
+  dependencies:
+  - KA-N-000044
+  - KA-N-000064
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 大模型算法核心；承接已建 044/064 与已发布 066，后训练与评测需求高。
+  content_path: tracks/02-1-llm-algorithms-post-training/modules/KA-N-000069.md
+  completed_in_batch: Step 3.6.2 Batch 5
+  completed_at: '2026-12-16'
+  quality_score_total: 83
+  content_summary: 覆盖 LoRA/QLoRA、量化、蒸馏剪枝与部署权衡。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000072
+  display_code: 02.1.14
+  track: 02.1 大模型算法与后训练
+  module_name_zh: 模型评估与基准
+  module_name_en: Model Evaluation & Benchmarking
+  content_status: Published
+  existing_resources:
+  - KA-R-000050
+  - KA-R-000053
+  - KA-R-000054
+  - KA-R-000055
+  - KA-R-000061
+  priority: P0
+  depth_level: Core
+  dependencies:
+  - KA-N-000037
+  - KA-N-000044
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 大模型算法核心；承接已建 044/064 与已发布 066，后训练与评测需求高。
+  content_path: tracks/02-1-llm-algorithms-post-training/modules/KA-N-000072.md
+  completed_in_batch: Step 3.6.2 Batch 5
+  completed_at: '2026-12-16'
+  quality_score_total: 85
+  content_summary: 覆盖评估构念、基准、自动 judge、统计与污染控制。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000063
+  display_code: 02.1.05
+  track: 02.1 大模型算法与后训练
+  module_name_zh: 合成数据与自我改进
+  module_name_en: Synthetic Data & Self-improvement
+  content_status: Published
+  existing_resources:
+  - KA-R-000017
+  - KA-R-000031
+  - KA-R-000037
+  - KA-R-000040
+  priority: P1
+  depth_level: Specialized
+  dependencies:
+  - KA-N-000062
+  - KA-N-000064
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 大模型算法延伸；P1/P2 为主，在前置主线完成后展开，支撑研究与工程深度。
+  content_path: tracks/02-1-llm-algorithms-post-training/modules/KA-N-000063.md
+  completed_in_batch: Step 3.6.2 Batch 5
+  completed_at: '2026-12-16'
+  quality_score_total: 82
+  content_summary: 覆盖合成验证闭环、拒绝采样、推理轨迹与风险治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000060
+  display_code: 02.1.02
+  track: 02.1 大模型算法与后训练
+  module_name_zh: 分词与词表
+  module_name_en: Tokenization & Vocabulary
+  content_status: Published
+  existing_resources:
+  - KA-R-000016
+  - KA-R-000031
+  - KA-R-000044
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000044
+  - KA-N-000024
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 大模型算法延伸；P1/P2 为主，在前置主线完成后展开，支撑研究与工程深度。
+  content_path: tracks/02-1-llm-algorithms-post-training/modules/KA-N-000060.md
+  completed_in_batch: Step 3.6.2 Batch 6
+  completed_at: '2026-12-16'
+  quality_score_total: 82
+  content_summary: 覆盖分词粒度、词表权衡、训练推理一致性与多语言工程问题。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000059
+  display_code: 02.1.01
+  track: 02.1 大模型算法与后训练
+  module_name_zh: 大模型架构研究
+  module_name_en: LLM Architecture Research
+  content_status: Published
+  existing_resources:
+  - KA-R-000001
+  - KA-R-000033
+  - KA-R-000044
+  - KA-R-000045
+  priority: P1
+  depth_level: Specialized
+  dependencies:
+  - KA-N-000044
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 大模型算法延伸；P1/P2 为主，在前置主线完成后展开，支撑研究与工程深度。
+  content_path: tracks/02-1-llm-algorithms-post-training/modules/KA-N-000059.md
+  completed_in_batch: Step 3.6.2 Batch 6
+  completed_at: '2026-12-16'
+  quality_score_total: 84
+  content_summary: 覆盖现代 Decoder 改进、注意力效率与可控架构对比方法。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000070
+  display_code: 02.1.12
+  track: 02.1 大模型算法与后训练
+  module_name_zh: 持续学习
+  module_name_en: Continual Learning
+  content_status: Published
+  existing_resources:
+  - KA-R-000037
+  - KA-R-000038
+  - KA-R-000039
+  - KA-R-000040
+  priority: P2
+  depth_level: Awareness
+  dependencies:
+  - KA-N-000064
+  - KA-N-000062
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 大模型算法延伸；P1/P2 为主，在前置主线完成后展开，支撑研究与工程深度。
+  content_path: tracks/02-1-llm-algorithms-post-training/modules/KA-N-000070.md
+  completed_in_batch: Step 3.6.2 Batch 6
+  completed_at: '2026-12-16'
+  quality_score_total: 82
+  content_summary: 覆盖遗忘权衡、回放正则隔离方法与评测治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000071
+  display_code: 02.1.13
+  track: 02.1 大模型算法与后训练
+  module_name_zh: 多模态模型训练
+  module_name_en: Multimodal Model Training
+  content_status: Published
+  existing_resources:
+  - KA-R-000001
+  - KA-R-000010
+  - KA-R-000011
+  - KA-R-000031
+  priority: P2
+  depth_level: Specialized
+  dependencies:
+  - KA-N-000050
+  - KA-N-000062
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 大模型算法延伸；P1/P2 为主，在前置主线完成后展开，支撑研究与工程深度。
+  content_path: tracks/02-1-llm-algorithms-post-training/modules/KA-N-000071.md
+  completed_in_batch: Step 3.6.2 Batch 6
+  completed_at: '2026-12-16'
+  quality_score_total: 83
+  content_summary: 覆盖表示对齐、训练阶段、具身数据与多模态评测失败模式。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000073
+  display_code: 02.1.15
+  track: 02.1 大模型算法与后训练
+  module_name_zh: 可解释性与机制分析
+  module_name_en: Interpretability & Mechanistic Analysis
+  content_status: Published
+  existing_resources:
+  - KA-R-000052
+  - KA-R-000055
+  - KA-R-000057
+  priority: P2
+  depth_level: Awareness
+  dependencies:
+  - KA-N-000044
+  - KA-N-000072
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 大模型算法延伸；P1/P2 为主，在前置主线完成后展开，支撑研究与工程深度。
+  content_path: tracks/02-1-llm-algorithms-post-training/modules/KA-N-000073.md
+  completed_in_batch: Step 3.6.2 Batch 6
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖解释层次、归因探测与反事实验证、使用边界与治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000074
+  display_code: 02.1.16
+  track: 02.1 大模型算法与后训练
+  module_name_zh: 模型扩展与算力分配
+  module_name_en: Model Scaling & Compute Allocation
+  content_status: Published
+  existing_resources:
+  - KA-R-000031
+  - KA-R-000041
+  - KA-R-000042
+  - KA-R-000046
+  priority: P2
+  depth_level: Specialized
+  dependencies:
+  - KA-N-000061
+  - KA-N-000044
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 大模型算法延伸；P1/P2 为主，在前置主线完成后展开，支撑研究与工程深度。
+  content_path: tracks/02-1-llm-algorithms-post-training/modules/KA-N-000074.md
+  completed_in_batch: Step 3.6.2 Batch 6
+  completed_at: '2026-12-16'
+  quality_score_total: 84
+  content_summary: 覆盖训练算力分配、推理容量、成本与压测实践。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000049
+  display_code: 01.2.07
+  track: 01.2 多模态与生成式模型
+  module_name_zh: 多模态理解
+  module_name_en: Multimodal Understanding
+  content_status: Published
+  existing_resources:
+  - KA-R-000001
+  - KA-R-000010
+  - KA-R-000011
+  priority: P1
+  depth_level: Core
+  dependencies:
+  - KA-N-000044
+  - KA-N-000050
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 多模态生成与理解主线；承接已发布 050 与 Batch 1 044，目标岗位需求明确。
+  content_path: tracks/01-2-multimodal-generative-models/modules/KA-N-000049.md
+  completed_in_batch: Step 3.6.2 Batch 7
+  completed_at: '2026-12-16'
+  quality_score_total: 83
+  content_summary: 覆盖多模态理解的核心机制、工程权衡与评估治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000051
+  display_code: 01.2.09
+  track: 01.2 多模态与生成式模型
+  module_name_zh: 多模态表示与融合
+  module_name_en: Multimodal Representation & Fusion
+  content_status: Published
+  existing_resources:
+  - KA-R-000001
+  - KA-R-000008
+  priority: P1
+  depth_level: Applied
+  dependencies:
+  - KA-N-000044
+  - KA-N-000050
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 多模态生成与理解主线；承接已发布 050 与 Batch 1 044，目标岗位需求明确。
+  content_path: tracks/01-2-multimodal-generative-models/modules/KA-N-000051.md
+  completed_in_batch: Step 3.6.2 Batch 7
+  completed_at: '2026-12-16'
+  quality_score_total: 82
+  content_summary: 覆盖多模态表示与融合的核心机制、工程权衡与评估治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000046
+  display_code: 01.2.04
+  track: 01.2 多模态与生成式模型
+  module_name_zh: 图像生成
+  module_name_en: Image Generation
+  content_status: Published
+  existing_resources:
+  - KA-R-000048
+  - KA-R-000049
+  - KA-R-000050
+  priority: P1
+  depth_level: Applied
+  dependencies:
+  - KA-N-000043
+  - KA-N-000044
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 多模态生成与理解主线；承接已发布 050 与 Batch 1 044，目标岗位需求明确。
+  content_path: tracks/01-2-multimodal-generative-models/modules/KA-N-000046.md
+  completed_in_batch: Step 3.6.2 Batch 7
+  completed_at: '2026-12-16'
+  quality_score_total: 84
+  content_summary: 覆盖图像生成的核心机制、工程权衡与评估治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000047
+  display_code: 01.2.05
+  track: 01.2 多模态与生成式模型
+  module_name_zh: 视频生成
+  module_name_en: Video Generation
+  content_status: Published
+  existing_resources:
+  - KA-R-000001
+  - KA-R-000048
+  - KA-R-000050
+  priority: P1
+  depth_level: Applied
+  dependencies:
+  - KA-N-000046
+  - KA-N-000044
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 多模态生成与理解主线；承接已发布 050 与 Batch 1 044，目标岗位需求明确。
+  content_path: tracks/01-2-multimodal-generative-models/modules/KA-N-000047.md
+  completed_in_batch: Step 3.6.2 Batch 7
+  completed_at: '2026-12-16'
+  quality_score_total: 83
+  content_summary: 覆盖视频生成的核心机制、工程权衡与评估治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000048
+  display_code: 01.2.06
+  track: 01.2 多模态与生成式模型
+  module_name_zh: 音频与语音生成
+  module_name_en: Audio & Speech Generation
+  content_status: Published
+  existing_resources:
+  - KA-R-000001
+  - KA-R-000031
+  - KA-R-000050
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000043
+  - KA-N-000018
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 多模态生成与理解主线；承接已发布 050 与 Batch 1 044，目标岗位需求明确。
+  content_path: tracks/01-2-multimodal-generative-models/modules/KA-N-000048.md
+  completed_in_batch: Step 3.6.2 Batch 7
+  completed_at: '2026-12-16'
+  quality_score_total: 82
+  content_summary: 覆盖音频与语音生成的核心机制、工程权衡与评估治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000052
+  display_code: 01.2.10
+  track: 01.2 多模态与生成式模型
+  module_name_zh: 生成模型适配
+  module_name_en: Generative Model Adaptation
+  content_status: Published
+  existing_resources:
+  - KA-R-000038
+  - KA-R-000039
+  - KA-R-000040
+  priority: P1
+  depth_level: Applied
+  dependencies:
+  - KA-N-000069
+  - KA-N-000046
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 多模态生成与理解主线；承接已发布 050 与 Batch 1 044，目标岗位需求明确。
+  content_path: tracks/01-2-multimodal-generative-models/modules/KA-N-000052.md
+  completed_in_batch: Step 3.6.2 Batch 7
+  completed_at: '2026-12-16'
+  quality_score_total: 82
+  content_summary: 覆盖生成模型适配的核心机制、工程权衡与评估治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000057
+  display_code: 01.2.15
+  track: 01.2 多模态与生成式模型
+  module_name_zh: 生成模型评测
+  module_name_en: Generative Model Evaluation
+  content_status: Published
+  existing_resources:
+  - KA-R-000050
+  - KA-R-000054
+  - KA-R-000055
+  - KA-R-000061
+  priority: P1
+  depth_level: Applied
+  dependencies:
+  - KA-N-000050
+  - KA-N-000037
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 多模态生成与理解主线；承接已发布 050 与 Batch 1 044，目标岗位需求明确。
+  content_path: tracks/01-2-multimodal-generative-models/modules/KA-N-000057.md
+  completed_in_batch: Step 3.6.2 Batch 8
+  completed_at: '2026-12-16'
+  quality_score_total: 83
+  content_summary: 覆盖生成模型评测的核心机制、工程权衡与评估治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000058
+  display_code: 01.2.16
+  track: 01.2 多模态与生成式模型
+  module_name_zh: 生成模型部署
+  module_name_en: Generative Model Deployment
+  content_status: Published
+  existing_resources:
+  - KA-R-000027
+  - KA-R-000041
+  - KA-R-000047
+  - KA-R-000056
+  priority: P1
+  depth_level: Applied
+  dependencies:
+  - KA-N-000086
+  - KA-N-000069
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 多模态生成与理解主线；承接已发布 050 与 Batch 1 044，目标岗位需求明确。
+  content_path: tracks/01-2-multimodal-generative-models/modules/KA-N-000058.md
+  completed_in_batch: Step 3.6.2 Batch 8
+  completed_at: '2026-12-16'
+  quality_score_total: 84
+  content_summary: 覆盖生成模型部署的核心机制、工程权衡与评估治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000053
+  display_code: 01.2.11
+  track: 01.2 多模态与生成式模型
+  module_name_zh: 3D 与空间生成
+  module_name_en: 3D & Spatial Generation
+  content_status: Published
+  existing_resources:
+  - KA-R-000001
+  - KA-R-000049
+  - KA-R-000050
+  priority: P2
+  depth_level: Awareness
+  dependencies:
+  - KA-N-000046
+  - KA-N-000051
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 多模态生成与理解主线；承接已发布 050 与 Batch 1 044，目标岗位需求明确。
+  content_path: tracks/01-2-multimodal-generative-models/modules/KA-N-000053.md
+  completed_in_batch: Step 3.6.2 Batch 8
+  completed_at: '2026-12-16'
+  quality_score_total: 82
+  content_summary: 覆盖3D 与空间生成的核心机制、工程权衡与评估治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000054
+  display_code: 01.2.12
+  track: 01.2 多模态与生成式模型
+  module_name_zh: 世界模型
+  module_name_en: World Models
+  content_status: Published
+  existing_resources:
+  - KA-R-000010
+  - KA-R-000011
+  - KA-R-000050
+  priority: P2
+  depth_level: Awareness
+  dependencies:
+  - KA-N-000043
+  - KA-N-000047
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 多模态生成与理解主线；承接已发布 050 与 Batch 1 044，目标岗位需求明确。
+  content_path: tracks/01-2-multimodal-generative-models/modules/KA-N-000054.md
+  completed_in_batch: Step 3.6.2 Batch 8
+  completed_at: '2026-12-16'
+  quality_score_total: 82
+  content_summary: 覆盖世界模型的核心机制、工程权衡与评估治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000055
+  display_code: 01.2.13
+  track: 01.2 多模态与生成式模型
+  module_name_zh: 实时多模态系统
+  module_name_en: Real-time Multimodal Systems
+  content_status: Published
+  existing_resources:
+  - KA-R-000027
+  - KA-R-000041
+  - KA-R-000046
+  - KA-R-000047
+  priority: P2
+  depth_level: Awareness
+  dependencies:
+  - KA-N-000048
+  - KA-N-000050
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 多模态生成与理解主线；承接已发布 050 与 Batch 1 044，目标岗位需求明确。
+  content_path: tracks/01-2-multimodal-generative-models/modules/KA-N-000055.md
+  completed_in_batch: Step 3.6.2 Batch 8
+  completed_at: '2026-12-16'
+  quality_score_total: 84
+  content_summary: 覆盖实时多模态系统的核心机制、工程权衡与评估治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000056
+  display_code: 01.2.14
+  track: 01.2 多模态与生成式模型
+  module_name_zh: 数字人与虚拟角色
+  module_name_en: Digital Humans & Avatars
+  content_status: Published
+  existing_resources:
+  - KA-R-000001
+  - KA-R-000048
+  - KA-R-000049
+  - KA-R-000050
+  priority: P3
+  depth_level: Awareness
+  dependencies:
+  - KA-N-000053
+  - KA-N-000055
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 多模态生成与理解主线；承接已发布 050 与 Batch 1 044，目标岗位需求明确。
+  content_path: tracks/01-2-multimodal-generative-models/modules/KA-N-000056.md
+  completed_in_batch: Step 3.6.2 Batch 8
+  completed_at: '2026-12-16'
+  quality_score_total: 82
+  content_summary: 覆盖数字人与虚拟角色的核心机制、工程权衡与评估治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000075
+  display_code: 02.2.01
+  track: 02.2 AI 训练与推理系统 / Infra
+  module_name_zh: AI 硬件与加速器
+  module_name_en: AI Hardware & Accelerators
+  content_status: Published
+  existing_resources:
+  - KA-R-000001
+  - KA-R-000033
+  - KA-R-000041
+  priority: P1
+  depth_level: Core
+  dependencies:
+  - KA-N-000016
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: Infra 核心/工程主线；承接已发布 076 与 Batch 1 086，推理与训练系统复用价值高。
+  content_path: tracks/02-2-ai-training-inference-infrastructure/modules/KA-N-000075.md
+  completed_in_batch: Step 3.6.2 Batch 9
+  completed_at: '2026-12-16'
+  quality_score_total: 80
+  content_summary: 覆盖AI 硬件与加速器的核心机制、工程权衡与评估治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000079
+  display_code: 02.2.05
+  track: 02.2 AI 训练与推理系统 / Infra
+  module_name_zh: 并行计算
+  module_name_en: Parallel Computing
+  content_status: Published
+  existing_resources:
+  - KA-R-000033
+  - KA-R-000041
+  - KA-R-000046
+  priority: P1
+  depth_level: Core
+  dependencies:
+  - KA-N-000016
+  - KA-N-000075
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: Infra 核心/工程主线；承接已发布 076 与 Batch 1 086，推理与训练系统复用价值高。
+  content_path: tracks/02-2-ai-training-inference-infrastructure/modules/KA-N-000079.md
+  completed_in_batch: Step 3.6.2 Batch 9
+  completed_at: '2026-12-16'
+  quality_score_total: 80
+  content_summary: 覆盖并行计算的核心机制、工程权衡与评估治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000080
+  display_code: 02.2.06
+  track: 02.2 AI 训练与推理系统 / Infra
+  module_name_zh: 分布式训练系统
+  module_name_en: Distributed Training Systems
+  content_status: Published
+  existing_resources:
+  - KA-R-000041
+  - KA-R-000046
+  - KA-R-000047
+  priority: P1
+  depth_level: Core
+  dependencies:
+  - KA-N-000079
+  - KA-N-000020
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: Infra 核心/工程主线；承接已发布 076 与 Batch 1 086，推理与训练系统复用价值高。
+  content_path: tracks/02-2-ai-training-inference-infrastructure/modules/KA-N-000080.md
+  completed_in_batch: Step 3.6.2 Batch 9
+  completed_at: '2026-12-16'
+  quality_score_total: 80
+  content_summary: 覆盖分布式训练系统的核心机制、工程权衡与评估治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000083
+  display_code: 02.2.09
+  track: 02.2 AI 训练与推理系统 / Infra
+  module_name_zh: 训练框架与运行时
+  module_name_en: Training Frameworks & Runtime
+  content_status: Published
+  existing_resources:
+  - KA-R-000033
+  - KA-R-000040
+  - KA-R-000047
+  priority: P1
+  depth_level: Applied
+  dependencies:
+  - KA-N-000079
+  - KA-N-000011
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: Infra 核心/工程主线；承接已发布 076 与 Batch 1 086，推理与训练系统复用价值高。
+  content_path: tracks/02-2-ai-training-inference-infrastructure/modules/KA-N-000083.md
+  completed_in_batch: Step 3.6.2 Batch 9
+  completed_at: '2026-12-16'
+  quality_score_total: 80
+  content_summary: 覆盖训练框架与运行时的核心机制、工程权衡与评估治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000084
+  display_code: 02.2.10
+  track: 02.2 AI 训练与推理系统 / Infra
+  module_name_zh: 训练性能优化
+  module_name_en: Training Performance Optimization
+  content_status: Published
+  existing_resources:
+  - KA-R-000033
+  - KA-R-000038
+  - KA-R-000041
+  priority: P1
+  depth_level: Applied
+  dependencies:
+  - KA-N-000075
+  - KA-N-000080
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: Infra 核心/工程主线；承接已发布 076 与 Batch 1 086，推理与训练系统复用价值高。
+  content_path: tracks/02-2-ai-training-inference-infrastructure/modules/KA-N-000084.md
+  completed_in_batch: Step 3.6.2 Batch 9
+  completed_at: '2026-12-16'
+  quality_score_total: 80
+  content_summary: 覆盖训练性能优化的核心机制、工程权衡与评估治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000077
+  display_code: 02.2.03
+  track: 02.2 AI 训练与推理系统 / Infra
+  module_name_zh: 算子工程
+  module_name_en: Kernel Engineering
+  content_status: Published
+  existing_resources:
+  - KA-R-000001
+  - KA-R-000033
+  - KA-R-000047
+  priority: P2
+  depth_level: Specialized
+  dependencies:
+  - KA-N-000076
+  - KA-N-000075
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: Infra 核心/工程主线；承接已发布 076 与 Batch 1 086，推理与训练系统复用价值高。
+  content_path: tracks/02-2-ai-training-inference-infrastructure/modules/KA-N-000077.md
+  completed_in_batch: Step 3.6.2 Batch 9
+  completed_at: '2026-12-16'
+  quality_score_total: 80
+  content_summary: 覆盖算子工程的核心机制、工程权衡与评估治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000078
+  display_code: 02.2.04
+  track: 02.2 AI 训练与推理系统 / Infra
+  module_name_zh: AI 编译器与图优化
+  module_name_en: AI Compiler & Graph Optimization
+  content_status: Published
+  existing_resources:
+  - KA-R-000033
+  - KA-R-000041
+  - KA-R-000047
+  priority: P2
+  depth_level: Specialized
+  dependencies:
+  - KA-N-000076
+  - KA-N-000077
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: Infra 核心/工程主线；承接已发布 076 与 Batch 1 086，推理与训练系统复用价值高。
+  content_path: tracks/02-2-ai-training-inference-infrastructure/modules/KA-N-000078.md
+  completed_in_batch: Step 3.6.2 Batch 10
+  completed_at: '2026-12-16'
+  quality_score_total: 80
+  content_summary: 覆盖AI 编译器与图优化的核心机制、工程权衡与评估治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000081
+  display_code: 02.2.07
+  track: 02.2 AI 训练与推理系统 / Infra
+  module_name_zh: 高速互联与网络
+  module_name_en: High-speed Interconnect & Networking
+  content_status: Published
+  existing_resources:
+  - KA-R-000033
+  - KA-R-000041
+  - KA-R-000047
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000021
+  - KA-N-000075
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: Infra 核心/工程主线；承接已发布 076 与 Batch 1 086，推理与训练系统复用价值高。
+  content_path: tracks/02-2-ai-training-inference-infrastructure/modules/KA-N-000081.md
+  completed_in_batch: Step 3.6.2 Batch 10
+  completed_at: '2026-12-16'
+  quality_score_total: 80
+  content_summary: 覆盖高速互联与网络的核心机制、工程权衡与评估治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000082
+  display_code: 02.2.08
+  track: 02.2 AI 训练与推理系统 / Infra
+  module_name_zh: 分布式系统工程
+  module_name_en: Distributed Systems Engineering
+  content_status: Published
+  existing_resources:
+  - KA-R-000033
+  - KA-R-000041
+  - KA-R-000047
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000016
+  - KA-N-000021
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: Infra 核心/工程主线；承接已发布 076 与 Batch 1 086，推理与训练系统复用价值高。
+  content_path: tracks/02-2-ai-training-inference-infrastructure/modules/KA-N-000082.md
+  completed_in_batch: Step 3.6.2 Batch 10
+  completed_at: '2026-12-16'
+  quality_score_total: 80
+  content_summary: 覆盖分布式系统工程的核心机制、工程权衡与评估治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000085
+  display_code: 02.2.11
+  track: 02.2 AI 训练与推理系统 / Infra
+  module_name_zh: AI 存储与数据系统
+  module_name_en: AI Storage & Data Systems
+  content_status: Published
+  existing_resources:
+  - KA-R-000033
+  - KA-R-000041
+  - KA-R-000047
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000020
+  - KA-N-000080
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: Infra 核心/工程主线；承接已发布 076 与 Batch 1 086，推理与训练系统复用价值高。
+  content_path: tracks/02-2-ai-training-inference-infrastructure/modules/KA-N-000085.md
+  completed_in_batch: Step 3.6.2 Batch 10
+  completed_at: '2026-12-16'
+  quality_score_total: 80
+  content_summary: 覆盖AI 存储与数据系统的核心机制、工程权衡与评估治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000087
+  display_code: 02.2.13
+  track: 02.2 AI 训练与推理系统 / Infra
+  module_name_zh: 大模型推理优化
+  module_name_en: LLM Inference Optimization
+  content_status: Published
+  existing_resources:
+  - KA-R-000033
+  - KA-R-000041
+  - KA-R-000047
+  priority: P1
+  depth_level: Core
+  dependencies:
+  - KA-N-000086
+  - KA-N-000044
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: Infra 核心/工程主线；承接已发布 076 与 Batch 1 086，推理与训练系统复用价值高。
+  content_path: tracks/02-2-ai-training-inference-infrastructure/modules/KA-N-000087.md
+  completed_in_batch: Step 3.6.2 Batch 10
+  completed_at: '2026-12-16'
+  quality_score_total: 80
+  content_summary: 覆盖大模型推理优化的核心机制、工程权衡与评估治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000088
+  display_code: 02.2.14
+  track: 02.2 AI 训练与推理系统 / Infra
+  module_name_zh: 推理服务与调度
+  module_name_en: Inference Serving & Scheduling
+  content_status: Published
+  existing_resources:
+  - KA-R-000033
+  - KA-R-000041
+  - KA-R-000047
+  priority: P1
+  depth_level: Applied
+  dependencies:
+  - KA-N-000086
+  - KA-N-000087
+  - KA-N-000021
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: Infra 核心/工程主线；承接已发布 076 与 Batch 1 086，推理与训练系统复用价值高。
+  content_path: tracks/02-2-ai-training-inference-infrastructure/modules/KA-N-000088.md
+  completed_in_batch: Step 3.6.2 Batch 10
+  completed_at: '2026-12-16'
+  quality_score_total: 80
+  content_summary: 覆盖推理服务与调度的核心机制、工程权衡与评估治理。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000089
+  display_code: 02.2.15
+  track: 02.2 AI 训练与推理系统 / Infra
+  module_name_zh: 推理解耦
+  module_name_en: Inference Disaggregation
+  content_status: Published
+  existing_resources:
+  - KA-R-000042
+  - KA-R-000046
+  - KA-R-000047
+  priority: P2
+  depth_level: Awareness
+  dependencies:
+  - KA-N-000086
+  - KA-N-000087
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: Infra 核心/工程主线；承接已发布 076 与 Batch 1 086，推理与训练系统复用价值高。
+  content_path: tracks/02-2-ai-training-inference-infrastructure/modules/KA-N-000089.md
+  completed_in_batch: Step 3.6.2 Batch 11
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖推理解耦的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000090
+  display_code: 02.2.16
+  track: 02.2 AI 训练与推理系统 / Infra
+  module_name_zh: AI 基础设施可观测性
+  module_name_en: AI Infrastructure Observability
+  content_status: Published
+  existing_resources:
+  - KA-R-000056
+  - KA-R-000062
+  - KA-R-000063
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000086
+  - KA-N-000016
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: Infra 核心/工程主线；承接已发布 076 与 Batch 1 086，推理与训练系统复用价值高。
+  content_path: tracks/02-2-ai-training-inference-infrastructure/modules/KA-N-000090.md
+  completed_in_batch: Step 3.6.2 Batch 11
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖AI 基础设施可观测性的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000091
+  display_code: 02.2.17
+  track: 02.2 AI 训练与推理系统 / Infra
+  module_name_zh: 基础设施可靠性与安全
+  module_name_en: AI Infrastructure Reliability & Security
+  content_status: Published
+  existing_resources:
+  - KA-R-000056
+  - KA-R-000057
+  - KA-R-000062
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000086
+  - KA-N-000022
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: Infra 核心/工程主线；承接已发布 076 与 Batch 1 086，推理与训练系统复用价值高。
+  content_path: tracks/02-2-ai-training-inference-infrastructure/modules/KA-N-000091.md
+  completed_in_batch: Step 3.6.2 Batch 11
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖基础设施可靠性与安全的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000092
+  display_code: 02.2.18
+  track: 02.2 AI 训练与推理系统 / Infra
+  module_name_zh: AI 平台与云工程
+  module_name_en: AI Platform & Cloud Engineering
+  content_status: Published
+  existing_resources:
+  - KA-R-000042
+  - KA-R-000047
+  - KA-R-000062
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000021
+  - KA-N-000083
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: Infra 核心/工程主线；承接已发布 076 与 Batch 1 086，推理与训练系统复用价值高。
+  content_path: tracks/02-2-ai-training-inference-infrastructure/modules/KA-N-000092.md
+  completed_in_batch: Step 3.6.2 Batch 11
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖AI 平台与云工程的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000093
+  display_code: 02.2.19
+  track: 02.2 AI 训练与推理系统 / Infra
+  module_name_zh: 资源管理与成本优化
+  module_name_en: AI Resource Management & Cost Optimization
+  content_status: Published
+  existing_resources:
+  - KA-R-000041
+  - KA-R-000046
+  - KA-R-000047
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000086
+  - KA-N-000021
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: Infra 核心/工程主线；承接已发布 076 与 Batch 1 086，推理与训练系统复用价值高。
+  content_path: tracks/02-2-ai-training-inference-infrastructure/modules/KA-N-000093.md
+  completed_in_batch: Step 3.6.2 Batch 11
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖资源管理与成本优化的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000009
+  display_code: '00.01'
+  track: 00 跨领域共同技术底座
+  module_name_zh: 数学与统计
+  module_name_en: Mathematics & Statistics
+  content_status: Published
+  existing_resources:
+  - KA-R-000007
+  - KA-R-000009
+  - KA-R-000031
+  priority: P1
+  depth_level: Core
+  dependencies:
+  - 本科线性代数、概率论基础
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 跨领域底座，内容稳定但复用面最广；安排在应用与系统主线之后，便于用真实案例反向串接数学、系统与数据基础。
+  content_path: tracks/00-cross-domain-foundations/modules/KA-N-000009.md
+  completed_in_batch: Step 3.6.2 Batch 11
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖数学与统计的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000010
+  display_code: '00.02'
+  track: 00 跨领域共同技术底座
+  module_name_zh: 优化
+  module_name_en: Optimization
+  content_status: Published
+  existing_resources:
+  - KA-R-000003
+  - KA-R-000004
+  - KA-R-000009
+  priority: P1
+  depth_level: Core
+  dependencies:
+  - KA-N-000009
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 跨领域底座，内容稳定但复用面最广；安排在应用与系统主线之后，便于用真实案例反向串接数学、系统与数据基础。
+  content_path: tracks/00-cross-domain-foundations/modules/KA-N-000010.md
+  completed_in_batch: Step 3.6.2 Batch 12
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖优化的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000011
+  display_code: '00.03'
+  track: 00 跨领域共同技术底座
+  module_name_zh: 编程与计算机科学
+  module_name_en: Programming & Computer Science
+  content_status: Published
+  existing_resources:
+  - KA-R-000005
+  - KA-R-000019
+  - KA-R-000068
+  priority: P1
+  depth_level: Core
+  dependencies:
+  - 无（编程入门）
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 跨领域底座，内容稳定但复用面最广；安排在应用与系统主线之后，便于用真实案例反向串接数学、系统与数据基础。
+  content_path: tracks/00-cross-domain-foundations/modules/KA-N-000011.md
+  completed_in_batch: Step 3.6.2 Batch 12
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖编程与计算机科学的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000012
+  display_code: '00.04'
+  track: 00 跨领域共同技术底座
+  module_name_zh: 机器学习基础
+  module_name_en: Machine Learning Fundamentals
+  content_status: Published
+  existing_resources:
+  - KA-R-000007
+  - KA-R-000016
+  - KA-R-000029
+  priority: P1
+  depth_level: Core
+  dependencies:
+  - KA-N-000009
+  - KA-N-000011
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 跨领域底座，内容稳定但复用面最广；安排在应用与系统主线之后，便于用真实案例反向串接数学、系统与数据基础。
+  content_path: tracks/00-cross-domain-foundations/modules/KA-N-000012.md
+  completed_in_batch: Step 3.6.2 Batch 12
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖机器学习基础的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000013
+  display_code: '00.05'
+  track: 00 跨领域共同技术底座
+  module_name_zh: 深度学习基础
+  module_name_en: Deep Learning Fundamentals
+  content_status: Published
+  existing_resources:
+  - KA-R-000001
+  - KA-R-000029
+  - KA-R-000033
+  priority: P1
+  depth_level: Core
+  dependencies:
+  - KA-N-000010
+  - KA-N-000012
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 跨领域底座，内容稳定但复用面最广；安排在应用与系统主线之后，便于用真实案例反向串接数学、系统与数据基础。
+  content_path: tracks/00-cross-domain-foundations/modules/KA-N-000013.md
+  completed_in_batch: Step 3.6.2 Batch 12
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖深度学习基础的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000014
+  display_code: '00.06'
+  track: 00 跨领域共同技术底座
+  module_name_zh: 数据工程基础
+  module_name_en: Data Engineering Fundamentals
+  content_status: Published
+  existing_resources:
+  - KA-R-000002
+  - KA-R-000025
+  - KA-R-000067
+  priority: P1
+  depth_level: Core
+  dependencies:
+  - KA-N-000011
+  - KA-N-000020
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 跨领域底座，内容稳定但复用面最广；安排在应用与系统主线之后，便于用真实案例反向串接数学、系统与数据基础。
+  content_path: tracks/00-cross-domain-foundations/modules/KA-N-000014.md
+  completed_in_batch: Step 3.6.2 Batch 12
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖数据工程基础的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000015
+  display_code: '00.07'
+  track: 00 跨领域共同技术底座
+  module_name_zh: 软件工程
+  module_name_en: Software Engineering
+  content_status: Published
+  existing_resources:
+  - KA-R-000006
+  - KA-R-000062
+  - KA-R-000068
+  priority: P1
+  depth_level: Applied
+  dependencies:
+  - KA-N-000011
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 跨领域底座，内容稳定但复用面最广；安排在应用与系统主线之后，便于用真实案例反向串接数学、系统与数据基础。
+  content_path: tracks/00-cross-domain-foundations/modules/KA-N-000015.md
+  completed_in_batch: Step 3.6.2 Batch 12
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖软件工程的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000016
+  display_code: '00.08'
+  track: 00 跨领域共同技术底座
+  module_name_zh: 系统与计算
+  module_name_en: Systems & Computing
+  content_status: Published
+  existing_resources:
+  - KA-R-000005
+  - KA-R-000033
+  - KA-R-000062
+  priority: P1
+  depth_level: Core
+  dependencies:
+  - KA-N-000011
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 跨领域底座，内容稳定但复用面最广；安排在应用与系统主线之后，便于用真实案例反向串接数学、系统与数据基础。
+  content_path: tracks/00-cross-domain-foundations/modules/KA-N-000016.md
+  completed_in_batch: Step 3.6.2 Batch 13
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖系统与计算的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000017
+  display_code: '00.09'
+  track: 00 跨领域共同技术底座
+  module_name_zh: 研究与技术实践
+  module_name_en: Research & Technical Practice
+  content_status: Published
+  existing_resources:
+  - KA-R-000054
+  - KA-R-000057
+  - KA-R-000061
+  priority: P1
+  depth_level: Applied
+  dependencies:
+  - KA-N-000011
+  - KA-N-000012
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 跨领域底座，内容稳定但复用面最广；安排在应用与系统主线之后，便于用真实案例反向串接数学、系统与数据基础。
+  content_path: tracks/00-cross-domain-foundations/modules/KA-N-000017.md
+  completed_in_batch: Step 3.6.2 Batch 13
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖研究与技术实践的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000018
+  display_code: '00.10'
+  track: 00 跨领域共同技术底座
+  module_name_zh: 信号处理
+  module_name_en: Signal Processing
+  content_status: Published
+  existing_resources:
+  - KA-R-000030
+  - KA-R-000032
+  - KA-R-000033
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000009
+  - KA-N-000010
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 跨领域底座，内容稳定但复用面最广；安排在应用与系统主线之后，便于用真实案例反向串接数学、系统与数据基础。
+  content_path: tracks/00-cross-domain-foundations/modules/KA-N-000018.md
+  completed_in_batch: Step 3.6.2 Batch 13
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖信号处理的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000019
+  display_code: '00.11'
+  track: 00 跨领域共同技术底座
+  module_name_zh: 控制理论与动态系统
+  module_name_en: Control Theory & Dynamical Systems
+  content_status: Published
+  existing_resources:
+  - KA-R-000003
+  - KA-R-000010
+  - KA-R-000011
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000009
+  - KA-N-000010
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 跨领域底座，内容稳定但复用面最广；安排在应用与系统主线之后，便于用真实案例反向串接数学、系统与数据基础。
+  content_path: tracks/00-cross-domain-foundations/modules/KA-N-000019.md
+  completed_in_batch: Step 3.6.2 Batch 13
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖控制理论与动态系统的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000020
+  display_code: '00.12'
+  track: 00 跨领域共同技术底座
+  module_name_zh: 数据库与数据系统
+  module_name_en: Databases & Data Systems
+  content_status: Published
+  existing_resources:
+  - KA-R-000043
+  - KA-R-000062
+  - KA-R-000067
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000011
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 跨领域底座，内容稳定但复用面最广；安排在应用与系统主线之后，便于用真实案例反向串接数学、系统与数据基础。
+  content_path: tracks/00-cross-domain-foundations/modules/KA-N-000020.md
+  completed_in_batch: Step 3.6.2 Batch 13
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖数据库与数据系统的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000021
+  display_code: '00.13'
+  track: 00 跨领域共同技术底座
+  module_name_zh: 计算机网络与云计算
+  module_name_en: Computer Networks & Cloud Computing
+  content_status: Published
+  existing_resources:
+  - KA-R-000027
+  - KA-R-000056
+  - KA-R-000062
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000016
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 跨领域底座，内容稳定但复用面最广；安排在应用与系统主线之后，便于用真实案例反向串接数学、系统与数据基础。
+  content_path: tracks/00-cross-domain-foundations/modules/KA-N-000021.md
+  completed_in_batch: Step 3.6.2 Batch 13
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖计算机网络与云计算的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000022
+  display_code: '00.14'
+  track: 00 跨领域共同技术底座
+  module_name_zh: 网络安全与隐私
+  module_name_en: Cybersecurity & Privacy
+  content_status: Published
+  existing_resources:
+  - KA-R-000056
+  - KA-R-000057
+  - KA-R-000058
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000016
+  - KA-N-000021
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 跨领域底座，内容稳定但复用面最广；安排在应用与系统主线之后，便于用真实案例反向串接数学、系统与数据基础。
+  content_path: tracks/00-cross-domain-foundations/modules/KA-N-000022.md
+  completed_in_batch: Step 3.6.2 Batch 14
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖网络安全与隐私的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000023
+  display_code: '00.15'
+  track: 00 跨领域共同技术底座
+  module_name_zh: 数值计算
+  module_name_en: Numerical Computing
+  content_status: Published
+  existing_resources:
+  - KA-R-000005
+  - KA-R-000009
+  - KA-R-000033
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000009
+  - KA-N-000011
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 跨领域底座，内容稳定但复用面最广；安排在应用与系统主线之后，便于用真实案例反向串接数学、系统与数据基础。
+  content_path: tracks/00-cross-domain-foundations/modules/KA-N-000023.md
+  completed_in_batch: Step 3.6.2 Batch 14
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖数值计算的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000094
+  display_code: 03.1.01
+  track: 03.1 具身智能、机器人与自动驾驶
+  module_name_zh: 机器人学基础
+  module_name_en: Robotics Fundamentals
+  content_status: Published
+  existing_resources:
+  - KA-R-000003
+  - KA-R-000010
+  - KA-R-000011
+  priority: P2
+  depth_level: Core
+  dependencies:
+  - KA-N-000009
+  - KA-N-000013
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 具身智能与自动驾驶；承接已发布 103/050/076，依赖控制、机器人与仿真基础，P2 为主。
+  content_path: tracks/03-1-embodied-ai-robotics-autonomous-driving/modules/KA-N-000094.md
+  completed_in_batch: Step 3.6.2 Batch 14
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖机器人学基础的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000095
+  display_code: 03.1.02
+  track: 03.1 具身智能、机器人与自动驾驶
+  module_name_zh: 机器人硬件与系统
+  module_name_en: Robot Hardware & Systems
+  content_status: Published
+  existing_resources:
+  - KA-R-000005
+  - KA-R-000011
+  - KA-R-000062
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000094
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 具身智能与自动驾驶；承接已发布 103/050/076，依赖控制、机器人与仿真基础，P2 为主。
+  content_path: tracks/03-1-embodied-ai-robotics-autonomous-driving/modules/KA-N-000095.md
+  completed_in_batch: Step 3.6.2 Batch 14
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖机器人硬件与系统的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000096
+  display_code: 03.1.03
+  track: 03.1 具身智能、机器人与自动驾驶
+  module_name_zh: 机器人感知
+  module_name_en: Robot Perception
+  content_status: Published
+  existing_resources:
+  - KA-R-000008
+  - KA-R-000014
+  - KA-R-000030
+  priority: P2
+  depth_level: Core
+  dependencies:
+  - KA-N-000018
+  - KA-N-000050
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 具身智能与自动驾驶；承接已发布 103/050/076，依赖控制、机器人与仿真基础，P2 为主。
+  content_path: tracks/03-1-embodied-ai-robotics-autonomous-driving/modules/KA-N-000096.md
+  completed_in_batch: Step 3.6.2 Batch 14
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖机器人感知的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000097
+  display_code: 03.1.04
+  track: 03.1 具身智能、机器人与自动驾驶
+  module_name_zh: 传感器融合
+  module_name_en: Sensor Fusion
+  content_status: Published
+  existing_resources:
+  - KA-R-000010
+  - KA-R-000011
+  - KA-R-000014
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000018
+  - KA-N-000096
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 具身智能与自动驾驶；承接已发布 103/050/076，依赖控制、机器人与仿真基础，P2 为主。
+  content_path: tracks/03-1-embodied-ai-robotics-autonomous-driving/modules/KA-N-000097.md
+  completed_in_batch: Step 3.6.2 Batch 14
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖传感器融合的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000098
+  display_code: 03.1.05
+  track: 03.1 具身智能、机器人与自动驾驶
+  module_name_zh: 定位与建图
+  module_name_en: Localization & Mapping
+  content_status: Published
+  existing_resources:
+  - KA-R-000008
+  - KA-R-000010
+  - KA-R-000011
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000096
+  - KA-N-000097
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 具身智能与自动驾驶；承接已发布 103/050/076，依赖控制、机器人与仿真基础，P2 为主。
+  content_path: tracks/03-1-embodied-ai-robotics-autonomous-driving/modules/KA-N-000098.md
+  completed_in_batch: Step 3.6.2 Batch 15
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖定位与建图的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000099
+  display_code: 03.1.06
+  track: 03.1 具身智能、机器人与自动驾驶
+  module_name_zh: 运动规划
+  module_name_en: Motion Planning
+  content_status: Published
+  existing_resources:
+  - KA-R-000003
+  - KA-R-000010
+  - KA-R-000011
+  priority: P2
+  depth_level: Core
+  dependencies:
+  - KA-N-000094
+  - KA-N-000019
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 具身智能与自动驾驶；承接已发布 103/050/076，依赖控制、机器人与仿真基础，P2 为主。
+  content_path: tracks/03-1-embodied-ai-robotics-autonomous-driving/modules/KA-N-000099.md
+  completed_in_batch: Step 3.6.2 Batch 15
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖运动规划的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000100
+  display_code: 03.1.07
+  track: 03.1 具身智能、机器人与自动驾驶
+  module_name_zh: 机器人控制
+  module_name_en: Robot Control
+  content_status: Published
+  existing_resources:
+  - KA-R-000003
+  - KA-R-000010
+  - KA-R-000011
+  priority: P2
+  depth_level: Core
+  dependencies:
+  - KA-N-000094
+  - KA-N-000019
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 具身智能与自动驾驶；承接已发布 103/050/076，依赖控制、机器人与仿真基础，P2 为主。
+  content_path: tracks/03-1-embodied-ai-robotics-autonomous-driving/modules/KA-N-000100.md
+  completed_in_batch: Step 3.6.2 Batch 15
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖机器人控制的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000101
+  display_code: 03.1.08
+  track: 03.1 具身智能、机器人与自动驾驶
+  module_name_zh: 操作与灵巧交互
+  module_name_en: Manipulation & Dexterous Interaction
+  content_status: Published
+  existing_resources:
+  - KA-R-000010
+  - KA-R-000011
+  - KA-R-000014
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000099
+  - KA-N-000100
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 具身智能与自动驾驶；承接已发布 103/050/076，依赖控制、机器人与仿真基础，P2 为主。
+  content_path: tracks/03-1-embodied-ai-robotics-autonomous-driving/modules/KA-N-000101.md
+  completed_in_batch: Step 3.6.2 Batch 15
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖操作与灵巧交互的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000102
+  display_code: 03.1.09
+  track: 03.1 具身智能、机器人与自动驾驶
+  module_name_zh: 具身智能
+  module_name_en: Embodied AI
+  content_status: Published
+  existing_resources:
+  - KA-R-000010
+  - KA-R-000011
+  - KA-R-000013
+  priority: P1
+  depth_level: Core
+  dependencies:
+  - KA-N-000096
+  - KA-N-000100
+  - KA-N-000103
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 具身智能与自动驾驶；承接已发布 103/050/076，依赖控制、机器人与仿真基础，P2 为主。
+  content_path: tracks/03-1-embodied-ai-robotics-autonomous-driving/modules/KA-N-000102.md
+  completed_in_batch: Step 3.6.2 Batch 15
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖具身智能的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000104
+  display_code: 03.1.11
+  track: 03.1 具身智能、机器人与自动驾驶
+  module_name_zh: 机器人基础模型
+  module_name_en: Robot Foundation Models
+  content_status: Published
+  existing_resources:
+  - KA-R-000010
+  - KA-R-000011
+  - KA-R-000014
+  priority: P2
+  depth_level: Specialized
+  dependencies:
+  - KA-N-000103
+  - KA-N-000105
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 具身智能与自动驾驶；承接已发布 103/050/076，依赖控制、机器人与仿真基础，P2 为主。
+  content_path: tracks/03-1-embodied-ai-robotics-autonomous-driving/modules/KA-N-000104.md
+  completed_in_batch: Step 3.6.2 Batch 15
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖机器人基础模型的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000105
+  display_code: 03.1.12
+  track: 03.1 具身智能、机器人与自动驾驶
+  module_name_zh: 机器人学习
+  module_name_en: Robot Learning
+  content_status: Published
+  existing_resources:
+  - KA-R-000003
+  - KA-R-000004
+  - KA-R-000011
+  priority: P2
+  depth_level: Core
+  dependencies:
+  - KA-N-000012
+  - KA-N-000013
+  - KA-N-000103
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 具身智能与自动驾驶；承接已发布 103/050/076，依赖控制、机器人与仿真基础，P2 为主。
+  content_path: tracks/03-1-embodied-ai-robotics-autonomous-driving/modules/KA-N-000105.md
+  completed_in_batch: Step 3.6.2 Batch 16
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖机器人学习的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000106
+  display_code: 03.1.13
+  track: 03.1 具身智能、机器人与自动驾驶
+  module_name_zh: 示教学习与遥操作
+  module_name_en: Learning from Demonstration & Teleoperation
+  content_status: Published
+  existing_resources:
+  - KA-R-000010
+  - KA-R-000011
+  - KA-R-000014
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000105
+  - KA-N-000101
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 具身智能与自动驾驶；承接已发布 103/050/076，依赖控制、机器人与仿真基础，P2 为主。
+  content_path: tracks/03-1-embodied-ai-robotics-autonomous-driving/modules/KA-N-000106.md
+  completed_in_batch: Step 3.6.2 Batch 16
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖示教学习与遥操作的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000107
+  display_code: 03.1.14
+  track: 03.1 具身智能、机器人与自动驾驶
+  module_name_zh: 仿真与 Sim-to-Real
+  module_name_en: Simulation & Sim-to-Real
+  content_status: Published
+  existing_resources:
+  - KA-R-000008
+  - KA-R-000010
+  - KA-R-000011
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000105
+  - KA-N-000103
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 具身智能与自动驾驶；承接已发布 103/050/076，依赖控制、机器人与仿真基础，P2 为主。
+  content_path: tracks/03-1-embodied-ai-robotics-autonomous-driving/modules/KA-N-000107.md
+  completed_in_batch: Step 3.6.2 Batch 16
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖仿真与 Sim-to-Real的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000108
+  display_code: 03.1.15
+  track: 03.1 具身智能、机器人与自动驾驶
+  module_name_zh: 机器人世界模型
+  module_name_en: World Models for Robotics
+  content_status: Published
+  existing_resources:
+  - KA-R-000010
+  - KA-R-000011
+  - KA-R-000050
+  priority: P3
+  depth_level: Awareness
+  dependencies:
+  - KA-N-000054
+  - KA-N-000102
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 具身智能与自动驾驶；承接已发布 103/050/076，依赖控制、机器人与仿真基础，P2 为主。
+  content_path: tracks/03-1-embodied-ai-robotics-autonomous-driving/modules/KA-N-000108.md
+  completed_in_batch: Step 3.6.2 Batch 16
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖机器人世界模型的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000109
+  display_code: 03.1.16
+  track: 03.1 具身智能、机器人与自动驾驶
+  module_name_zh: 机器人中间件与部署
+  module_name_en: Robotics Middleware & Deployment
+  content_status: Published
+  existing_resources:
+  - KA-R-000006
+  - KA-R-000062
+  - KA-R-000068
+  priority: P3
+  depth_level: Applied
+  dependencies:
+  - KA-N-000033
+  - KA-N-000102
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 具身智能与自动驾驶；承接已发布 103/050/076，依赖控制、机器人与仿真基础，P2 为主。
+  content_path: tracks/03-1-embodied-ai-robotics-autonomous-driving/modules/KA-N-000109.md
+  completed_in_batch: Step 3.6.2 Batch 16
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖机器人中间件与部署的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000110
+  display_code: 03.1.17
+  track: 03.1 具身智能、机器人与自动驾驶
+  module_name_zh: 实时机器人系统
+  module_name_en: Real-time Robotics Systems
+  content_status: Published
+  existing_resources:
+  - KA-R-000005
+  - KA-R-000062
+  - KA-R-000068
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000033
+  - KA-N-000100
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 具身智能与自动驾驶；承接已发布 103/050/076，依赖控制、机器人与仿真基础，P2 为主。
+  content_path: tracks/03-1-embodied-ai-robotics-autonomous-driving/modules/KA-N-000110.md
+  completed_in_batch: Step 3.6.2 Batch 16
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖实时机器人系统的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000111
+  display_code: 03.1.18
+  track: 03.1 具身智能、机器人与自动驾驶
+  module_name_zh: 机器人安全与验证
+  module_name_en: Robot Safety & Verification
+  content_status: Published
+  existing_resources:
+  - KA-R-000056
+  - KA-R-000057
+  - KA-R-000062
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000039
+  - KA-N-000100
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 具身智能与自动驾驶；承接已发布 103/050/076，依赖控制、机器人与仿真基础，P2 为主。
+  content_path: tracks/03-1-embodied-ai-robotics-autonomous-driving/modules/KA-N-000111.md
+  completed_in_batch: Step 3.6.2 Batch 17
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖机器人安全与验证的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000112
+  display_code: 03.1.19
+  track: 03.1 具身智能、机器人与自动驾驶
+  module_name_zh: 自动驾驶系统
+  module_name_en: Autonomous Driving Systems
+  content_status: Published
+  existing_resources:
+  - KA-R-000010
+  - KA-R-000011
+  - KA-R-000013
+  priority: P2
+  depth_level: Core
+  dependencies:
+  - KA-N-000097
+  - KA-N-000099
+  - KA-N-000100
+  - KA-N-000050
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 具身智能与自动驾驶；承接已发布 103/050/076，依赖控制、机器人与仿真基础，P2 为主。
+  content_path: tracks/03-1-embodied-ai-robotics-autonomous-driving/modules/KA-N-000112.md
+  completed_in_batch: Step 3.6.2 Batch 17
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖自动驾驶系统的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000113
+  display_code: 03.1.20
+  track: 03.1 具身智能、机器人与自动驾驶
+  module_name_zh: 自动驾驶基础设施
+  module_name_en: Autonomous Driving Infrastructure
+  content_status: Published
+  existing_resources:
+  - KA-R-000043
+  - KA-R-000056
+  - KA-R-000062
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000112
+  - KA-N-000021
+  - KA-N-000085
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 具身智能与自动驾驶；承接已发布 103/050/076，依赖控制、机器人与仿真基础，P2 为主。
+  content_path: tracks/03-1-embodied-ai-robotics-autonomous-driving/modules/KA-N-000113.md
+  completed_in_batch: Step 3.6.2 Batch 17
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖自动驾驶基础设施的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000114
+  display_code: 03.1.21
+  track: 03.1 具身智能、机器人与自动驾驶
+  module_name_zh: 具身智能评测
+  module_name_en: Embodied AI Evaluation
+  content_status: Published
+  existing_resources:
+  - KA-R-000054
+  - KA-R-000055
+  - KA-R-000061
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000037
+  - KA-N-000103
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 具身智能与自动驾驶；承接已发布 103/050/076，依赖控制、机器人与仿真基础，P2 为主。
+  content_path: tracks/03-1-embodied-ai-robotics-autonomous-driving/modules/KA-N-000114.md
+  completed_in_batch: Step 3.6.2 Batch 17
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖具身智能评测的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000115
+  display_code: 03.2.01
+  track: 03.2 工业 AI 应用
+  module_name_zh: 工业 AI 基础
+  module_name_en: Industrial AI Fundamentals
+  content_status: Published
+  existing_resources:
+  - KA-R-000012
+  - KA-R-000057
+  - KA-R-000067
+  priority: P2
+  depth_level: Awareness
+  dependencies:
+  - KA-N-000012
+  - KA-N-000014
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 工业 AI 应用；承接已发布 117，强调数据获取、可靠性与落地约束，多为 P2/P3。
+  content_path: tracks/03-2-industrial-ai-applications/modules/KA-N-000115.md
+  completed_in_batch: Step 3.6.2 Batch 17
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖工业 AI 基础的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000116
+  display_code: 03.2.02
+  track: 03.2 工业 AI 应用
+  module_name_zh: 工业数据与时序 AI
+  module_name_en: Industrial Data & Time-series AI
+  content_status: Published
+  existing_resources:
+  - KA-R-000043
+  - KA-R-000062
+  - KA-R-000067
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000014
+  - KA-N-000018
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 工业 AI 应用；承接已发布 117，强调数据获取、可靠性与落地约束，多为 P2/P3。
+  content_path: tracks/03-2-industrial-ai-applications/modules/KA-N-000116.md
+  completed_in_batch: Step 3.6.2 Batch 17
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖工业数据与时序 AI的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000118
+  display_code: 03.2.04
+  track: 03.2 工业 AI 应用
+  module_name_zh: 预测性维护与故障诊断
+  module_name_en: Predictive Maintenance & Fault Diagnosis
+  content_status: Published
+  existing_resources:
+  - KA-R-000012
+  - KA-R-000062
+  - KA-R-000067
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000116
+  - KA-N-000119
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 工业 AI 应用；承接已发布 117，强调数据获取、可靠性与落地约束，多为 P2/P3。
+  content_path: tracks/03-2-industrial-ai-applications/modules/KA-N-000118.md
+  completed_in_batch: Step 3.6.2 Batch 18
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖预测性维护与故障诊断的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000119
+  display_code: 03.2.05
+  track: 03.2 工业 AI 应用
+  module_name_zh: 工业异常检测
+  module_name_en: Industrial Anomaly Detection
+  content_status: Published
+  existing_resources:
+  - KA-R-000012
+  - KA-R-000014
+  - KA-R-000057
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000013
+  - KA-N-000117
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 工业 AI 应用；承接已发布 117，强调数据获取、可靠性与落地约束，多为 P2/P3。
+  content_path: tracks/03-2-industrial-ai-applications/modules/KA-N-000119.md
+  completed_in_batch: Step 3.6.2 Batch 18
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖工业异常检测的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000120
+  display_code: 03.2.06
+  track: 03.2 工业 AI 应用
+  module_name_zh: 工艺与生产优化
+  module_name_en: Process & Production Optimization
+  content_status: Published
+  existing_resources:
+  - KA-R-000003
+  - KA-R-000043
+  - KA-R-000067
+  priority: P3
+  depth_level: Applied
+  dependencies:
+  - KA-N-000116
+  - KA-N-000010
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 工业 AI 应用；承接已发布 117，强调数据获取、可靠性与落地约束，多为 P2/P3。
+  content_path: tracks/03-2-industrial-ai-applications/modules/KA-N-000120.md
+  completed_in_batch: Step 3.6.2 Batch 18
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖工艺与生产优化的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000121
+  display_code: 03.2.07
+  track: 03.2 工业 AI 应用
+  module_name_zh: 基于 AI 的智能控制
+  module_name_en: AI-based Intelligent Control
+  content_status: Published
+  existing_resources:
+  - KA-R-000003
+  - KA-R-000011
+  - KA-R-000062
+  priority: P3
+  depth_level: Awareness
+  dependencies:
+  - KA-N-000019
+  - KA-N-000116
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 工业 AI 应用；承接已发布 117，强调数据获取、可靠性与落地约束，多为 P2/P3。
+  content_path: tracks/03-2-industrial-ai-applications/modules/KA-N-000121.md
+  completed_in_batch: Step 3.6.2 Batch 18
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖基于 AI 的智能控制的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000122
+  display_code: 03.2.08
+  track: 03.2 工业 AI 应用
+  module_name_zh: 工业生成式 AI 与知识系统
+  module_name_en: Industrial Generative AI & Knowledge Systems
+  content_status: Published
+  existing_resources:
+  - KA-R-000002
+  - KA-R-000006
+  - KA-R-000063
+  priority: P3
+  depth_level: Awareness
+  dependencies:
+  - KA-N-000030
+  - KA-N-000031
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 工业 AI 应用；承接已发布 117，强调数据获取、可靠性与落地约束，多为 P2/P3。
+  content_path: tracks/03-2-industrial-ai-applications/modules/KA-N-000122.md
+  completed_in_batch: Step 3.6.2 Batch 18
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖工业生成式 AI 与知识系统的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000123
+  display_code: 03.2.09
+  track: 03.2 工业 AI 应用
+  module_name_zh: 工业 AI Agent
+  module_name_en: Industrial AI Agents
+  content_status: Published
+  existing_resources:
+  - KA-R-000006
+  - KA-R-000013
+  - KA-R-000020
+  priority: P3
+  depth_level: Awareness
+  dependencies:
+  - KA-N-000026
+  - KA-N-000027
+  - KA-N-000122
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 工业 AI 应用；承接已发布 117，强调数据获取、可靠性与落地约束，多为 P2/P3。
+  content_path: tracks/03-2-industrial-ai-applications/modules/KA-N-000123.md
+  completed_in_batch: Step 3.6.2 Batch 18
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖工业 AI Agent的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000124
+  display_code: 03.2.10
+  track: 03.2 工业 AI 应用
+  module_name_zh: 工业边缘 AI
+  module_name_en: Industrial Edge AI
+  content_status: Published
+  existing_resources:
+  - KA-R-000005
+  - KA-R-000012
+  - KA-R-000062
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000069
+  - KA-N-000086
+  - KA-N-000117
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 工业 AI 应用；承接已发布 117，强调数据获取、可靠性与落地约束，多为 P2/P3。
+  content_path: tracks/03-2-industrial-ai-applications/modules/KA-N-000124.md
+  completed_in_batch: Step 3.6.2 Batch 19
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖工业边缘 AI的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000125
+  display_code: 03.2.11
+  track: 03.2 工业 AI 应用
+  module_name_zh: 工业 AI 集成
+  module_name_en: Industrial AI Integration
+  content_status: Published
+  existing_resources:
+  - KA-R-000006
+  - KA-R-000062
+  - KA-R-000068
+  priority: P3
+  depth_level: Applied
+  dependencies:
+  - KA-N-000021
+  - KA-N-000040
+  - KA-N-000124
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 工业 AI 应用；承接已发布 117，强调数据获取、可靠性与落地约束，多为 P2/P3。
+  content_path: tracks/03-2-industrial-ai-applications/modules/KA-N-000125.md
+  completed_in_batch: Step 3.6.2 Batch 19
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖工业 AI 集成的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3
+- canonical_id: KA-N-000126
+  display_code: 03.2.12
+  track: 03.2 工业 AI 应用
+  module_name_zh: 工业 AI 评测与生命周期
+  module_name_en: Industrial AI Evaluation & Lifecycle
+  content_status: Published
+  existing_resources:
+  - KA-R-000054
+  - KA-R-000055
+  - KA-R-000057
+  priority: P2
+  depth_level: Applied
+  dependencies:
+  - KA-N-000037
+  - KA-N-000038
+  - KA-N-000116
+  content_gap: Step 3.6.3 完成独立 AI 复审与发布（内容版本 1.0.0），进入维护与交叉引用。
+  production_priority: 0
+  rationale: 工业 AI 应用；承接已发布 117，强调数据获取、可靠性与落地约束，多为 P2/P3。
+  content_path: tracks/03-2-industrial-ai-applications/modules/KA-N-000126.md
+  completed_in_batch: Step 3.6.2 Batch 19
+  completed_at: '2026-12-16'
+  quality_score_total: 81
+  content_summary: 覆盖工业 AI 评测与生命周期的核心概念、机制、工程实践、评估与治理边界。
+  completion_batch: Step 3.6.3

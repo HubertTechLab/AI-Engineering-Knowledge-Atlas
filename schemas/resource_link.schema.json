@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/ai-engineering-knowledge-atlas/schemas/resource_link.schema.json",
+  "title": "Resource Link",
+  "description": "Association between a Knowledge Resource and a Knowledge Node, including how the resource relates to the node and how strongly.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "link_id",
+    "resource_id",
+    "node_id",
+    "link_type",
+    "coverage",
+    "featured",
+    "relevance",
+    "created_at"
+  ],
+  "properties": {
+    "link_id": {
+      "type": "string",
+      "pattern": "^KA-RL-[0-9]{6}$"
+    },
+    "resource_id": {
+      "type": "string",
+      "pattern": "^KA-R-[0-9]{6}$"
+    },
+    "node_id": {
+      "type": "string",
+      "pattern": "^KA-N-[0-9]{6}$"
+    },
+    "link_type": {
+      "type": "string",
+      "enum": [
+        "Covers",
+        "Explains",
+        "Implements",
+        "Demonstrates",
+        "Evaluates",
+        "Compares",
+        "Introduces"
+      ]
+    },
+    "coverage": {
+      "type": "string",
+      "enum": ["Full", "Partial", "Introductory"]
+    },
+    "featured": {
+      "type": "boolean"
+    },
+    "relevance": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="AI Engineering Knowledge Atlas build pipeline">
+<meta name="atlas-version" content="{{ atlas.version }}">
+<meta name="atlas-mode" content="{{ atlas.mode }}">
+<meta name="atlas-build-id" content="{{ atlas.build_id }}">
+<title>{{ atlas.name_zh }}（{{ atlas.name_en }}）</title>
+<style>
+{{ css }}
+</style>
+</head>
+<body data-atlas-mode="{{ atlas.mode }}" data-atlas-version="{{ atlas.version }}">
+<noscript><p class="noscript">当前浏览器已禁用 JavaScript：导航与正文可正常阅读，全文搜索不可用。</p></noscript>
+<div class="atlas-shell">
+  <aside class="atlas-sidebar" aria-label="知识地图导航">
+    <a class="atlas-brand" href="#atlas-top">{{ atlas.name_zh }}<small>{{ atlas.name_en }}</small></a>
+
+    <div class="atlas-meta">
+      <div><strong>版本</strong> {{ atlas.version }} · {{ atlas.mode }}</div>
+      <div><strong>构建</strong> {{ atlas.build_date }}</div>
+      <div><strong>覆盖</strong> {{ counts.tracks }} Track / {{ counts.modules_total }} Module / {{ counts.modules_with_content }} 篇正文</div>
+      <div><strong>标识</strong> {{ atlas.build_id }}</div>
+    </div>
+
+    <div class="atlas-search">
+      <label for="atlas-search-input">全文搜索（按 / 聚焦）</label>
+      <input id="atlas-search-input" type="search" autocomplete="off" spellcheck="false" placeholder="搜索模块、概念或编号">
+      <p id="atlas-search-status" role="status" aria-live="polite"></p>
+      <ul id="atlas-search-results"></ul>
+    </div>
+
+    <nav class="atlas-nav" aria-label="目录">
+{{ nav_html }}
+    </nav>
+  </aside>
+
+  <main class="atlas-main" id="atlas-top">
+    <section class="atlas-intro">
+      <h1>{{ atlas.name_zh }}</h1>
+      <p>{{ atlas.name_en }}</p>
+      <p>{{ atlas.description }}</p>
+      <p class="intro-counts">{{ counts.tracks }} 个 Track、{{ counts.modules_total }} 个 Module，当前 {{ counts.modules_with_content }} 个 Module 有正文；其余 Module 已登记分类，正文尚未编写。</p>
+      {% if notice %}<p class="atlas-notice">{{ notice }}</p>{% endif %}
+    </section>
+
+{% for track in tracks %}
+    <section class="atlas-track" id="track-{{ track.code }}">
+      <header>
+        <h2><span class="nav-code">{{ track.code }}</span> {{ track.name_zh }}</h2>
+        <span class="track-en">{{ track.name_en }}</span>
+        <p class="track-definition">{{ track.definition }}</p>
+      </header>
+{% if track.articles %}
+{% for article in track.articles %}
+{{ article.html }}
+{% endfor %}
+{% else %}
+      <p class="track-empty">本 Track 已登记 {{ track.module_count }} 个 Module，正文尚未编写。分类与范围见左侧目录。</p>
+{% endif %}
+    </section>
+{% endfor %}
+
+    <footer class="atlas-footer">
+      <p>{{ atlas.name_zh }} · 版本 {{ atlas.version }} · {{ atlas.mode }} 构建 · {{ atlas.build_date }}</p>
+      <p>分类与标识由 Registry 生成，正文来自 Markdown 源；本文件为单文件离线产物，不包含外部运行时依赖。</p>
+    </footer>
+  </main>
+</div>
+
+<script type="application/json" id="atlas-search-index">{{ search_json }}</script>
+<script>
+{{ js }}
+</script>
+</body>
+</html>

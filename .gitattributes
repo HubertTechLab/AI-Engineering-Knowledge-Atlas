@@ -1,0 +1,25 @@
+# 统一换行符：仓库与工作区都使用 LF，避免 Windows 上出现无意义的整文件差异。
+* text=auto eol=lf
+
+# 例外：发布归档必须逐字节保真。
+# releases/ 里的哈希是对“归档那一刻的字节”负责的，checkout 时若做换行转换，
+# SHA256SUMS.txt 就会在干净克隆里失效（D-25 要求归档可校验、可恢复）。
+# 因此归档目录不参与任何 text/eol 转换。
+releases/** -text -diff
+reports/browser-evidence/** binary
+
+# 受控 Standalone HTML 是受哈希校验的字节产物：禁止换行转换与文本 diff 改写。
+# 详见 docs/html-artifact-policy.md。
+dist/AI-Engineering-Knowledge-Atlas.html -text -diff
+dist/AI-Engineering-Knowledge-Atlas.html.sha256 text eol=lf
+dist/manifest.json text eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.zip binary
+*.7z binary
+*.docx binary
+*.xlsx binary

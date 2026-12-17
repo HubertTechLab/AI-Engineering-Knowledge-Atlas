@@ -1,0 +1,231 @@
+# Title Collision Allowlist (D-29, extended by D-30)
+# Authority: narrowly scoped exceptions for legitimate generic technical
+# terminology shared between one unpublished node title and explicitly listed
+# Published documents. Matching is exact string equality, never regex or glob.
+
+schema_version: '1.0'
+items:
+- collision_id: KA-TC-000001
+  unpublished_node_id: KA-N-000077
+  exact_title: 算子工程
+  permitted_published_node_ids:
+  - KA-N-000076
+  - KA-N-000129
+  rationale: “算子工程”是通用技术术语；已发布正文在讨论相邻主题边界时引用该术语，并非泄漏未发布正文。
+  evidence_or_context: KA-N-000076 在第 9 节相关知识与正文边界说明中提及；KA-N-000129 在相关知识与延伸阅读中提及。两处均为指向知识节点的术语性引用。
+  approved_status: Approved
+  created_at: '2026-12-17'
+  decision_reference: D-29
+- collision_id: KA-TC-000002
+  unpublished_node_id: KA-N-000079
+  exact_title: 并行计算
+  permitted_published_node_ids:
+  - KA-N-000076
+  - KA-N-000129
+  rationale: “并行计算”是通用技术术语；已发布正文将其作为前置知识术语使用，并非泄漏未发布正文。
+  evidence_or_context: KA-N-000076 与 KA-N-000129 在前置知识和相关知识条目中提及该术语。
+  approved_status: Approved
+  created_at: '2026-12-17'
+  decision_reference: D-29
+- collision_id: KA-TC-000003
+  unpublished_node_id: KA-N-000080
+  exact_title: 分布式训练系统
+  permitted_published_node_ids:
+  - KA-N-000066
+  - KA-N-000076
+  rationale: “分布式训练系统”是通用技术术语；已发布正文在支撑关系和阅读指引中引用该术语，并非泄漏未发布正文。
+  evidence_or_context: KA-N-000066 在相关知识/支撑条目中提及；KA-N-000076 在跨模块阅读指引中提及。
+  approved_status: Approved
+  created_at: '2026-12-17'
+  decision_reference: D-29
+- collision_id: KA-TC-000004
+  unpublished_node_id: KA-N-000009
+  exact_title: 数学与统计
+  permitted_published_node_ids:
+  - KA-N-000030
+  - KA-N-000066
+  - KA-N-000117
+  rationale: “数学与统计”为通用技术或学科术语；已发布正文在知识结构、边界说明或相关条目中作为术语性引用使用，并非泄漏未发布正文。按 D-30 仅许可所列文档的精确出现位置。
+  evidence_or_context: KA-N-000030 第「3. Knowledge Structure（知识结构）」节：- **数学与统计（KA-N-000009）**：相似度度量、排序指标与置信区间。；KA-N-000066
+    第「3. Knowledge Structure（知识结构）」节：- 数学与统计（KA-N-000009）：期望、方差、采样估计。；KA-N-000117 第「3. Knowledge Structure（知识结构）」节：- 数学与统计（KA-N-000009）：分布、阈值、置信区间。
+  approved_status: Approved
+  created_at: '2026-12-17'
+  decision_reference: D-30
+- collision_id: KA-TC-000005
+  unpublished_node_id: KA-N-000010
+  exact_title: 优化
+  permitted_published_node_ids:
+  - KA-N-000026
+  - KA-N-000030
+  - KA-N-000050
+  - KA-N-000066
+  - KA-N-000076
+  - KA-N-000103
+  - KA-N-000129
+  rationale: “优化”为通用技术或学科术语；已发布正文在知识结构、边界说明或相关条目中作为术语性引用使用，并非泄漏未发布正文。按 D-30 仅许可所列文档的精确出现位置。
+  evidence_or_context: KA-N-000026 第「4. Core Knowledge（核心知识）」节：其中 `E[N]` 是期望轮次，`C_ctx(N)` 随 N 增长，这解释了为什么长循环的成本是**超线性**的：不仅轮次多，每轮还要重读更长的历史。压缩观察结果与裁剪历史因此不是；KA-N-000030
+    第「4. Core Knowledge（核心知识）」节：端到端只看答案对错，会把“检索没找到”和“找到了但没用对”混为一谈，导致优化方向错误。；KA-N-000050 第「2. Scope & Boundaries（知识范围与边界）」节：-
+    训练阶段：预训练对齐、指令微调、偏好优化。；KA-N-000066 第「1. Module Overview（模块概览）」节：本模块研究如何用强化学习优化大模型的行为，使其在完成任务、遵循约束与符合偏好方面表现更好。与监督微调不同，强化学习不要求为每个输入准备标准答案，而只需要一个能对输出打分的信号——可；KA-N-000076
+    第「2. Scope & Boundaries（知识范围与边界）」节：- 访存优化：合并访问、bank conflict、向量化加载。；KA-N-000103 第「2. Scope & Boundaries（知识范围与边界）」节：- 传统运动规划算法（RRT、轨迹优化）的完整实现。；KA-N-000129
+    第「1. Topic Overview」节：本主题把 CUDA 的两个基础抽象讲清楚：**线程如何被组织与调度**（执行模型），以及**数据存放在哪里、访问代价多大**（内存层次）。GPU 编程（KA-N-000076）中的
+  approved_status: Approved
+  created_at: '2026-12-17'
+  decision_reference: D-30
+- collision_id: KA-TC-000006
+  unpublished_node_id: KA-N-000013
+  exact_title: 深度学习基础
+  permitted_published_node_ids:
+  - KA-N-000050
+  - KA-N-000117
+  rationale: “深度学习基础”为通用技术或学科术语；已发布正文在知识结构、边界说明或相关条目中作为术语性引用使用，并非泄漏未发布正文。按 D-30 仅许可所列文档的精确出现位置。
+  evidence_or_context: KA-N-000050 第「3. Knowledge Structure（知识结构）」节：- 深度学习基础（KA-N-000013）：卷积、注意力、对比学习。；KA-N-000117 第「3. Knowledge
+    Structure（知识结构）」节：- 深度学习基础（KA-N-000013）：卷积网络、检测与分割的基本结构。
+  approved_status: Approved
+  created_at: '2026-12-17'
+  decision_reference: D-30
+- collision_id: KA-TC-000007
+  unpublished_node_id: KA-N-000015
+  exact_title: 软件工程
+  permitted_published_node_ids:
+  - KA-N-000026
+  rationale: “软件工程”为通用技术或学科术语；已发布正文在知识结构、边界说明或相关条目中作为术语性引用使用，并非泄漏未发布正文。按 D-30 仅许可所列文档的精确出现位置。
+  evidence_or_context: KA-N-000026 第「3. Knowledge Structure（知识结构）」节：需要先理解 LLM 的调用方式、上下文窗口限制与能力边界，否则无法判断哪些环节应由模型完成、哪些应由确定性代码完成。控制流设计还需要基本的软件工程能力：状态机、幂等、超时与重试。
+  approved_status: Approved
+  created_at: '2026-12-17'
+  decision_reference: D-30
+- collision_id: KA-TC-000008
+  unpublished_node_id: KA-N-000016
+  exact_title: 系统与计算
+  permitted_published_node_ids:
+  - KA-N-000076
+  - KA-N-000129
+  rationale: “系统与计算”为通用技术或学科术语；已发布正文在知识结构、边界说明或相关条目中作为术语性引用使用，并非泄漏未发布正文。按 D-30 仅许可所列文档的精确出现位置。
+  evidence_or_context: KA-N-000076 第「3. Knowledge Structure（知识结构）」节：- 系统与计算（KA-N-000016）：存储层次、缓存、并行执行的基本概念。；KA-N-000129 第「8.
+    Learning & Practice」节：前置：系统与计算（KA-N-000016）、并行计算（KA-N-000079）。
+  approved_status: Approved
+  created_at: '2026-12-17'
+  decision_reference: D-30
+- collision_id: KA-TC-000009
+  unpublished_node_id: KA-N-000020
+  exact_title: 数据库与数据系统
+  permitted_published_node_ids:
+  - KA-N-000030
+  - KA-N-000128
+  rationale: “数据库与数据系统”为通用技术或学科术语；已发布正文在知识结构、边界说明或相关条目中作为术语性引用使用，并非泄漏未发布正文。按 D-30 仅许可所列文档的精确出现位置。
+  evidence_or_context: KA-N-000030 第「3. Knowledge Structure（知识结构）」节：- **数据库与数据系统（KA-N-000020）**：知识库的存储、一致性与增量更新沿用数据库工程经验。；KA-N-000128
+    第「9. Related Topics」节：- 相关：上下文工程（KA-N-000031）、数据库与数据系统（KA-N-000020）。
+  approved_status: Approved
+  created_at: '2026-12-17'
+  decision_reference: D-30
+- collision_id: KA-TC-000010
+  unpublished_node_id: KA-N-000099
+  exact_title: 运动规划
+  permitted_published_node_ids:
+  - KA-N-000103
+  rationale: “运动规划”为通用技术或学科术语；已发布正文在知识结构、边界说明或相关条目中作为术语性引用使用，并非泄漏未发布正文。按 D-30 仅许可所列文档的精确出现位置。
+  evidence_or_context: KA-N-000103 第「2. Scope & Boundaries（知识范围与边界）」节：- 传统运动规划算法（RRT、轨迹优化）的完整实现。
+  approved_status: Approved
+  created_at: '2026-12-17'
+  decision_reference: D-30
+- collision_id: KA-TC-000011
+  unpublished_node_id: KA-N-000100
+  exact_title: 机器人控制
+  permitted_published_node_ids:
+  - KA-N-000050
+  rationale: “机器人控制”为通用技术或学科术语；已发布正文在知识结构、边界说明或相关条目中作为术语性引用使用，并非泄漏未发布正文。按 D-30 仅许可所列文档的精确出现位置。
+  evidence_or_context: KA-N-000050 第「2. Scope & Boundaries（知识范围与边界）」节：- 视觉-语言-动作模型与机器人控制。
+  approved_status: Approved
+  created_at: '2026-12-17'
+  decision_reference: D-30
+- collision_id: KA-TC-000012
+  unpublished_node_id: KA-N-000101
+  exact_title: 操作与灵巧交互
+  permitted_published_node_ids:
+  - KA-N-000103
+  rationale: “操作与灵巧交互”为通用技术或学科术语；已发布正文在知识结构、边界说明或相关条目中作为术语性引用使用，并非泄漏未发布正文。按 D-30 仅许可所列文档的精确出现位置。
+  evidence_or_context: KA-N-000103 第「2. Scope & Boundaries（知识范围与边界）」节：与操作与灵巧交互（KA-N-000101）的分界：后者关注操作任务本身的技能分解与接触力学，本模块关注“如何用一个模型把感知与指令映射为动作”。
+  approved_status: Approved
+  created_at: '2026-12-17'
+  decision_reference: D-30
+- collision_id: KA-TC-000013
+  unpublished_node_id: KA-N-000102
+  exact_title: 具身智能
+  permitted_published_node_ids:
+  - KA-N-000050
+  - KA-N-000103
+  rationale: “具身智能”为通用技术或学科术语；已发布正文在知识结构、边界说明或相关条目中作为术语性引用使用，并非泄漏未发布正文。按 D-30 仅许可所列文档的精确出现位置。
+  evidence_or_context: KA-N-000050 第「1. Module Overview（模块概览）」节：大量真实信息以图像形式存在：截图、扫描件、票据、仪表盘、工业检测图。VLM 让“读图”变成一次模型调用，而不需要为每类视觉任务单独训练专用模型。它也常作为具身智能（KA-N-000；KA-N-000103
+    第「3. Knowledge Structure（知识结构）」节：- **具身智能（KA-N-000102）**：VLA 是其中一种系统形态。
+  approved_status: Approved
+  created_at: '2026-12-17'
+  decision_reference: D-30
+- collision_id: KA-TC-000014
+  unpublished_node_id: KA-N-000104
+  exact_title: 机器人基础模型
+  permitted_published_node_ids:
+  - KA-N-000103
+  rationale: “机器人基础模型”为通用技术或学科术语；已发布正文在知识结构、边界说明或相关条目中作为术语性引用使用，并非泄漏未发布正文。按 D-30 仅许可所列文档的精确出现位置。
+  evidence_or_context: KA-N-000103 第「1. Module Overview（模块概览）」节：VLA 让机器人能执行未显式编程的指令（“把红色积木放到碗的左边”），并把互联网规模的视觉语言知识迁移到操作任务。它被视为通用机器人基础模型（KA-N-000104）的主要技术路线
+  approved_status: Approved
+  created_at: '2026-12-17'
+  decision_reference: D-30
+- collision_id: KA-TC-000015
+  unpublished_node_id: KA-N-000105
+  exact_title: 机器人学习
+  permitted_published_node_ids:
+  - KA-N-000103
+  rationale: “机器人学习”为通用技术或学科术语；已发布正文在知识结构、边界说明或相关条目中作为术语性引用使用，并非泄漏未发布正文。按 D-30 仅许可所列文档的精确出现位置。
+  evidence_or_context: KA-N-000103 第「2. Scope & Boundaries（知识范围与边界）」节：与机器人学习（KA-N-000105）的分界：机器人学习覆盖模仿学习、强化学习等方法论，VLA 是其中一种以大规模预训练为基础的实现路线。
+  approved_status: Approved
+  created_at: '2026-12-17'
+  decision_reference: D-30
+- collision_id: KA-TC-000016
+  unpublished_node_id: KA-N-000107
+  exact_title: 仿真与 Sim-to-Real
+  permitted_published_node_ids:
+  - KA-N-000103
+  rationale: “仿真与 Sim-to-Real”为通用技术或学科术语；已发布正文在知识结构、边界说明或相关条目中作为术语性引用使用，并非泄漏未发布正文。按 D-30 仅许可所列文档的精确出现位置。
+  evidence_or_context: KA-N-000103 第「3. Knowledge Structure（知识结构）」节：- **仿真与 Sim-to-Real（KA-N-000107）**：训练数据的主要来源与差距来源。
+  approved_status: Approved
+  created_at: '2026-12-17'
+  decision_reference: D-30
+- collision_id: KA-TC-000017
+  unpublished_node_id: KA-N-000116
+  exact_title: 工业数据与时序 AI
+  permitted_published_node_ids:
+  - KA-N-000117
+  rationale: “工业数据与时序 AI”为通用技术或学科术语；已发布正文在知识结构、边界说明或相关条目中作为术语性引用使用，并非泄漏未发布正文。按 D-30 仅许可所列文档的精确出现位置。
+  evidence_or_context: KA-N-000117 第「3. Knowledge Structure（知识结构）」节：- **工业数据与时序 AI（KA-N-000116）**：缺陷与工艺参数的相关分析。
+  approved_status: Approved
+  created_at: '2026-12-17'
+  decision_reference: D-30
+- collision_id: KA-TC-000018
+  unpublished_node_id: KA-N-000119
+  exact_title: 工业异常检测
+  permitted_published_node_ids:
+  - KA-N-000117
+  rationale: “工业异常检测”为通用技术或学科术语；已发布正文在知识结构、边界说明或相关条目中作为术语性引用使用，并非泄漏未发布正文。按 D-30 仅许可所列文档的精确出现位置。
+  evidence_or_context: KA-N-000117 第「2. Scope & Boundaries（知识范围与边界）」节：与工业异常检测（KA-N-000119）的分界：后者专门讨论无监督异常检测的方法与评测，本模块从系统角度覆盖全部场景并给出路线选择依据。
+  approved_status: Approved
+  created_at: '2026-12-17'
+  decision_reference: D-30
+- collision_id: KA-TC-000019
+  unpublished_node_id: KA-N-000124
+  exact_title: 工业边缘 AI
+  permitted_published_node_ids:
+  - KA-N-000117
+  rationale: “工业边缘 AI”为通用技术或学科术语；已发布正文在知识结构、边界说明或相关条目中作为术语性引用使用，并非泄漏未发布正文。按 D-30 仅许可所列文档的精确出现位置。
+  evidence_or_context: KA-N-000117 第「2. Scope & Boundaries（知识范围与边界）」节：与工业边缘 AI（KA-N-000124）的分界：本模块关注“怎么看、怎么判”，边缘模块关注部署形态、算力与运维。
+  approved_status: Approved
+  created_at: '2026-12-17'
+  decision_reference: D-30
+- collision_id: KA-TC-000020
+  unpublished_node_id: KA-N-000125
+  exact_title: 工业 AI 集成
+  permitted_published_node_ids:
+  - KA-N-000117
+  rationale: “工业 AI 集成”为通用技术或学科术语；已发布正文在知识结构、边界说明或相关条目中作为术语性引用使用，并非泄漏未发布正文。按 D-30 仅许可所列文档的精确出现位置。
+  evidence_or_context: KA-N-000117 第「9. Related Knowledge（相关知识）」节：- 应用：工业边缘 AI（KA-N-000124）、工业 AI 集成（KA-N-000125）、工业 AI 评测（KA-N-000126）。
+  approved_status: Approved
+  created_at: '2026-12-17'
+  decision_reference: D-30

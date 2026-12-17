@@ -1,0 +1,21 @@
+{
+  "record_version": "1.0",
+  "version": "v0.1.0-20261215",
+  "atlas_version": "0.1.0",
+  "release_type": "preview",
+  "status": "candidate",
+  "identity": "Step 3.5.5 Phase B production pilot build; not a published release",
+  "manifest_version": "2.0",
+  "build_id": "production-0.1.0-20261215T135900Z",
+  "build_date": "2026-12-15T13:59:00Z",
+  "git_commit": "f38dda25115dc0f8c1f9f7bf51813bf3762383c7",
+  "archived_at": "2026-12-15T14:29:44Z",
+  "artifact": {
+    "filename": "AI-Engineering-Knowledge-Atlas.html",
+    "bytes": 349251,
+    "sha256": "16fe1849db487999bab69684a304d57be2888811d328a6ac95348a74b8953c78",
+    "origin": "built"
+  },
+  "manifest_sha256": "4a25ca4518074dafcc8f54f7b9bc2bee21df90b4aa5b2538d78b56316dc7bd57",
+  "note": "First archived candidate; HTML bytes are the same as the Phase B artifact hash recorded in reports/step-3.5.5-phase-b-remediation.md"
+}

@@ -1,0 +1,12 @@
+# 构建与校验依赖
+# Python 3.11+；在 Python 3.13.16 上实际验证通过。
+
+PyYAML==6.0.2
+jsonschema==4.23.0
+pytest==8.3.4
+markdown-it-py==3.0.0
+Jinja2==3.1.4
+
+# Step 3.5.4 已锁定上述渲染依赖；构建与 V6 校验的实际结果见
+# reports/step-3.5.4-build-pipeline.md。
+# 加密打包（ZIP / 7z）尚未实现，密码分发策略未决策，见 build/README.md。

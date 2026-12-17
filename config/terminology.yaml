@@ -1,0 +1,126 @@
+# AI Engineering Knowledge Atlas - Terminology Registry
+# Authority: preferred bilingual terminology for content and registry names.
+# keep_english=true means the industry term is retained in Chinese text instead of a coined translation.
+
+schema_version: "1.0"
+items:
+  - term_id: "TERM-001"
+    zh: "智能体"
+    en: "Agent"
+    keep_english: true
+    note: "中文可用“智能体”，正文中首次出现时给出英文。"
+  - term_id: "TERM-002"
+    zh: "提示词"
+    en: "Prompt"
+    keep_english: true
+    note: "正式写作优先使用 Prompt，避免“提示语”“提示指令”混用。"
+  - term_id: "TERM-003"
+    zh: "检索增强生成"
+    en: "Retrieval-Augmented Generation (RAG)"
+    keep_english: true
+    note: "首次出现写全称，其后统一使用 RAG。"
+  - term_id: "TERM-004"
+    zh: "微调"
+    en: "Fine-tuning"
+    keep_english: false
+    note: ""
+  - term_id: "TERM-005"
+    zh: "推理"
+    en: "Inference"
+    keep_english: false
+    note: "与“reasoning（推理能力）”语义不同，需按上下文区分。"
+  - term_id: "TERM-006"
+    zh: "上下文窗口"
+    en: "Context Window"
+    keep_english: false
+    note: ""
+  - term_id: "TERM-007"
+    zh: "词元"
+    en: "Token"
+    keep_english: true
+    note: "计量与计费语境保留 Token。"
+  - term_id: "TERM-008"
+    zh: "向量嵌入"
+    en: "Embedding"
+    keep_english: true
+    note: "首次出现可写“向量嵌入（Embedding）”。"
+  - term_id: "TERM-009"
+    zh: "推理服务"
+    en: "Inference Serving"
+    keep_english: false
+    note: ""
+  - term_id: "TERM-010"
+    zh: "算子"
+    en: "Kernel"
+    keep_english: false
+    note: "系统与 GPU 语境中使用“算子”。"
+  - term_id: "TERM-011"
+    zh: "编译器"
+    en: "Compiler"
+    keep_english: false
+    note: ""
+  - term_id: "TERM-012"
+    zh: "编排"
+    en: "Orchestration"
+    keep_english: false
+    note: ""
+  - term_id: "TERM-013"
+    zh: "世界模型"
+    en: "World Model"
+    keep_english: false
+    note: ""
+  - term_id: "TERM-014"
+    zh: "视觉语言动作模型"
+    en: "Vision-Language-Action Model (VLA)"
+    keep_english: true
+    note: "首次出现写全称，其后使用 VLA。"
+  - term_id: "TERM-015"
+    zh: "视觉语言模型"
+    en: "Vision-Language Model (VLM)"
+    keep_english: true
+    note: ""
+  - term_id: "TERM-016"
+    zh: "具身智能"
+    en: "Embodied AI"
+    keep_english: false
+    note: ""
+  - term_id: "TERM-017"
+    zh: "数据并行"
+    en: "Data Parallelism"
+    keep_english: false
+    note: ""
+  - term_id: "TERM-018"
+    zh: "张量并行"
+    en: "Tensor Parallelism"
+    keep_english: false
+    note: ""
+  - term_id: "TERM-019"
+    zh: "知识节点"
+    en: "Knowledge Node"
+    keep_english: false
+    note: "指 Registry 中的结构对象。"
+  - term_id: "TERM-020"
+    zh: "知识资源"
+    en: "Knowledge Resource"
+    keep_english: false
+    note: ""
+  - term_id: "TERM-021"
+    zh: "主维护归属"
+    en: "Single Primary Ownership"
+    keep_english: false
+    note: "治理原则，不指人。"
+  - term_id: "TERM-022"
+    zh: "证据等级"
+    en: "Evidence Level"
+    keep_english: false
+    note: "E1–E4。"
+  - term_id: "TERM-023"
+    zh: "质量等级"
+    en: "Quality Level"
+    keep_english: false
+    note: "A/B/C，编辑推荐价值。"
+  - term_id: "TERM-024"
+    zh: "覆盖程度"
+    en: "Coverage"
+    keep_english: false
+    note: "Full / Partial / Introductory。"

@@ -1,0 +1,29 @@
+# Production build profile
+# Only accepted or published content may enter a release. Drafts must not leak.
+
+profile: "production"
+description: "正式发布构建，仅包含通过验收的内容。"
+
+content:
+  include_statuses:
+    - "Accepted"
+    - "Published"
+    - "Needs Review"
+  exclude_statuses:
+    - "Draft"
+    - "In Review"
+    - "Superseded"
+  require_accepted_for_publish: true
+
+output:
+  html: "dist/AI-Engineering-Knowledge-Atlas.html"
+  embed_search_index: true
+  minify: true
+  release_manifest: true
+  # D-16 (Accepted 2026-12-15), reaffirmed by D-24 (Accepted): encrypted
+  # archive remains deferred with no step target; D-23 sets an unencrypted ZIP
+  # as the default distribution package. No password or encryption implementation
+  # exists in this repository; a plain ZIP must never be described as
+  # encrypted. Keep this flag false until a separate decision enables it.
+  encrypted_archive: false
+  encrypted_archive_status: "deferred"

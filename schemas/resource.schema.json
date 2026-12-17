@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/ai-engineering-knowledge-atlas/schemas/resource.schema.json",
+  "title": "Knowledge Resource",
+  "description": "Metadata of an external or internal knowledge resource. Node associations are stored in the Resource Link Registry, never here.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "resource_id",
+    "title",
+    "resource_type",
+    "summary",
+    "url",
+    "authors",
+    "publisher",
+    "published_at",
+    "updated_at",
+    "language",
+    "evidence_level",
+    "quality_level",
+    "status",
+    "created_at",
+    "updated_record_at",
+    "last_verified_at"
+  ],
+  "properties": {
+    "resource_id": {
+      "type": "string",
+      "pattern": "^KA-R-[0-9]{6}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "resource_type": {
+      "type": "string",
+      "enum": [
+        "Article",
+        "Research Paper",
+        "Technical Report",
+        "Tutorial",
+        "Course",
+        "Project",
+        "Tool",
+        "Documentation",
+        "Benchmark",
+        "News & Trend",
+        "Dataset",
+        "Repository",
+        "Book"
+      ]
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "url": {
+      "type": ["string", "null"]
+    },
+    "authors": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "publisher": {
+      "type": ["string", "null"]
+    },
+    "published_at": {
+      "type": ["string", "null"],
+      "format": "date"
+    },
+    "updated_at": {
+      "type": ["string", "null"],
+      "format": "date"
+    },
+    "language": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "evidence_level": {
+      "type": "string",
+      "enum": ["E1", "E2", "E3", "E4"]
+    },
+    "quality_level": {
+      "type": ["string", "null"],
+      "enum": ["A", "B", "C", null]
+    },
+    "status": {
+      "type": "string",
+      "enum": ["Active", "Archived", "Superseded"]
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_record_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "last_verified_at": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    }
+  }
+}

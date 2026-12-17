@@ -1,0 +1,20 @@
+# Resource 记录模板
+# 复制到 registry/resources.yaml 的 items 列表末尾，替换占位值。
+# 规则：一个资源一条记录；节点关联写入 registry/resource_links.yaml，不写在这里。
+
+- resource_id: "KA-R-XXXXXX"
+  title: ""
+  resource_type: "Documentation"   # Article | Research Paper | Technical Report | Tutorial | Course | Project | Tool | Documentation | Benchmark | News & Trend | Dataset | Repository | Book
+  summary: ""
+  url: "https://"                  # 内部资源可为 null 或内部定位
+  authors: []
+  publisher: null
+  published_at: null               # YYYY-MM-DD 或 null
+  updated_at: null                 # YYYY-MM-DD 或 null
+  language: ["en"]                 # 如 ["zh-CN"] 或 ["en"]
+  evidence_level: "E1"             # E1 | E2 | E3 | E4
+  quality_level: null              # A | B | C | null
+  status: "Active"                 # Active | Archived | Superseded
+  created_at: "YYYY-MM-DDT00:00:00Z"
+  updated_record_at: "YYYY-MM-DDT00:00:00Z"
+  last_verified_at: null

@@ -1,0 +1,141 @@
+{
+  "verification_version": "1.0",
+  "date": "2026-12-17",
+  "artifact": {
+    "path": "dist/AI-Engineering-Knowledge-Atlas.html",
+    "bytes": 3127846,
+    "sha256": "b9d62c0664992b65823c527e936f8e021ea56c9f45356c9ba0f8beaab9630334"
+  },
+  "platforms": [
+    {
+      "platform": "Chrome Desktop",
+      "environment": "Windows, Chromium via Chrome DevTools MCP and Playwright MCP (file:// URL and local HTTP server)",
+      "status": "verified",
+      "scope": [
+        "open_page",
+        "toc_navigation",
+        "sidebar_active_state",
+        "table_rendering",
+        "mermaid_rendering",
+        "anchors",
+        "console",
+        "offline"
+      ],
+      "evidence": {
+        "articles": 121,
+        "content_status_values": [
+          "Published"
+        ],
+        "article_badges": 121,
+        "badge_text_sample": "Published | 00.01 | 内容版本 1.0.1",
+        "tables": 319,
+        "code_blocks": 121,
+        "mermaid_figures": 41,
+        "mermaid_wide_figures": 13,
+        "unrendered_mermaid_blocks": 0,
+        "mermaid_figures_missing_svg": 0,
+        "mermaid_scroll_hints": 13,
+        "external_urls": 0,
+        "toc_samples": [
+          {
+            "article": "KA-N-000009",
+            "target": "#sec-KA-N-000009-1",
+            "heading": "1.1 What Is This Module?",
+            "owner": "KA-N-000009",
+            "visible": true,
+            "top": 16
+          },
+          {
+            "article": "KA-N-000054",
+            "target": "#sec-KA-N-000054-2",
+            "heading": "1.1 What Is This Module?",
+            "owner": "KA-N-000054",
+            "visible": true,
+            "top": 16,
+            "active_nav": "#KA-N-000054",
+            "article_tables": 3
+          },
+          {
+            "article": "KA-N-000059",
+            "target": "#sec-KA-N-000059-15",
+            "heading": "4.2 关键机制与工程权衡",
+            "owner": "KA-N-000059",
+            "visible": true,
+            "top": 16,
+            "raw_pipe_paragraphs": 0,
+            "table_headers": [
+              [
+                "机制 / 选择",
+                "作用",
+                "代价与失效条件"
+              ],
+              [
+                "评估维度",
+                "指标 / 方法",
+                "注意点"
+              ],
+              [
+                "Resource ID",
+                "来源",
+                "类型 / 等级",
+                "支撑内容"
+              ]
+            ]
+          }
+        ],
+        "anchor_check": {
+          "duplicate_ids": 0,
+          "toc_targets_outside_article": 0,
+          "unrendered_table_paragraphs": 0,
+          "unrendered_mermaid_blocks": 0,
+          "mermaid_figures_without_svg": 0
+        },
+        "console_messages": 0,
+        "console_note": "Step 3.6.11 file:// verification produced 0 console messages; no script errors.",
+        "network_requests": 1,
+        "network_note": "Only the file:// document request; no external CSS, JavaScript, fonts, images or CDN requests.",
+        "offline_note": "Verified by opening the artifact directly with file://; all CSS, JavaScript, search index and 41 Mermaid SVGs are inline and no external network resources are required."
+      },
+      "limitations": []
+    },
+    {
+      "platform": "Edge Desktop",
+      "environment": "n/a",
+      "status": "not_evaluated",
+      "scope": [],
+      "evidence": {},
+      "limitations": [
+        "Not re-verified against the Step 3.6.11 artifact; Chrome is the interaction baseline for this revision."
+      ]
+    },
+    {
+      "platform": "Firefox Desktop",
+      "environment": "n/a",
+      "status": "not_evaluated",
+      "scope": [],
+      "evidence": {},
+      "limitations": [
+        "Firefox is not installed on this machine; compatibility must not be inferred"
+      ]
+    },
+    {
+      "platform": "Safari macOS",
+      "environment": "n/a",
+      "status": "not_evaluated",
+      "scope": [],
+      "evidence": {},
+      "limitations": [
+        "requires a macOS host; compatibility must not be inferred"
+      ]
+    }
+  ],
+  "notes": [
+    "Re-verified on 2026-12-17 against the Step 3.6.11 artifact (build_date 2026-12-17T00:00:00Z, sha256 b9d62c0664992b65823c527e936f8e021ea56c9f45356c9ba0f8beaab9630334).",
+    "Chrome is the only platform exercised for interactive behaviour (search, anchors, TOC navigation, tables, Mermaid rendering, console).",
+    "All 41 Mermaid flowchart fences are rendered as 41 static inline SVG figures (18 existing plus 23 converted from plaintext/box-drawing diagrams across 22 published content files); 13 wide figures scroll horizontally inside their figure container with a visible scroll hint; 0 raw language-mermaid blocks and 0 non-Mermaid ASCII-art diagram code blocks remain.",
+    "Browser DOM metrics: 121 articles, 41 figures / 41 SVGs, 319 tables, 121 <pre> blocks, 0 duplicate ids, 13 scroll hints, min/max label font size 13 CSS px, max SVG viewport 1251 x 922.",
+    "Mermaid geometry was checked programmatically across all 41 diagrams for node/label overlap and edges crossing non-endpoint nodes (problems=0); canvas text-width checks found 0 horizontal overflows across 262 node labels and 56 edge labels. Headless Chrome screenshots of isolated rendered figures for KA-N-000028/031/043/076/127 were visually inspected and show nodes, labels, arrows and loops rendered without truncation.",
+    "The artifact remains a single self-contained HTML file with inline CSS, JavaScript and search index.",
+    "Effects and behaviours are recorded per platform; no platform is claimed compatible without evidence."
+  ]
+}

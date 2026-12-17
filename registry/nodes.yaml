@@ -1,0 +1,3396 @@
+# AI Engineering Knowledge Atlas - Knowledge Node Registry
+# Authority: taxonomy identity and hierarchy for Domain / Track / Module / Topic / Subtopic.
+# Identity rule: canonical_id is permanent; display_code is positional and may change.
+# Hierarchy rule: parent_id is the only authoritative parent field; domain_id / track_id are derived.
+# Content rule: content version, status and review metadata live in Markdown frontmatter, not here.
+# Initial registry: KA-N-000001..KA-N-000126 (1 Domain, 7 Tracks, 118 Modules).
+
+schema_version: '1.0'
+items:
+- canonical_id: KA-N-000001
+  display_code: ROOT
+  node_type: Domain
+  name_zh: AI 工程知识地图
+  name_en: AI Engineering Knowledge Atlas
+  aliases: []
+  parent_id: null
+  definition: 面向 AI 技术产业的长期知识索引根节点，统一组织 AI 应用、算法与 Infra、具身智能与工业 AI 的知识结构。
+  scope:
+  - AI 应用开发
+  - 算法与 Infra
+  - 具身智能与工业 AI
+  exclusions:
+  - 具体课程学习路径
+  - 岗位能力认证体系
+  objectives: []
+  keywords:
+  - AI Engineering
+  - Knowledge Atlas
+  tags: []
+  depth_level: null
+  priority: null
+  maturity: null
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000002
+  display_code: '00'
+  node_type: Track
+  name_zh: 跨领域共同技术底座
+  name_en: Cross-domain Foundations
+  aliases: []
+  parent_id: KA-N-000001
+  definition: 为全部 AI 技术方向提供数学、编程、系统、数据、工程与研究方法等共同基础；控制理论、信号处理等按具体方向按需深入。
+  scope:
+  - 跨领域共同技术底座
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: null
+  priority: null
+  maturity: null
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000003
+  display_code: '01.1'
+  node_type: Track
+  name_zh: AI 应用与 Agent 系统工程
+  name_en: AI Applications & Agent Systems Engineering
+  aliases: []
+  parent_id: KA-N-000001
+  definition: 研究 AI 应用与 Agent 系统的构建、封装、编排、评测与交付，覆盖从模型调用到可运行产品的工程链路。
+  scope:
+  - AI 应用与 Agent 系统工程
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: null
+  priority: null
+  maturity: null
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000004
+  display_code: '01.2'
+  node_type: Track
+  name_zh: 多模态与生成式模型
+  name_en: Multimodal AI & Generative Models
+  aliases: []
+  parent_id: KA-N-000001
+  definition: 研究文本、图像、视频、音频与 3D 等模态的生成与理解模型，以及实时交互和生成模型部署。
+  scope:
+  - 多模态与生成式模型
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: null
+  priority: null
+  maturity: null
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000005
+  display_code: '02.1'
+  node_type: Track
+  name_zh: 大模型算法与后训练
+  name_en: LLM Algorithms & Post-training
+  aliases: []
+  parent_id: KA-N-000001
+  definition: 研究大模型架构、预训练、后训练、推理能力、评测与模型内部机制分析。
+  scope:
+  - 大模型算法与后训练
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: null
+  priority: null
+  maturity: null
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000006
+  display_code: '02.2'
+  node_type: Track
+  name_zh: AI 训练与推理系统 / Infra
+  name_en: AI Training & Inference Infrastructure
+  aliases: []
+  parent_id: KA-N-000001
+  definition: 研究支撑 AI 训练与推理的硬件、编程模型、并行与分布式系统、推理服务和平台工程，不限于 LLM 工作负载。
+  scope:
+  - AI 训练与推理系统 / Infra
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: null
+  priority: null
+  maturity: null
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000007
+  display_code: '03.1'
+  node_type: Track
+  name_zh: 具身智能、机器人与自动驾驶
+  name_en: Embodied AI, Robotics & Autonomous Driving
+  aliases: []
+  parent_id: KA-N-000001
+  definition: 研究 AI 与物理世界交互所需的感知、定位、规划、控制、学习与系统集成，并覆盖自动驾驶独有技术栈。
+  scope:
+  - 具身智能、机器人与自动驾驶
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: null
+  priority: null
+  maturity: null
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000008
+  display_code: '03.2'
+  node_type: Track
+  name_zh: 工业 AI 应用
+  name_en: Industrial AI Applications
+  aliases: []
+  parent_id: KA-N-000001
+  definition: 以 AI 技术及其工业应用为中心，覆盖工业视觉、时序分析、异常检测、预测性维护与边缘部署，不建设完整工业自动化体系。
+  scope:
+  - 工业 AI 应用
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: null
+  priority: null
+  maturity: null
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000009
+  display_code: '00.01'
+  node_type: Module
+  name_zh: 数学与统计
+  name_en: Mathematics & Statistics
+  aliases: []
+  parent_id: KA-N-000002
+  definition: 提供线性代数、微积分、概率论与统计学基础，支撑模型推导、估计与评估。
+  scope:
+  - 线性代数
+  - 微积分
+  - 概率论
+  - 统计学
+  - 参数估计
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000010
+  display_code: '00.02'
+  node_type: Module
+  name_zh: 优化
+  name_en: Optimization
+  aliases: []
+  parent_id: KA-N-000002
+  definition: 研究凸优化、数值优化与梯度方法，为训练与参数求解提供算法基础。
+  scope:
+  - 凸优化
+  - 数值优化
+  - 梯度方法
+  - 约束优化
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000011
+  display_code: '00.03'
+  node_type: Module
+  name_zh: 编程与计算机科学
+  name_en: Programming & Computer Science
+  aliases: []
+  parent_id: KA-N-000002
+  definition: 覆盖主流编程语言、数据结构与算法，建立实现 AI 系统所需的计算基础。
+  scope:
+  - Python
+  - C/C++
+  - 数据结构
+  - 算法
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000012
+  display_code: '00.04'
+  node_type: Module
+  name_zh: 机器学习基础
+  name_en: Machine Learning Fundamentals
+  aliases: []
+  parent_id: KA-N-000002
+  definition: 介绍监督与无监督学习、泛化、特征工程与评估方法，不展开具体基础模型。
+  scope:
+  - 监督学习
+  - 无监督学习
+  - 模型泛化
+  - 特征工程
+  - 评估方法
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000013
+  display_code: '00.05'
+  node_type: Module
+  name_zh: 深度学习基础
+  name_en: Deep Learning Fundamentals
+  aliases: []
+  parent_id: KA-N-000002
+  definition: 讲解神经网络、反向传播、优化器与正则化，构成理解后续模型技术的前提。
+  scope:
+  - 神经网络
+  - 反向传播
+  - 优化器
+  - 正则化
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000014
+  display_code: '00.06'
+  node_type: Module
+  name_zh: 数据工程基础
+  name_en: Data Engineering Fundamentals
+  aliases: []
+  parent_id: KA-N-000002
+  definition: 覆盖数据采集、清洗、管道、质量与校验，为训练和应用提供可靠数据基础。
+  scope:
+  - 数据采集
+  - 数据清洗
+  - 数据管道
+  - 数据质量
+  - 数据校验
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000015
+  display_code: '00.07'
+  node_type: Module
+  name_zh: 软件工程
+  name_en: Software Engineering
+  aliases: []
+  parent_id: KA-N-000002
+  definition: 涵盖版本控制、测试、设计模式、CI/CD 与代码质量，支撑可维护的工程实践。
+  scope:
+  - Git
+  - 测试
+  - 设计模式
+  - CI/CD
+  - 代码质量
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000016
+  display_code: '00.08'
+  node_type: Module
+  name_zh: 系统与计算
+  name_en: Systems & Computing
+  aliases: []
+  parent_id: KA-N-000002
+  definition: 研究操作系统、体系结构、并发、内存与存储，解释程序在计算机系统上的执行方式。
+  scope:
+  - 操作系统
+  - 计算机体系结构
+  - 并发
+  - 内存与存储
+  - 并行计算
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000017
+  display_code: '00.09'
+  node_type: Module
+  name_zh: 研究与技术实践
+  name_en: Research & Technical Practice
+  aliases: []
+  parent_id: KA-N-000002
+  definition: 训练论文阅读、实验设计、Benchmark 构建与技术写作，形成可复现的研究实践能力。
+  scope:
+  - 论文阅读
+  - 实验设计
+  - Benchmark
+  - 技术写作
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000018
+  display_code: '00.10'
+  node_type: Module
+  name_zh: 信号处理
+  name_en: Signal Processing
+  aliases: []
+  parent_id: KA-N-000002
+  definition: 提供数字信号处理、频域分析、滤波与特征提取基础，服务语音、视觉与传感器场景。
+  scope:
+  - 数字信号处理
+  - 频域分析
+  - 滤波
+  - 特征提取
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000019
+  display_code: '00.11'
+  node_type: Module
+  name_zh: 控制理论与动态系统
+  name_en: Control Theory & Dynamical Systems
+  aliases: []
+  parent_id: KA-N-000002
+  definition: 介绍动态系统、状态空间、反馈控制与系统辨识，为机器人、自动驾驶与工业控制提供基础。
+  scope:
+  - 动态系统
+  - 状态空间
+  - 反馈控制
+  - 系统辨识
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000020
+  display_code: '00.12'
+  node_type: Module
+  name_zh: 数据库与数据系统
+  name_en: Databases & Data Systems
+  aliases: []
+  parent_id: KA-N-000002
+  definition: 覆盖关系型数据库、NoSQL、数据建模与查询，支撑应用数据管理与检索设计。
+  scope:
+  - 关系型数据库
+  - NoSQL
+  - 数据建模
+  - 查询优化
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000021
+  display_code: '00.13'
+  node_type: Module
+  name_zh: 计算机网络与云计算
+  name_en: Computer Networks & Cloud Computing
+  aliases: []
+  parent_id: KA-N-000002
+  definition: 讲解网络协议、分布式通信与云基础设施，支撑服务部署和系统集成。
+  scope:
+  - 网络协议
+  - 分布式通信
+  - 云计算
+  - 网络服务
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000022
+  display_code: '00.14'
+  node_type: Module
+  name_zh: 网络安全与隐私
+  name_en: Cybersecurity & Privacy
+  aliases: []
+  parent_id: KA-N-000002
+  definition: 覆盖身份认证、授权、数据安全与隐私保护，为 AI 系统提供安全基础。
+  scope:
+  - 身份认证
+  - 授权
+  - 数据安全
+  - 隐私保护
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000023
+  display_code: '00.15'
+  node_type: Module
+  name_zh: 数值计算
+  name_en: Numerical Computing
+  aliases: []
+  parent_id: KA-N-000002
+  definition: 研究数值方法、浮点精度与数值稳定性，解释计算误差对模型与系统的影响。
+  scope:
+  - 数值方法
+  - 浮点精度
+  - 数值稳定性
+  - 误差分析
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000024
+  display_code: 01.1.01
+  node_type: Module
+  name_zh: LLM 基础与应用
+  name_en: LLM Fundamentals & Application
+  aliases: []
+  parent_id: KA-N-000003
+  definition: 从应用视角解释 LLM 的接口调用、Token、上下文窗口与能力边界。
+  scope:
+  - LLM API
+  - Token
+  - 上下文窗口
+  - 模型调用
+  - 能力边界
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P0
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000025
+  display_code: 01.1.02
+  node_type: Module
+  name_zh: 提示工程
+  name_en: Prompt Engineering
+  aliases: []
+  parent_id: KA-N-000003
+  definition: 研究提示设计、指令遵循与结构化输出，使模型稳定完成目标任务。
+  scope:
+  - 提示设计
+  - 指令遵循
+  - 结构化输出
+  - 提示复用
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P0
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000026
+  display_code: 01.1.03
+  node_type: Module
+  name_zh: Agent 架构
+  name_en: Agent Architecture
+  aliases: []
+  parent_id: KA-N-000003
+  definition: 研究 Agent 的组件构成、职责划分、Planning、Reasoning 与控制流，以及架构权衡。
+  scope:
+  - 架构模式
+  - 组件职责
+  - Planning
+  - Reasoning
+  - 控制流
+  - 架构权衡
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P0
+  maturity: Emerging
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000027
+  display_code: 01.1.04
+  node_type: Module
+  name_zh: 工具使用与函数调用
+  name_en: Tool Use & Function Calling
+  aliases: []
+  parent_id: KA-N-000003
+  definition: 研究模型如何选择与调用工具、校验参数并回填结果，完成与外部系统的能力集成。
+  scope:
+  - 工具选择
+  - Function Calling
+  - 参数校验
+  - 结果回填
+  - 系统集成
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P0
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000028
+  display_code: 01.1.05
+  node_type: Module
+  name_zh: Agent 工作流与编排
+  name_en: Agent Workflow & Orchestration
+  aliases: []
+  parent_id: KA-N-000003
+  definition: 研究工作流编排、任务拆解、执行控制与状态管理，组织多步骤任务的执行。
+  scope:
+  - 工作流编排
+  - 任务拆解
+  - 执行控制
+  - 状态管理
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P0
+  maturity: Emerging
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000029
+  display_code: 01.1.06
+  node_type: Module
+  name_zh: 多 Agent 系统
+  name_en: Multi-Agent Systems
+  aliases: []
+  parent_id: KA-N-000003
+  definition: 研究多 Agent 的协作模式、通信机制、任务分配与冲突协调。
+  scope:
+  - 协作模式
+  - 通信机制
+  - 任务分配
+  - 冲突协调
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P1
+  maturity: Emerging
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000030
+  display_code: 01.1.07
+  node_type: Module
+  name_zh: RAG 与知识系统
+  name_en: RAG & Knowledge Systems
+  aliases: []
+  parent_id: KA-N-000003
+  definition: 研究将外部知识与数据源接入 LLM 应用的完整检索增强流程与知识库管理。
+  scope:
+  - 文档接入
+  - 解析与切分
+  - Embedding
+  - 向量检索
+  - 混合检索
+  - Reranking
+  - GraphRAG
+  - 检索评测
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P0
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000031
+  display_code: 01.1.08
+  node_type: Module
+  name_zh: 上下文工程
+  name_en: Context Engineering
+  aliases: []
+  parent_id: KA-N-000003
+  definition: 研究单次模型调用中信息的组织、压缩与筛选，决定可用上下文的质量。
+  scope:
+  - 上下文构建
+  - 上下文压缩
+  - 信息筛选
+  - 上下文组织
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P0
+  maturity: Emerging
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000032
+  display_code: 01.1.09
+  node_type: Module
+  name_zh: Agent 记忆系统
+  name_en: Agent Memory Systems
+  aliases: []
+  parent_id: KA-N-000003
+  definition: 研究跨任务与跨会话信息的存储、检索、更新与遗忘机制。
+  scope:
+  - 短期记忆
+  - 长期记忆
+  - 记忆检索
+  - 记忆更新
+  - 遗忘策略
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P1
+  maturity: Emerging
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000033
+  display_code: 01.1.10
+  node_type: Module
+  name_zh: Agent 运行时与执行
+  name_en: Agent Runtime & Execution
+  aliases: []
+  parent_id: KA-N-000003
+  definition: 研究 Agent 的执行环境、Sandbox、任务生命周期与资源管理。
+  scope:
+  - 运行时
+  - 执行环境
+  - Sandbox
+  - 任务生命周期
+  - 资源管理
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P1
+  maturity: Emerging
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000034
+  display_code: 01.1.11
+  node_type: Module
+  name_zh: Agent 协议与互操作
+  name_en: Agent Protocols & Interoperability
+  aliases: []
+  parent_id: KA-N-000003
+  definition: 研究 Agent、工具与系统之间的互操作标准及协议实现。
+  scope:
+  - MCP
+  - A2A
+  - 协议设计
+  - 互操作实现
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Awareness
+  priority: P1
+  maturity: Emerging
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000035
+  display_code: 01.1.12
+  node_type: Module
+  name_zh: 长时运行与有状态 Agent
+  name_en: Long-running & Stateful Agents
+  aliases: []
+  parent_id: KA-N-000003
+  definition: 研究长时间任务的状态持久化、暂停恢复与容错执行。
+  scope:
+  - 长任务
+  - 状态持久化
+  - 暂停恢复
+  - 容错
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P1
+  maturity: Emerging
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000036
+  display_code: 01.1.13
+  node_type: Module
+  name_zh: 人机交互与协同
+  name_en: Human-Agent Interaction
+  aliases: []
+  parent_id: KA-N-000003
+  definition: 研究 Human-in-the-loop、人工审批与人机协作流程设计。
+  scope:
+  - Human-in-the-loop
+  - 人工审批
+  - 协作流程
+  - 交互反馈
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P1
+  maturity: Emerging
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000037
+  display_code: 01.1.14
+  node_type: Module
+  name_zh: AI 应用评测
+  name_en: AI Application Evaluation
+  aliases: []
+  parent_id: KA-N-000003
+  definition: 研究应用任务质量、效果评估与 Benchmark 设计。
+  scope:
+  - 评测指标
+  - 任务级评估
+  - Benchmark
+  - 回归评测
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P0
+  maturity: Emerging
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000038
+  display_code: 01.1.15
+  node_type: Module
+  name_zh: Agent 可观测性与可靠性
+  name_en: Agent Observability & Reliability
+  aliases: []
+  parent_id: KA-N-000003
+  definition: 研究 Trajectory、Tracing、监控与执行可靠性，用于定位 Agent 运行问题。
+  scope:
+  - Trajectory
+  - Tracing
+  - 监控
+  - 执行可靠性
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P0
+  maturity: Emerging
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000039
+  display_code: 01.1.16
+  node_type: Module
+  name_zh: AI 安全与防护
+  name_en: AI Safety & Security
+  aliases: []
+  parent_id: KA-N-000003
+  definition: 研究 Prompt Injection、权限管理、Guardrails 与执行隔离。
+  scope:
+  - Prompt Injection
+  - 权限管理
+  - Guardrails
+  - 安全隔离
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P0
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000040
+  display_code: 01.1.17
+  node_type: Module
+  name_zh: AI 应用后端
+  name_en: AI Application Backend
+  aliases: []
+  parent_id: KA-N-000003
+  definition: 研究支撑 AI 应用的 API、数据、缓存、异步任务与服务集成。
+  scope:
+  - API 设计
+  - 数据库
+  - 缓存
+  - 异步任务
+  - 服务集成
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000041
+  display_code: 01.1.18
+  node_type: Module
+  name_zh: AI 应用部署
+  name_en: AI Application Deployment
+  aliases: []
+  parent_id: KA-N-000003
+  definition: 研究应用部署、扩展、性能、可靠性与成本控制。
+  scope:
+  - 部署架构
+  - 扩缩容
+  - 性能优化
+  - 可靠性
+  - 成本控制
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000042
+  display_code: 01.1.19
+  node_type: Module
+  name_zh: AI 产品工程
+  name_en: AI Product Engineering
+  aliases: []
+  parent_id: KA-N-000003
+  definition: 研究 AI 产品架构、交互设计、人机协作与产品评估。
+  scope:
+  - 产品架构
+  - 交互设计
+  - 人机协作
+  - 产品评估
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P1
+  maturity: Emerging
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000043
+  display_code: 01.2.01
+  node_type: Module
+  name_zh: 生成式 AI 基础
+  name_en: Generative AI Fundamentals
+  aliases: []
+  parent_id: KA-N-000004
+  definition: 解释生成式模型的基本原理、生成范式与主要模型体系。
+  scope:
+  - 生成原理
+  - 生成范式
+  - 模型体系
+  - 能力边界
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P0
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000044
+  display_code: 01.2.02
+  node_type: Module
+  name_zh: Transformer 与基础模型
+  name_en: Transformer & Foundation Models
+  aliases: []
+  parent_id: KA-N-000004
+  definition: 讲解 Transformer 与基础模型的架构组成、工作原理与典型模型，侧重理解而非架构创新。
+  scope:
+  - Transformer
+  - 注意力机制
+  - 基础模型
+  - 典型模型
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P0
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000045
+  display_code: 01.2.03
+  node_type: Module
+  name_zh: 文本生成
+  name_en: Text Generation
+  aliases: []
+  parent_id: KA-N-000004
+  definition: 研究语言模型的文本生成机制、解码策略与质量控制。
+  scope:
+  - 生成机制
+  - 解码策略
+  - 采样方法
+  - 文本质量
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P0
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000046
+  display_code: 01.2.04
+  node_type: Module
+  name_zh: 图像生成
+  name_en: Image Generation
+  aliases: []
+  parent_id: KA-N-000004
+  definition: 研究扩散、流匹配与自回归图像生成及条件控制方法。
+  scope:
+  - Diffusion
+  - Flow Matching
+  - 自回归生成
+  - 图像编辑
+  - 条件控制
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000047
+  display_code: 01.2.05
+  node_type: Module
+  name_zh: 视频生成
+  name_en: Video Generation
+  aliases: []
+  parent_id: KA-N-000004
+  definition: 研究视频扩散、时序一致性与时空建模方法。
+  scope:
+  - Video Diffusion
+  - 时序一致性
+  - 时空建模
+  - 视频编辑
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P1
+  maturity: Emerging
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000048
+  display_code: 01.2.06
+  node_type: Module
+  name_zh: 音频与语音生成
+  name_en: Audio & Speech Generation
+  aliases: []
+  parent_id: KA-N-000004
+  definition: 研究语音合成、音频生成与音乐生成技术。
+  scope:
+  - 语音合成
+  - 音频生成
+  - 音乐生成
+  - 声学建模
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000049
+  display_code: 01.2.07
+  node_type: Module
+  name_zh: 多模态理解
+  name_en: Multimodal Understanding
+  aliases: []
+  parent_id: KA-N-000004
+  definition: 研究图像、视频与音频等模态的内容理解与跨模态任务。
+  scope:
+  - 图像理解
+  - 视频理解
+  - 音频理解
+  - 跨模态任务
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000050
+  display_code: 01.2.08
+  node_type: Module
+  name_zh: 视觉语言模型
+  name_en: Vision-Language Models
+  aliases: []
+  parent_id: KA-N-000004
+  definition: 研究 VLM 的架构、视觉语言对齐、视觉理解与 Grounding 能力。
+  scope:
+  - VLM 架构
+  - 视觉编码
+  - 视觉语言对齐
+  - 视觉问答
+  - Grounding
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P1
+  maturity: Emerging
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000051
+  display_code: 01.2.09
+  node_type: Module
+  name_zh: 多模态表示与融合
+  name_en: Multimodal Representation & Fusion
+  aliases: []
+  parent_id: KA-N-000004
+  definition: 研究跨模态表示学习、特征融合与对齐方法。
+  scope:
+  - 多模态表示
+  - 特征融合
+  - 跨模态对齐
+  - 融合策略
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000052
+  display_code: 01.2.10
+  node_type: Module
+  name_zh: 生成模型适配
+  name_en: Generative Model Adaptation
+  aliases: []
+  parent_id: KA-N-000004
+  definition: 研究生成模型面向任务的个性化、微调与条件控制适配。
+  scope:
+  - 微调适配
+  - 条件控制
+  - 个性化生成
+  - 任务适配
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000053
+  display_code: 01.2.11
+  node_type: Module
+  name_zh: 3D 与空间生成
+  name_en: 3D & Spatial Generation
+  aliases: []
+  parent_id: KA-N-000004
+  definition: 研究 3D 生成、空间表示与场景生成，是空间智能的组成部分。
+  scope:
+  - 3D 生成
+  - 空间表示
+  - 场景生成
+  - 空间一致性
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Awareness
+  priority: P2
+  maturity: Experimental
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000054
+  display_code: 01.2.12
+  node_type: Module
+  name_zh: 世界模型
+  name_en: World Models
+  aliases: []
+  parent_id: KA-N-000004
+  definition: 研究面向环境的生成式建模、动态预测与交互式模拟。
+  scope:
+  - 环境建模
+  - 动态预测
+  - 交互式生成
+  - 模拟一致性
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Awareness
+  priority: P2
+  maturity: Research
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000055
+  display_code: 01.2.13
+  node_type: Module
+  name_zh: 实时多模态系统
+  name_en: Real-time Multimodal Systems
+  aliases: []
+  parent_id: KA-N-000004
+  definition: 研究实时语音、视频与流式多模态交互的系统实现。
+  scope:
+  - 流式处理
+  - 实时语音
+  - 实时视频
+  - 低延迟交互
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Awareness
+  priority: P2
+  maturity: Experimental
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000056
+  display_code: 01.2.14
+  node_type: Module
+  name_zh: 数字人与虚拟角色
+  name_en: Digital Humans & Avatars
+  aliases: []
+  parent_id: KA-N-000004
+  definition: 研究数字人、虚拟角色的形象、表情与动作生成。
+  scope:
+  - 数字人建模
+  - 表情生成
+  - 动作生成
+  - 驱动与合成
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Awareness
+  priority: P3
+  maturity: Early Adoption
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000057
+  display_code: 01.2.15
+  node_type: Module
+  name_zh: 生成模型评测
+  name_en: Generative Model Evaluation
+  aliases: []
+  parent_id: KA-N-000004
+  definition: 研究生成质量、真实性、一致性与多模态评测方法。
+  scope:
+  - 生成质量
+  - 真实性
+  - 一致性
+  - 多模态评测
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P1
+  maturity: Emerging
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000058
+  display_code: 01.2.16
+  node_type: Module
+  name_zh: 生成模型部署
+  name_en: Generative Model Deployment
+  aliases: []
+  parent_id: KA-N-000004
+  definition: 研究生成模型的推理部署、加速与资源优化。
+  scope:
+  - 推理部署
+  - 生成加速
+  - 资源优化
+  - 服务化
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000059
+  display_code: 02.1.01
+  node_type: Module
+  name_zh: 大模型架构研究
+  name_en: LLM Architecture Research
+  aliases: []
+  parent_id: KA-N-000005
+  definition: 研究 Transformer、Attention、MoE、SSM 等架构改进与实验分析。
+  scope:
+  - Attention 变体
+  - MoE
+  - SSM
+  - 架构实验
+  - 性能分析
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Specialized
+  priority: P1
+  maturity: Emerging
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000060
+  display_code: 02.1.02
+  node_type: Module
+  name_zh: 分词与词表
+  name_en: Tokenization & Vocabulary
+  aliases: []
+  parent_id: KA-N-000005
+  definition: 研究 Tokenizer、词表设计与编码策略对模型行为的影响。
+  scope:
+  - Tokenizer
+  - 词表设计
+  - 编码策略
+  - 分词影响
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000061
+  display_code: 02.1.03
+  node_type: Module
+  name_zh: 预训练
+  name_en: Pre-training
+  aliases: []
+  parent_id: KA-N-000005
+  definition: 研究预训练目标、训练策略与 Scaling Laws 在基础模型训练中的作用。
+  scope:
+  - 预训练目标
+  - 训练策略
+  - Scaling Laws
+  - 训练稳定性
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Specialized
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000062
+  display_code: 02.1.04
+  node_type: Module
+  name_zh: 训练数据工程
+  name_en: Training Data Engineering
+  aliases: []
+  parent_id: KA-N-000005
+  definition: 研究训练数据的收集、清洗、去重、配比与质量控制。
+  scope:
+  - 数据收集
+  - 清洗与去重
+  - 数据配比
+  - 质量控制
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000063
+  display_code: 02.1.05
+  node_type: Module
+  name_zh: 合成数据与自我改进
+  name_en: Synthetic Data & Self-improvement
+  aliases: []
+  parent_id: KA-N-000005
+  definition: 研究合成数据生成、自训练与模型自我改进方法。
+  scope:
+  - 合成数据
+  - 自训练
+  - 自我改进
+  - 数据筛选
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Specialized
+  priority: P1
+  maturity: Emerging
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000064
+  display_code: 02.1.06
+  node_type: Module
+  name_zh: 监督微调
+  name_en: Supervised Fine-tuning
+  aliases: []
+  parent_id: KA-N-000005
+  definition: 研究 SFT 的目标、指令数据构造与微调实施方式。
+  scope:
+  - SFT
+  - 指令微调
+  - 监督数据构造
+  - 微调策略
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P0
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000065
+  display_code: 02.1.07
+  node_type: Module
+  name_zh: 偏好优化
+  name_en: Preference Optimization
+  aliases: []
+  parent_id: KA-N-000005
+  definition: 研究基于偏好数据的优化方法，包括 RLHF、DPO 与奖励建模。
+  scope:
+  - RLHF
+  - DPO
+  - 偏好数据
+  - 奖励建模
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000066
+  display_code: 02.1.08
+  node_type: Module
+  name_zh: 大模型强化学习
+  name_en: Reinforcement Learning for LLMs
+  aliases: []
+  parent_id: KA-N-000005
+  definition: 研究面向 LLM 的强化学习算法、奖励设计与训练稳定性。
+  scope:
+  - PPO
+  - GRPO
+  - 在线与离线 RL
+  - 奖励设计
+  - 训练稳定性
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Specialized
+  priority: P1
+  maturity: Emerging
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000067
+  display_code: 02.1.09
+  node_type: Module
+  name_zh: 推理与测试时扩展
+  name_en: Reasoning & Test-time Scaling
+  aliases: []
+  parent_id: KA-N-000005
+  definition: 研究推理模型、搜索、验证与 Test-time Compute 扩展方法。
+  scope:
+  - 推理模型
+  - 思维链
+  - 搜索与验证
+  - Test-time Compute
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Specialized
+  priority: P1
+  maturity: Emerging
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000068
+  display_code: 02.1.10
+  node_type: Module
+  name_zh: 对齐与安全训练
+  name_en: Alignment & Safety Training
+  aliases: []
+  parent_id: KA-N-000005
+  definition: 研究模型对齐目标、安全训练与价值约束方法。
+  scope:
+  - 模型对齐
+  - 安全训练
+  - 价值约束
+  - 风险评估
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000069
+  display_code: 02.1.11
+  node_type: Module
+  name_zh: 模型适配与压缩
+  name_en: Model Adaptation & Compression
+  aliases: []
+  parent_id: KA-N-000005
+  definition: 研究 PEFT、LoRA、量化、剪枝与蒸馏等参数与效率方法。
+  scope:
+  - PEFT
+  - LoRA
+  - 量化
+  - 剪枝
+  - 蒸馏
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000070
+  display_code: 02.1.12
+  node_type: Module
+  name_zh: 持续学习
+  name_en: Continual Learning
+  aliases: []
+  parent_id: KA-N-000005
+  definition: 研究增量训练、灾难性遗忘与知识更新机制。
+  scope:
+  - 增量训练
+  - 灾难性遗忘
+  - 知识更新
+  - 持续适应
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Awareness
+  priority: P2
+  maturity: Research
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000071
+  display_code: 02.1.13
+  node_type: Module
+  name_zh: 多模态模型训练
+  name_en: Multimodal Model Training
+  aliases: []
+  parent_id: KA-N-000005
+  definition: 研究多模态预训练、跨模态对齐与联合训练方法。
+  scope:
+  - 多模态预训练
+  - 跨模态对齐
+  - 联合训练
+  - 数据配比
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Specialized
+  priority: P2
+  maturity: Emerging
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000072
+  display_code: 02.1.14
+  node_type: Module
+  name_zh: 模型评估与基准
+  name_en: Model Evaluation & Benchmarking
+  aliases: []
+  parent_id: KA-N-000005
+  definition: 研究模型能力、推理、知识与鲁棒性的评测与 Benchmark 设计。
+  scope:
+  - 能力评测
+  - 推理评测
+  - 知识评测
+  - 鲁棒性
+  - 基准设计
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P0
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000073
+  display_code: 02.1.15
+  node_type: Module
+  name_zh: 可解释性与机制分析
+  name_en: Interpretability & Mechanistic Analysis
+  aliases: []
+  parent_id: KA-N-000005
+  definition: 研究模型内部表征、机制可解释性与行为分析方法。
+  scope:
+  - 表征分析
+  - 机制可解释性
+  - 行为分析
+  - 探测方法
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Awareness
+  priority: P2
+  maturity: Research
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000074
+  display_code: 02.1.16
+  node_type: Module
+  name_zh: 模型扩展与算力分配
+  name_en: Model Scaling & Compute Allocation
+  aliases: []
+  parent_id: KA-N-000005
+  definition: 研究 Scaling Laws、数据与算力分配及训练效率权衡。
+  scope:
+  - Scaling Laws
+  - 算力分配
+  - 数据规模
+  - 训练效率
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Specialized
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000075
+  display_code: 02.2.01
+  node_type: Module
+  name_zh: AI 硬件与加速器
+  name_en: AI Hardware & Accelerators
+  aliases: []
+  parent_id: KA-N-000006
+  definition: 研究 GPU、TPU、NPU 等 AI 加速器的架构与性能特征。
+  scope:
+  - GPU 架构
+  - TPU
+  - NPU
+  - 显存层次
+  - 加速器性能
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000076
+  display_code: 02.2.02
+  node_type: Module
+  name_zh: GPU 编程
+  name_en: GPU Programming
+  aliases: []
+  parent_id: KA-N-000006
+  definition: 研究 GPU 编程模型、SIMT 执行与内存层次，实现并行计算。
+  scope:
+  - SIMT
+  - CUDA
+  - 线程与网格
+  - 内存层次
+  - 同步
+  - Profiling
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Specialized
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000077
+  display_code: 02.2.03
+  node_type: Module
+  name_zh: 算子工程
+  name_en: Kernel Engineering
+  aliases: []
+  parent_id: KA-N-000006
+  definition: 研究 Triton 与底层算子开发、实现与性能优化。
+  scope:
+  - Triton
+  - 算子实现
+  - 访存优化
+  - 算子调优
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Specialized
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000078
+  display_code: 02.2.04
+  node_type: Module
+  name_zh: AI 编译器与图优化
+  name_en: AI Compiler & Graph Optimization
+  aliases: []
+  parent_id: KA-N-000006
+  definition: 研究计算图优化、算子融合与编译执行技术。
+  scope:
+  - 计算图
+  - 算子融合
+  - 图优化
+  - 编译后端
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Specialized
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000079
+  display_code: 02.2.05
+  node_type: Module
+  name_zh: 并行计算
+  name_en: Parallel Computing
+  aliases: []
+  parent_id: KA-N-000006
+  definition: 研究数据并行、张量并行、流水线并行与专家并行等策略。
+  scope:
+  - 数据并行
+  - 张量并行
+  - 流水线并行
+  - 专家并行
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000080
+  display_code: 02.2.06
+  node_type: Module
+  name_zh: 分布式训练系统
+  name_en: Distributed Training Systems
+  aliases: []
+  parent_id: KA-N-000006
+  definition: 研究分布式训练的框架、通信与同步机制。
+  scope:
+  - 训练框架
+  - 通信原语
+  - 同步策略
+  - 扩展效率
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000081
+  display_code: 02.2.07
+  node_type: Module
+  name_zh: 高速互联与网络
+  name_en: High-speed Interconnect & Networking
+  aliases: []
+  parent_id: KA-N-000006
+  definition: 研究 RDMA、InfiniBand、NVLink 与通信优化。
+  scope:
+  - RDMA
+  - InfiniBand
+  - NVLink
+  - 通信优化
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000082
+  display_code: 02.2.08
+  node_type: Module
+  name_zh: 分布式系统工程
+  name_en: Distributed Systems Engineering
+  aliases: []
+  parent_id: KA-N-000006
+  definition: 研究一致性、协调、容错与分布式执行机制。
+  scope:
+  - 一致性
+  - 协调服务
+  - 容错
+  - 分布式执行
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000083
+  display_code: 02.2.09
+  node_type: Module
+  name_zh: 训练框架与运行时
+  name_en: Training Frameworks & Runtime
+  aliases: []
+  parent_id: KA-N-000006
+  definition: 研究主流训练框架与训练运行时的执行机制。
+  scope:
+  - PyTorch
+  - JAX
+  - 运行时
+  - 执行调度
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000084
+  display_code: 02.2.10
+  node_type: Module
+  name_zh: 训练性能优化
+  name_en: Training Performance Optimization
+  aliases: []
+  parent_id: KA-N-000006
+  definition: 研究混合精度、显存、计算与通信的协同优化。
+  scope:
+  - 混合精度
+  - 显存优化
+  - 计算优化
+  - 通信优化
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000085
+  display_code: 02.2.11
+  node_type: Module
+  name_zh: AI 存储与数据系统
+  name_en: AI Storage & Data Systems
+  aliases: []
+  parent_id: KA-N-000006
+  definition: 研究训练与推理所需的分布式存储、Checkpoint 与数据加载。
+  scope:
+  - 分布式存储
+  - Checkpoint
+  - 数据加载
+  - I/O 优化
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000086
+  display_code: 02.2.12
+  node_type: Module
+  name_zh: 推理架构
+  name_en: Inference Architecture
+  aliases: []
+  parent_id: KA-N-000006
+  definition: 研究 Prefill、Decode 与推理系统的整体执行架构。
+  scope:
+  - Prefill
+  - Decode
+  - 执行流程
+  - 推理架构
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000087
+  display_code: 02.2.13
+  node_type: Module
+  name_zh: 大模型推理优化
+  name_en: LLM Inference Optimization
+  aliases: []
+  parent_id: KA-N-000006
+  definition: 研究 KV Cache、Continuous Batching、投机解码与缓存优化。
+  scope:
+  - KV Cache
+  - Continuous Batching
+  - Speculative Decoding
+  - 缓存策略
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000088
+  display_code: 02.2.14
+  node_type: Module
+  name_zh: 推理服务与调度
+  name_en: Inference Serving & Scheduling
+  aliases: []
+  parent_id: KA-N-000006
+  definition: 研究 Serving Engine、请求调度、资源分配与模型路由。
+  scope:
+  - Serving Engine
+  - 请求调度
+  - 资源分配
+  - 模型路由
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000089
+  display_code: 02.2.15
+  node_type: Module
+  name_zh: 推理解耦
+  name_en: Inference Disaggregation
+  aliases: []
+  parent_id: KA-N-000006
+  definition: 研究 Prefill-Decode 解耦与异构资源调度。
+  scope:
+  - Prefill-Decode 解耦
+  - 异构调度
+  - 资源池化
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Awareness
+  priority: P2
+  maturity: Early Adoption
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000090
+  display_code: 02.2.16
+  node_type: Module
+  name_zh: AI 基础设施可观测性
+  name_en: AI Infrastructure Observability
+  aliases: []
+  parent_id: KA-N-000006
+  definition: 研究 Profiling、Tracing 与性能监控分析。
+  scope:
+  - Profiling
+  - Tracing
+  - 性能监控
+  - 瓶颈分析
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000091
+  display_code: 02.2.17
+  node_type: Module
+  name_zh: 基础设施可靠性与安全
+  name_en: AI Infrastructure Reliability & Security
+  aliases: []
+  parent_id: KA-N-000006
+  definition: 研究容错、故障恢复、多租户隔离与执行安全。
+  scope:
+  - 容错
+  - 故障恢复
+  - 多租户隔离
+  - 执行安全
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000092
+  display_code: 02.2.18
+  node_type: Module
+  name_zh: AI 平台与云工程
+  name_en: AI Platform & Cloud Engineering
+  aliases: []
+  parent_id: KA-N-000006
+  definition: 研究 AI 平台、云基础设施与 MLOps 能力建设。
+  scope:
+  - AI 平台
+  - 云基础设施
+  - MLOps
+  - 资源管理
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000093
+  display_code: 02.2.19
+  node_type: Module
+  name_zh: 资源管理与成本优化
+  name_en: AI Resource Management & Cost Optimization
+  aliases: []
+  parent_id: KA-N-000006
+  definition: 研究 GPU 调度、资源利用率、吞吐与成本优化。
+  scope:
+  - GPU 调度
+  - 资源利用率
+  - 吞吐优化
+  - 成本控制
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000094
+  display_code: 03.1.01
+  node_type: Module
+  name_zh: 机器人学基础
+  name_en: Robotics Fundamentals
+  aliases: []
+  parent_id: KA-N-000007
+  definition: 研究机器人运动学、动力学与系统组成基础。
+  scope:
+  - 运动学
+  - 动力学
+  - 系统组成
+  - 坐标变换
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000095
+  display_code: 03.1.02
+  node_type: Module
+  name_zh: 机器人硬件与系统
+  name_en: Robot Hardware & Systems
+  aliases: []
+  parent_id: KA-N-000007
+  definition: 研究机器人硬件、执行器、传感器与计算平台。
+  scope:
+  - 执行器
+  - 传感器
+  - 计算平台
+  - 硬件集成
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000096
+  display_code: 03.1.03
+  node_type: Module
+  name_zh: 机器人感知
+  name_en: Robot Perception
+  aliases: []
+  parent_id: KA-N-000007
+  definition: 研究视觉、深度、触觉与力觉等机器人环境感知。
+  scope:
+  - 视觉感知
+  - 深度感知
+  - 触觉与力觉
+  - 场景理解
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000097
+  display_code: 03.1.04
+  node_type: Module
+  name_zh: 传感器融合
+  name_en: Sensor Fusion
+  aliases: []
+  parent_id: KA-N-000007
+  definition: 研究多传感器融合与状态估计方法。
+  scope:
+  - 多传感器融合
+  - 状态估计
+  - 滤波方法
+  - 时间同步
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000098
+  display_code: 03.1.05
+  node_type: Module
+  name_zh: 定位与建图
+  name_en: Localization & Mapping
+  aliases: []
+  parent_id: KA-N-000007
+  definition: 研究定位、SLAM 与地图构建技术。
+  scope:
+  - 定位
+  - SLAM
+  - 地图构建
+  - 回环检测
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000099
+  display_code: 03.1.06
+  node_type: Module
+  name_zh: 运动规划
+  name_en: Motion Planning
+  aliases: []
+  parent_id: KA-N-000007
+  definition: 研究路径规划、轨迹规划与避障方法。
+  scope:
+  - 路径规划
+  - 轨迹规划
+  - 避障
+  - 运动约束
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000100
+  display_code: 03.1.07
+  node_type: Module
+  name_zh: 机器人控制
+  name_en: Robot Control
+  aliases: []
+  parent_id: KA-N-000007
+  definition: 研究运动控制、反馈控制与模型预测控制。
+  scope:
+  - 运动控制
+  - 反馈控制
+  - MPC
+  - 控制稳定性
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000101
+  display_code: 03.1.08
+  node_type: Module
+  name_zh: 操作与灵巧交互
+  name_en: Manipulation & Dexterous Interaction
+  aliases: []
+  parent_id: KA-N-000007
+  definition: 研究机械臂操作、抓取、灵巧手与接触丰富操作。
+  scope:
+  - 抓取
+  - 灵巧手
+  - 接触建模
+  - 操作策略
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Emerging
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000102
+  display_code: 03.1.09
+  node_type: Module
+  name_zh: 具身智能
+  name_en: Embodied AI
+  aliases: []
+  parent_id: KA-N-000007
+  definition: 研究感知—决策—行动—学习闭环与物理环境交互范式。
+  scope:
+  - 感知决策行动闭环
+  - 环境交互
+  - 任务泛化
+  - 具身范式
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P1
+  maturity: Emerging
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000103
+  display_code: 03.1.10
+  node_type: Module
+  name_zh: 视觉语言动作模型
+  name_en: Vision-Language-Action Models
+  aliases: []
+  parent_id: KA-N-000007
+  definition: 研究视觉、语言与动作的联合建模及动作生成方法。
+  scope:
+  - VLA 架构
+  - 动作表示
+  - 动作分词
+  - 语言条件操作
+  - 部署约束
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Specialized
+  priority: P1
+  maturity: Emerging
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000104
+  display_code: 03.1.11
+  node_type: Module
+  name_zh: 机器人基础模型
+  name_en: Robot Foundation Models
+  aliases: []
+  parent_id: KA-N-000007
+  definition: 研究面向机器人任务的预训练模型与泛化迁移能力。
+  scope:
+  - 预训练
+  - 通用操作模型
+  - 泛化
+  - 迁移
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Specialized
+  priority: P2
+  maturity: Emerging
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000105
+  display_code: 03.1.12
+  node_type: Module
+  name_zh: 机器人学习
+  name_en: Robot Learning
+  aliases: []
+  parent_id: KA-N-000007
+  definition: 研究模仿学习、强化学习与策略学习方法。
+  scope:
+  - 模仿学习
+  - 强化学习
+  - 策略学习
+  - 样本效率
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P2
+  maturity: Emerging
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000106
+  display_code: 03.1.13
+  node_type: Module
+  name_zh: 示教学习与遥操作
+  name_en: Learning from Demonstration & Teleoperation
+  aliases: []
+  parent_id: KA-N-000007
+  definition: 研究示教数据采集、行为克隆与遥操作流程。
+  scope:
+  - 示教采集
+  - 行为克隆
+  - 遥操作
+  - 数据质量
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000107
+  display_code: 03.1.14
+  node_type: Module
+  name_zh: 仿真与 Sim-to-Real
+  name_en: Simulation & Sim-to-Real
+  aliases: []
+  parent_id: KA-N-000007
+  definition: 研究仿真环境、数字孪生与虚实迁移方法。
+  scope:
+  - 仿真环境
+  - 数字孪生
+  - 域随机化
+  - Sim-to-Real
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000108
+  display_code: 03.1.15
+  node_type: Module
+  name_zh: 机器人世界模型
+  name_en: World Models for Robotics
+  aliases: []
+  parent_id: KA-N-000007
+  definition: 研究面向机器人的环境建模、动态预测与交互式模拟。
+  scope:
+  - 环境建模
+  - 动态预测
+  - 交互式模拟
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Awareness
+  priority: P3
+  maturity: Research
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000109
+  display_code: 03.1.16
+  node_type: Module
+  name_zh: 机器人中间件与部署
+  name_en: Robotics Middleware & Deployment
+  aliases: []
+  parent_id: KA-N-000007
+  definition: 研究机器人中间件、软件架构与系统部署。
+  scope:
+  - ROS/ROS 2
+  - 软件架构
+  - 节点通信
+  - 部署
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P3
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000110
+  display_code: 03.1.17
+  node_type: Module
+  name_zh: 实时机器人系统
+  name_en: Real-time Robotics Systems
+  aliases: []
+  parent_id: KA-N-000007
+  definition: 研究实时计算、控制周期与确定性执行。
+  scope:
+  - 实时性
+  - 控制周期
+  - 确定性执行
+  - 调度
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000111
+  display_code: 03.1.18
+  node_type: Module
+  name_zh: 机器人安全与验证
+  name_en: Robot Safety & Verification
+  aliases: []
+  parent_id: KA-N-000007
+  definition: 研究功能安全、系统验证与故障处理。
+  scope:
+  - 功能安全
+  - 系统验证
+  - 故障处理
+  - 风险评估
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000112
+  display_code: 03.1.19
+  node_type: Module
+  name_zh: 自动驾驶系统
+  name_en: Autonomous Driving Systems
+  aliases: []
+  parent_id: KA-N-000007
+  definition: 研究自动驾驶的感知、预测、规划决策、车辆控制与系统集成。
+  scope:
+  - 环境感知
+  - 行为预测
+  - 规划决策
+  - 车辆控制
+  - 系统集成
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Core
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000113
+  display_code: 03.1.20
+  node_type: Module
+  name_zh: 自动驾驶基础设施
+  name_en: Autonomous Driving Infrastructure
+  aliases: []
+  parent_id: KA-N-000007
+  definition: 研究车载计算、数据闭环、仿真测试与部署更新。
+  scope:
+  - 车载计算
+  - 数据闭环
+  - 仿真测试
+  - 部署更新
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000114
+  display_code: 03.1.21
+  node_type: Module
+  name_zh: 具身智能评测
+  name_en: Embodied AI Evaluation
+  aliases: []
+  parent_id: KA-N-000007
+  definition: 研究仿真评测、任务成功率与真实环境验证方法。
+  scope:
+  - 仿真评测
+  - 任务成功率
+  - 真实环境验证
+  - 策略评测
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Emerging
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000115
+  display_code: 03.2.01
+  node_type: Module
+  name_zh: 工业 AI 基础
+  name_en: Industrial AI Fundamentals
+  aliases: []
+  parent_id: KA-N-000008
+  definition: 介绍工业场景中 AI 技术的定位、典型应用模式与实施约束。
+  scope:
+  - 场景特征
+  - 应用模式
+  - 数据来源
+  - 实施约束
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Awareness
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000116
+  display_code: 03.2.02
+  node_type: Module
+  name_zh: 工业数据与时序 AI
+  name_en: Industrial Data & Time-series AI
+  aliases: []
+  parent_id: KA-N-000008
+  definition: 研究工业时序数据的建模、预测、分类与治理。
+  scope:
+  - 时序预测
+  - 时序分类
+  - 时序表征
+  - 数据治理
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000117
+  display_code: 03.2.03
+  node_type: Module
+  name_zh: 工业计算机视觉
+  name_en: Industrial Computer Vision
+  aliases: []
+  parent_id: KA-N-000008
+  definition: 研究缺陷检测、视觉质检、识别与分割等工业视觉应用。
+  scope:
+  - 图像采集
+  - 缺陷检测
+  - 目标识别
+  - 语义分割
+  - 边缘部署
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000118
+  display_code: 03.2.04
+  node_type: Module
+  name_zh: 预测性维护与故障诊断
+  name_en: Predictive Maintenance & Fault Diagnosis
+  aliases: []
+  parent_id: KA-N-000008
+  definition: 研究设备健康评估、故障诊断与剩余寿命预测。
+  scope:
+  - 设备健康
+  - 故障诊断
+  - 寿命预测
+  - 维护策略
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000119
+  display_code: 03.2.05
+  node_type: Module
+  name_zh: 工业异常检测
+  name_en: Industrial Anomaly Detection
+  aliases: []
+  parent_id: KA-N-000008
+  definition: 研究面向设备、过程、质量与视觉对象的异常发现与检测算法。
+  scope:
+  - 异常模式
+  - 无监督检测
+  - 小样本检测
+  - 异常定位
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000120
+  display_code: 03.2.06
+  node_type: Module
+  name_zh: 工艺与生产优化
+  name_en: Process & Production Optimization
+  aliases: []
+  parent_id: KA-N-000008
+  definition: 研究 AI 在工艺参数、生产过程与质量优化中的应用。
+  scope:
+  - 工艺优化
+  - 参数寻优
+  - 质量优化
+  - 生产调度
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P3
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000121
+  display_code: 03.2.07
+  node_type: Module
+  name_zh: 基于 AI 的智能控制
+  name_en: AI-based Intelligent Control
+  aliases: []
+  parent_id: KA-N-000008
+  definition: 研究数据驱动控制、智能优化与自适应方法在控制决策中的应用。
+  scope:
+  - 数据驱动控制
+  - 自适应方法
+  - 控制优化
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Awareness
+  priority: P3
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000122
+  display_code: 03.2.08
+  node_type: Module
+  name_zh: 工业生成式 AI 与知识系统
+  name_en: Industrial Generative AI & Knowledge Systems
+  aliases: []
+  parent_id: KA-N-000008
+  definition: 研究工业知识库、工业 RAG 与技术文档智能化。
+  scope:
+  - 工业知识库
+  - 工业 RAG
+  - 文档智能化
+  - 知识建模
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Awareness
+  priority: P3
+  maturity: Emerging
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000123
+  display_code: 03.2.09
+  node_type: Module
+  name_zh: 工业 AI Agent
+  name_en: Industrial AI Agents
+  aliases: []
+  parent_id: KA-N-000008
+  definition: 研究工业场景 Agent、辅助决策与流程自动化。
+  scope:
+  - 场景 Agent
+  - 辅助决策
+  - 流程自动化
+  - 系统对接
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Awareness
+  priority: P3
+  maturity: Experimental
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000124
+  display_code: 03.2.10
+  node_type: Module
+  name_zh: 工业边缘 AI
+  name_en: Industrial Edge AI
+  aliases: []
+  parent_id: KA-N-000008
+  definition: 研究边缘部署、模型轻量化与边缘推理。
+  scope:
+  - 边缘部署
+  - 模型轻量化
+  - 边缘推理
+  - 资源约束
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000125
+  display_code: 03.2.11
+  node_type: Module
+  name_zh: 工业 AI 集成
+  name_en: Industrial AI Integration
+  aliases: []
+  parent_id: KA-N-000008
+  definition: 研究 AI 模型与生产数据、软件系统与部署环境的集成。
+  scope:
+  - 数据对接
+  - 系统集成
+  - 接口设计
+  - 部署环境
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P3
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000126
+  display_code: 03.2.12
+  node_type: Module
+  name_zh: 工业 AI 评测与生命周期
+  name_en: Industrial AI Evaluation & Lifecycle
+  aliases: []
+  parent_id: KA-N-000008
+  definition: 研究生产环境评测、模型监控、漂移处理与更新维护。
+  scope:
+  - 生产评测
+  - 模型监控
+  - 模型漂移
+  - 更新维护
+  exclusions: []
+  objectives: []
+  keywords: []
+  tags: []
+  depth_level: Applied
+  priority: P2
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000127
+  display_code: 01.1.03.01
+  node_type: Topic
+  name_zh: Agent 循环与终止条件
+  name_en: Agent Loop & Termination Conditions
+  aliases:
+  - Agent Loop
+  - Termination Criteria
+  parent_id: KA-N-000026
+  definition: 研究 Agent 的循环结构（感知-决策-执行）、终止判据（成功/资源/失败）以及循环控制对成本与可靠性的影响。
+  scope:
+  - ReAct 循环结构
+  - 终止条件设计
+  - 轮次与预算控制
+  - 循环级失败模式
+  exclusions:
+  - 模型内部推理能力
+  - 多 Agent 协作协议
+  objectives: []
+  keywords:
+  - Agent Loop
+  - ReAct
+  - termination
+  - budget
+  tags: []
+  depth_level: Core
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000128
+  display_code: 01.1.07.01
+  node_type: Topic
+  name_zh: 文档切分与索引策略
+  name_en: Document Chunking & Indexing Strategy
+  aliases:
+  - Chunking Strategy
+  - Indexing Strategy
+  parent_id: KA-N-000030
+  definition: 研究文档切分的粒度、边界与重叠选择，以及索引结构、增量更新与版本一致性对检索质量的影响。
+  scope:
+  - 固定窗口与结构感知切分
+  - 父子块与语义切分
+  - 索引结构与新鲜度
+  - 增量更新与删除过滤
+  exclusions:
+  - 向量数据库的底层近似最近邻实现
+  - 嵌入模型的训练方法
+  objectives: []
+  keywords:
+  - chunking
+  - indexing
+  - parent-child chunk
+  - incremental index
+  tags: []
+  depth_level: Core
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null
+- canonical_id: KA-N-000129
+  display_code: 02.2.02.01
+  node_type: Topic
+  name_zh: CUDA 执行模型与内存层次
+  name_en: CUDA Execution Model & Memory Hierarchy
+  aliases:
+  - CUDA Execution Model
+  - GPU Memory Hierarchy
+  parent_id: KA-N-000076
+  definition: 系统梳理 grid/block/warp/thread 的层次关系、warp 调度与分支分化，以及寄存器到全局内存各层级的容量、延迟与访问规则。
+  scope:
+  - 线程层次与调度单位
+  - warp 调度与分支分化
+  - 内存层级与访问代价
+  - 共享内存的 bank 组织
+  exclusions:
+  - 具体 kernel 的算子优化案例
+  - 多卡通信与互联拓扑
+  objectives: []
+  keywords:
+  - SIMT
+  - warp
+  - occupancy
+  - memory hierarchy
+  - bank conflict
+  tags: []
+  depth_level: Core
+  priority: P1
+  maturity: Established
+  status: Active
+  created_at: '2026-12-15T00:00:00Z'
+  updated_at: '2026-12-15T00:00:00Z'
+  version: 1.0.0
+  merged_into: null
+  last_content_review: null

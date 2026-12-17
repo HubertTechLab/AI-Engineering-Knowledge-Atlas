@@ -1,0 +1,21 @@
+{
+  "record_version": "1.0",
+  "version": "v0.1.0-20261216",
+  "atlas_version": "0.1.0",
+  "release_type": "preview",
+  "status": "candidate",
+  "identity": "P7-B clean candidate build after D-28 (registry_version 1.1.0); not a published release",
+  "manifest_version": "2.0",
+  "build_id": "production-0.1.0-20261216T071000Z",
+  "build_date": "2026-12-16T07:10:00Z",
+  "git_commit": "0f43f0d926da215b7a032ecb6ef8e32599b9367c",
+  "archived_at": "2026-12-16T07:16:10Z",
+  "artifact": {
+    "filename": "AI-Engineering-Knowledge-Atlas.html",
+    "bytes": 349251,
+    "sha256": "160d7b04d4a9bef3580c5ef2221491b5fecfcce428a1fa3a0a16521ba121b33c",
+    "origin": "built"
+  },
+  "manifest_sha256": "e4e549c88326d0683bf136384b275e09a67ffc8edca0bdf5fb9a39cc8be39046",
+  "note": "Clean rebuild from commit 0f43f0d926da215b7a032ecb6ef8e32599b9367c; registry_version 1.1.0 (D-28); HTML bytes and content unchanged from v0.1.0-20261215 except embedded build_date/build_id"
+}
